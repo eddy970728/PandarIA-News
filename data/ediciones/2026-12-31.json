@@ -1745,5 +1745,128 @@
     "n": 9
    }
   ]
+ },
+ "reflexiones": [
+  {
+   "id": "2026-12-31-1",
+   "titulo": "¿Realmente Cuba estuvo «bien» entre 1959 y el período especial?",
+   "bajada": "Lo que sí hubo, quién lo pagaba y qué costaba no estar de acuerdo.",
+   "palabras": 1124,
+   "minutos": 6,
+   "fuentes": [
+    [
+     "Mesa-Lago: balance de 50 años (en inglés)",
+     "https://ascecubadatabase.org/asce_proceedings/economic-and-social-balance-of-50-years-of-cuban-revolution/"
+    ],
+    [
+     "Bastos, Geloso y Pavlik (en inglés)",
+     "https://jpmvbastos.com/files/research/bastos-geloso-pavlik-forsaken-road.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-31-2",
+   "titulo": "Lo que se prometió antes del 1 de enero",
+   "bajada": "En víspera del aniversario: la Constitución del 40, las elecciones y cómo se aplaza una libertad.",
+   "palabras": 817,
+   "minutos": 4,
+   "fuentes": [
+    [
+     "Wikipedia: «Revolución primero, elecciones después» (en inglés)",
+     "https://en.wikipedia.org/wiki/Revolution_first,_elections_later"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-31-3",
+   "titulo": "¿Se puede querer el fin de la dictadura sin querer bombas?",
+   "bajada": "La pregunta incómoda de esta semana, mirada desde 1898, Girón y lo que dice la investigación.",
+   "palabras": 904,
+   "minutos": 5,
+   "fuentes": [
+    [
+     "Debate Downes–Monten y Nomikos (en inglés)",
+     "https://williamgnomikos.com/assets/pdf/reevaluating-foreign-imposed-regime-change.pdf"
+    ]
+   ]
+  }
+ ],
+ "marti": {
+  "frase": {
+   "texto": "Un pueblo no se funda, General, como se manda un campamento.",
+   "fuente": "Carta a Máximo Gómez, Nueva York, 20 de octubre de 1884",
+   "relacion": "Se la escribió a un jefe militar al que admiraba, para apartarse de un plan en el que veía mando personal. Sirve hoy ante cualquiera que quiera decidir por todos, desde dentro o desde fuera."
+  },
+  "notas": [
+   {
+    "titulo": "Mañana hace 136 años de «Nuestra América»",
+    "texto": [
+     "El 1 de enero de 1891 apareció en La Revista Ilustrada de Nueva York uno de sus textos mayores; El Partido Liberal, de México, lo publicó el día 30.",
+     "Defiende que se gobierne conociendo el país propio, sin copiar fórmulas ajenas, y advierte del peligro del vecino poderoso que no nos conoce. Es también una lectura para esta semana."
+    ],
+    "fuentes": [
+     [
+      "Nuestra América (El Historiador)",
+      "https://www.elhistoriador.com.ar/nuestra-america-de-jose-marti/"
+     ]
+    ]
+   },
+   {
+    "titulo": "Un partido para la independencia, no para mandar",
+    "texto": [
+     "El 5 de enero de 1892, en Cayo Hueso, se aprobaron las bases del Partido Revolucionario Cubano. Allí se rechazaba perpetuar en la República «el espíritu autoritario y la composición burocrática de la colonia».",
+     "El régimen actual suele presentar aquel partido como antecedente del partido único. Las bases hablaban de organizar la guerra y fundar un pueblo de sincera democracia, no de prohibir otros partidos en la República."
+    ],
+    "fuentes": []
+   },
+   {
+    "titulo": "Preso a los 16 años por lo que escribía",
+    "texto": [
+     "En 1870 fue condenado a seis años de presidio con trabajo forzado, a partir de una carta considerada desleal a España. Deportado en 1871, denunció lo vivido en «El presidio político en Cuba».",
+     "Es buen día para recordar a quienes hoy están presos o bajo arresto domiciliario por opinar."
+    ],
+    "fuentes": []
+   },
+   {
+    "titulo": "Frente a la potencia del norte",
+    "texto": [
+     "El 18 de mayo de 1895, un día antes de caer en Dos Ríos, escribió a Manuel Mercado que su deber era impedir a tiempo, con la independencia de Cuba, que Estados Unidos se extendiera por las Antillas. «Viví en el monstruo, y le conozco las entrañas», añadió.",
+     "Martí combatió una colonia y a la vez temió una tutela. Esta semana conviene leer las dos mitades juntas, sin recortar la que incomode."
+    ],
+    "fuentes": []
+   }
+  ],
+  "frases": [
+   {
+    "texto": "Yo quiero que la ley primera de nuestra República sea el culto de los cubanos a la dignidad plena del hombre.",
+    "fuente": "Discurso en Tampa, 26 de noviembre de 1891",
+    "relacion": "La medida de cualquier cambio: cómo se trata a la persona."
+   },
+   {
+    "texto": "Con todos, y para el bien de todos.",
+    "fuente": "Cierre del mismo discurso",
+    "relacion": "Sin excluir al que piensa distinto, se haya ido o se haya quedado."
+   },
+   {
+    "texto": "Trincheras de ideas valen más que trincheras de piedra.",
+    "fuente": "«Nuestra América», 1891",
+    "relacion": "En días de movilización militar, las ideas siguen siendo la defensa más larga."
+   },
+   {
+    "texto": "El gobierno ha de nacer del país.",
+    "fuente": "«Nuestra América», 1891",
+    "relacion": "Ni impuesto desde otra capital ni heredado sin preguntar."
+   },
+   {
+    "texto": "Ser cultos es el único modo de ser libres.",
+    "fuente": "«Maestros ambulantes», La América, 1884",
+    "relacion": "Informarse y contrastar antes de reenviar también es parte de eso."
+   },
+   {
+    "texto": "Patria es humanidad.",
+    "fuente": "Periódico Patria, 1895",
+    "relacion": "Querer a Cuba incluye cuidar a la gente que vive en ella."
+   }
+  ]
  }
 }

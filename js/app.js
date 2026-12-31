@@ -1,4 +1,4 @@
-const SECCIONES=[['portada','Portada'],['directo','En directo'],['cuba','Cuba'],['lecturas','Lecturas'],['internacional','Internacional'],['economia','Economía'],['tecnologia','Tecnología'],['cultura','Cultura'],['deportes','Deportes'],['curiosidades','Curiosidades'],['humor','Humor'],['juegos','Juegos'],['archivo','Archivo'],['erratas','Fe de erratas']];
+const SECCIONES=[['portada','Portada'],['directo','En directo'],['cuba','Cuba'],['reflexiones','Reflexiones'],['marti','José Martí'],['lecturas','Lecturas'],['internacional','Internacional'],['economia','Economía'],['tecnologia','Tecnología'],['cultura','Cultura'],['deportes','Deportes'],['curiosidades','Curiosidades'],['humor','Humor'],['juegos','Juegos'],['archivo','Archivo'],['erratas','Fe de erratas']];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const get=async u=>{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw new Error(u);return r.json()};
@@ -14,6 +14,8 @@ function barra(n){
   return `<details class="fiab n${f.nivel}"><summary><span class="barra" role="img" aria-label="Fiabilidad ${f.nivel} de 5">${[1,2,3,4,5].map(i=>`<i${i<=f.nivel?' class="on"':''}></i>`).join('')}</span> ${NIVEL[f.nivel]} · ${m} ${m===1?'medio':'medios'}${f.origenes?` · ${f.origenes} ${f.origenes===1?'origen':'orígenes'}`:''}<span class="toca">Toca para ver la cobertura de los medios</span></summary><p class="meta">${esc(f.motivo)}</p>${enlaces(f.medios)}</details>`;
 }
 const nota=(n,c='')=>`<article class="card ${c}">${tag(n.estado)}<h3>${esc(n.titulo)}</h3>${(n.texto||[]).map(p=>`<p>${esc(p)}</p>`).join('')}${n.estado==='satira'||n.estado==='curiosidad'?fuentes(n.fuentes):barra(n)}</article>`;
+const cita=(c,k='')=>`<article class="card ${k}"><blockquote><p>«${esc(c.texto)}»</p></blockquote><p class="meta">José Martí · ${esc(c.fuente)}</p><p>${esc(c.relacion)}</p></article>`;
+const marti=m=>`<p class="meta">Frase del día</p><div class="grid">${cita(m.frase,'principal')}</div><h3>Martí y este momento</h3><div class="grid">${m.notas.map(n=>`<article class="card"><h3>${esc(n.titulo)}</h3>${n.texto.map(p=>`<p>${esc(p)}</p>`).join('')}${fuentes(n.fuentes)}</article>`).join('')}</div><h3>Más frases</h3><div class="grid">${m.frases.map(c=>cita(c)).join('')}</div>`;
 const grid=l=>l&&l.length?`<div class="grid">${l.map(n=>nota(n)).join('')}</div>`:'<p>Hoy no hay notas en esta sección.</p>';
 function directo(lista){
   if(!lista.length)return'<p>Todavía no hay actualizaciones.</p>';
@@ -40,12 +42,14 @@ function pintar(){
   else if(sec==='directo')h+=directo(dg);
   else if(sec==='cuba')h+=`${grid(ed.secciones.cuba)}<h2>Cuba en directo</h2>${directo(dc)}`;
   else if(sec==='lecturas')h+=`<p class="meta">${ed.lecturas.length} textos · unos ${ed.lecturas.reduce((a,l)=>a+l.minutos,0)} minutos de lectura</p>`+ed.lecturas.map(l=>`<article class="card larga"><p class="meta">${esc(l.tipo)} · ${l.minutos} min</p><details data-id="${esc(l.id)}"><summary>${esc(l.titulo)}</summary><div></div></details>${fuentes(l.fuentes)}</article>`).join('');
+  else if(sec==='reflexiones')h+='<p class="meta">Textos de opinión de la redacción. Se apoyan en datos, pero la conclusión es discutible.</p>'+((ed.reflexiones||[]).map(l=>`<article class="card larga"><p class="meta">Reflexión · ${l.minutos} min</p><details data-dir="reflexiones" data-id="${esc(l.id)}"><summary>${esc(l.titulo)}</summary><div></div></details><p>${esc(l.bajada)}</p>${fuentes(l.fuentes)}</article>`).join('')||'<p>Esta edición no tiene reflexiones.</p>');
+  else if(sec==='marti')h+=ed.marti?marti(ed.marti):'<p>Esta edición no tiene esta sección.</p>';
   else if(sec==='juegos')h+='<div id="juegos"></div>';
   else if(sec==='archivo')h+=`<ul>${idx.ediciones.map(e=>`<li><a href="#portada/${e.fecha}">${fecha(e.fecha)}</a> · n.º ${e.numero}</li>`).join('')}</ul>`;
   else if(sec==='erratas')h+=er.length?er.map(e=>`<div class="upd"><p class="meta">${esc(e.fecha)} ${esc(e.hora)}</p><p>${esc(e.texto)}</p></div>`).join(''):'<p>Sin correcciones.</p>';
   else h+=(sec==='humor'?'<p class="meta">Sátira original de la redacción. No son noticias ni citas reales.</p>':'')+grid(ed.secciones[sec]);
   $('#main').innerHTML=h;
-  document.querySelectorAll('details[data-id]').forEach(d=>d.addEventListener('toggle',async()=>{const z=d.querySelector('div');if(!d.open||z.innerHTML)return;try{const r=await fetch(`data/lecturas/${d.dataset.id}.md`);if(!r.ok)throw 0;z.innerHTML=(await r.text()).split(/\n+/).filter(Boolean).map(p=>p.startsWith('## ')?`<h4>${esc(p.slice(3))}</h4>`:`<p>${esc(p)}</p>`).join('')}catch{z.innerHTML='';d.open=false}}));
+  document.querySelectorAll('details[data-id]').forEach(d=>d.addEventListener('toggle',async()=>{const z=d.querySelector('div');if(!d.open||z.innerHTML)return;try{const r=await fetch(`data/${d.dataset.dir||'lecturas'}/${d.dataset.id}.md`);if(!r.ok)throw 0;z.innerHTML=(await r.text()).split(/\n+/).filter(Boolean).map(p=>p.startsWith('## ')?`<h4>${esc(p.slice(3))}</h4>`:`<p>${esc(p)}</p>`).join('')}catch{z.innerHTML='';d.open=false}}));
   if(sec==='juegos')Juegos.pintar($('#juegos'),ed);
   if(['portada','cuba','directo','internacional'].includes(sec))$('#main').insertAdjacentHTML('beforeend','<p class="meta">La barra mide cuánto respaldo tiene una noticia, no garantiza que sea verdad. Varios medios que copian una misma fuente cuentan como un solo origen.</p>');
   $('#pie').innerHTML=`<p><b>Redacción: Claude (IA) · Revisión: LunaDoggyBru Studios</b></p><p>Sin anuncios.</p>`;

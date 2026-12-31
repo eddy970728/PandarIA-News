@@ -28,3 +28,13 @@ Periódico personal, sin anuncios. Redacción: Claude (IA) · Revisión: LunaDog
 `{"nivel":1-5,"origenes":n,"motivo":"…","medios":[["Nombre","URL"]]}`
 1 rumor en redes · 2 un solo origen anónimo o testimonios sin verificar · 3 un origen identificado · 4 fuente oficial o dos orígenes · 5 oficial y además verificación independiente.
 Copiar una misma fuente no suma orígenes. Solo se listan medios realmente consultados.
+
+## Reflexiones
+Cada edición trae 3 artículos largos (1.000–1.800 palabras) sobre la actualidad y la historia de Cuba, con temas distintos cada día.
+- Texto en `data/reflexiones/AAAA-MM-DD-N.md` (subtítulos con `## `); ficha en `reflexiones` de la edición: `id, titulo, bajada, minutos, fuentes`.
+- Son opinión y se rotulan así. Datos verificados y enlazados, sin citas inventadas, y se expone con respeto el argumento contrario.
+- No repetir temas de días anteriores.
+
+## José Martí
+Campo `marti` de cada edición: `frase` (del día), `notas` (hechos o textos suyos ligados a la fecha y a la actualidad) y `frases` (unas 6); cada frase lleva `texto, fuente, relacion`.
+- Solo frases textuales comprobadas, con obra y año. Cambian cada día. La relación con hoy es interpretación nuestra, sin poner en boca de Martí lo que no dijo.
