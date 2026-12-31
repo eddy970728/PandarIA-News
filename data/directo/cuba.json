@@ -156,5 +156,58 @@
     }
    }
   ]
+ },
+ {
+  "fecha": "2026-12-31",
+  "hora": "16:50",
+  "titulo": "Videos falsos en circulación y el dólar informal",
+  "puntos": [
+   {
+    "estado": "desmentido",
+    "texto": "Ojo con los videos: varios «del ataque» son falsos. EFE Verifica desmintió, entre otros: explosiones que en realidad son de Israel en 2024, escombros de un accidente aéreo en Filadelfia en 2025, una protesta de marzo en Morón presentada como celebración del bombardeo y soldados que hacían ejercicios en Texas.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Verificación de la agencia EFE, con el origen de cada imagen.",
+     "medios": [
+      [
+       "EFE Verifica en Infobae",
+       "https://www.infobae.com/america/agencias/2026/12/31/las-narrativas-de-desinformacion-que-han-circulado-tras-el-ataque-de-eeuu-a-cuba/"
+      ],
+      [
+       "Verificado",
+       "https://verificado.com.mx/cuba-desinformaciones-ataque-estados-unidos/"
+      ],
+      [
+       "Examedia",
+       "https://www.examedia.com.ar/portada/post/88512682"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Cuba: el dólar informal a 973 pesos. A las 09:00 de este 31 la tasa informal citada era de 973 pesos por dólar, 1.006 por euro y unos 605 por MLC. Es el mercado informal, no una tasa oficial.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "La tasa de referencia del mercado informal tiene un origen principal; otros medios la repiten.",
+     "medios": [
+      [
+       "CiberCuba",
+       "https://www.cibercuba.com/noticias/2026-12-31-u1-e129488-s27061-nid349784-asi-venden-hoy-divisas-cuba-fin-ano-marcado"
+      ],
+      [
+       "Directorio Cubano",
+       "https://www.directoriocubano.info/cuba/dolar-euro-cuba-tasas-de-cambio-31-diciembre-2026/"
+      ],
+      [
+       "elTOQUE (referencia)",
+       "https://eltoque.com/tasas-de-cambio-cuba/dolar"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]

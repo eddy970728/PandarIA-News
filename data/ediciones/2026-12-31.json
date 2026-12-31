@@ -67,6 +67,29 @@
    }
   },
   {
+   "titulo": "Montevideo: hoy los ómnibus terminan temprano y mañana no hay",
+   "estado": "confirmado",
+   "texto": [
+    "Las últimas salidas urbanas de este 31 son entre las 18:00 y las 19:00. El viernes 1 no circulan, por el Día del Trabajador del Transporte.",
+    "La Intendencia pide no sacar residuos desde el mediodía del 31 hasta la primera hora del 2. El estacionamiento tarifado no funciona el 1."
+   ],
+   "fiab": {
+    "nivel": 5,
+    "origenes": 2,
+    "motivo": "Información de la Intendencia publicada por dos medios uruguayos.",
+    "medios": [
+     [
+      "Telenoche",
+      "https://www.telenoche.com.uy/nacionales/asi-funcionaran-los-servicios-la-intendencia-montevideo-este-31-diciembre-y-1-enero-n5409274"
+     ],
+     [
+      "la diaria",
+      "https://ladiaria.com.uy/cotidiana/articulo/2026/12/como-funcionara-el-transporte-en-montevideo-este-31-de-diciembre/"
+     ]
+    ]
+   }
+  },
+  {
    "titulo": "Temporal en el norte de Uruguay: dos muertos y miles de desplazados",
    "estado": "confirmado",
    "texto": [
@@ -411,6 +434,59 @@
       ]
      ]
     }
+   },
+   {
+    "titulo": "Ojo con los videos: varios «del ataque» son falsos",
+    "estado": "desmentido",
+    "texto": [
+     "EFE Verifica desmintió, entre otros: explosiones que en realidad son de Israel en 2024, escombros de un accidente aéreo en Filadelfia en 2025, una protesta de marzo en Morón presentada como celebración del bombardeo y soldados que hacían ejercicios en Texas.",
+     "En Lecturas tienes una guía corta para revisar un video antes de reenviarlo a la familia."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Verificación de la agencia EFE, con el origen de cada imagen.",
+     "medios": [
+      [
+       "EFE Verifica en Infobae",
+       "https://www.infobae.com/america/agencias/2026/12/31/las-narrativas-de-desinformacion-que-han-circulado-tras-el-ataque-de-eeuu-a-cuba/"
+      ],
+      [
+       "Verificado",
+       "https://verificado.com.mx/cuba-desinformaciones-ataque-estados-unidos/"
+      ],
+      [
+       "Examedia",
+       "https://www.examedia.com.ar/portada/post/88512682"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Cuba: el dólar informal a 973 pesos",
+    "estado": "confirmado",
+    "texto": [
+     "A las 09:00 de este 31 la tasa informal citada era de 973 pesos por dólar, 1.006 por euro y unos 605 por MLC. Es el mercado informal, no una tasa oficial."
+    ],
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "La tasa de referencia del mercado informal tiene un origen principal; otros medios la repiten.",
+     "medios": [
+      [
+       "CiberCuba",
+       "https://www.cibercuba.com/noticias/2026-12-31-u1-e129488-s27061-nid349784-asi-venden-hoy-divisas-cuba-fin-ano-marcado"
+      ],
+      [
+       "Directorio Cubano",
+       "https://www.directoriocubano.info/cuba/dolar-euro-cuba-tasas-de-cambio-31-diciembre-2026/"
+      ],
+      [
+       "elTOQUE (referencia)",
+       "https://eltoque.com/tasas-de-cambio-cuba/dolar"
+      ]
+     ]
+    }
    }
   ],
   "internacional": [
@@ -477,6 +553,54 @@
     }
    },
    {
+    "titulo": "Rusia y Ucrania: tregua de Año Nuevo de 48 horas",
+    "estado": "confirmado",
+    "texto": [
+     "France 24 informa de que la tregua parecía respetarse este jueves y de que los ucranianos la reciben con dudas sobre lo que vendrá. Aparte, anota un canje de 350 prisioneros por cada lado con mediación de EE. UU."
+    ],
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Solo vimos titulares de France 24; faltan los términos del acuerdo.",
+     "medios": [
+      [
+       "France 24",
+       "https://www.modernghana.com/videonews/france24/1/780333"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "El mundo ya está entrando en 2027",
+    "estado": "confirmado",
+    "texto": [
+     "Kiritimati, en Kiribati, fue de los primeros lugares; después llegaron Auckland y Sídney, donde se esperaba a un millón de personas junto al puerto. Samoa Americana cerrará casi un día después."
+    ],
+    "fiab": {
+     "nivel": 5,
+     "origenes": 2,
+     "motivo": "Hecho público cubierto por muchos medios.",
+     "medios": [
+      [
+       "Infobae",
+       "https://www.infobae.com/america/mundo/2026/12/31/en-vivo-ano-nuevo-2027-en-el-mundo/"
+      ],
+      [
+       "El Universal",
+       "https://www.eluniversal.com.mx/mundo/oceania-estrena-el-2027-stos-son-los-primeros-paises-en-darle-la-bienvenida-al-ano-nuevo/"
+      ],
+      [
+       "La Silla Rota",
+       "https://lasillarota.com/mundo/2026/12/31/ano-nuevo-nueva-zelanda-y-kiribati-reciben-el-2027-primero-543767.html"
+      ],
+      [
+       "Rosario3",
+       "https://www.rosario3.com/informaciongeneral/el-mundo-recibe-2027-cual-fue-el-primer-pais-en-celebrar-y-como-avanza-el-ano-nuevo-por-el-mapa-20261231-0036.html"
+      ]
+     ]
+    }
+   },
+   {
     "titulo": "Lituania toma el timón de la UE",
     "texto": [
      "El 1 de enero asume la presidencia del Consejo de la Unión Europea. Además, el euro cumple 25 años en billetes y monedas y entran en juego cambios arancelarios para paquetes de tiendas como Temu, Shein o AliExpress."
@@ -486,7 +610,19 @@
       "EFE en Infobae",
       "https://infobae.com/america/agencias/2026/12/31/jueves-31-de-diciembre-de-2026-0800-gmt"
      ]
-    ]
+    ],
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Un solo resumen de agencia revisado.",
+     "medios": [
+      [
+       "EFE en Infobae",
+       "https://infobae.com/america/agencias/2026/12/31/jueves-31-de-diciembre-de-2026-0800-gmt"
+      ]
+     ]
+    },
+    "estado": "confirmado"
    },
    {
     "titulo": "Discursos y fiestas de fin de año",
@@ -498,7 +634,19 @@
       "EFE en Infobae",
       "https://infobae.com/america/agencias/2026/12/31/jueves-31-de-diciembre-de-2026-0800-gmt"
      ]
-    ]
+    ],
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Un solo resumen de agencia revisado.",
+     "medios": [
+      [
+       "EFE en Infobae",
+       "https://infobae.com/america/agencias/2026/12/31/jueves-31-de-diciembre-de-2026-0800-gmt"
+      ]
+     ]
+    },
+    "estado": "confirmado"
    }
   ],
   "latinoamerica": [
@@ -570,7 +718,23 @@
       "EFE en El Dinero",
       "https://eldinero.com.do/392390/latinoamerica-despide-2026-con-argentina-y-chile-en-apuros-y-brasil-en-desaceleracion/"
      ]
-    ]
+    ],
+    "estado": "confirmado",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Datos de Cepal y organismos citados por EFE.",
+     "medios": [
+      [
+       "EFE en El Dinero",
+       "https://eldinero.com.do/392390/latinoamerica-despide-2026-con-argentina-y-chile-en-apuros-y-brasil-en-desaceleracion/"
+      ],
+      [
+       "EFE en Infobae",
+       "https://www.infobae.com/america/agencias/2026/12/18/latinoamerica-despide-2026-con-argentina-y-chile-en-apuros-y-brasil-en-desaceleracion/"
+      ]
+     ]
+    }
    },
    {
     "titulo": "Viudas de Año Viejo y la San Silvestre",
@@ -586,7 +750,19 @@
       "Prensa Latina",
       "https://www.prensa-latina.cu/2026/12/31/primer-boletin-de-deportes-1015/"
      ]
-    ]
+    ],
+    "estado": "confirmado",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Un solo resumen de agencia revisado.",
+     "medios": [
+      [
+       "EFE en Infobae",
+       "https://infobae.com/america/agencias/2026/12/31/jueves-31-de-diciembre-de-2026-0800-gmt"
+      ]
+     ]
+    }
    }
   ],
   "uruguay": [
@@ -627,6 +803,29 @@
     }
    },
    {
+    "titulo": "Montevideo: hoy los ómnibus terminan temprano y mañana no hay",
+    "estado": "confirmado",
+    "texto": [
+     "Las últimas salidas urbanas de este 31 son entre las 18:00 y las 19:00. El viernes 1 no circulan, por el Día del Trabajador del Transporte.",
+     "La Intendencia pide no sacar residuos desde el mediodía del 31 hasta la primera hora del 2. El estacionamiento tarifado no funciona el 1."
+    ],
+    "fiab": {
+     "nivel": 5,
+     "origenes": 2,
+     "motivo": "Información de la Intendencia publicada por dos medios uruguayos.",
+     "medios": [
+      [
+       "Telenoche",
+       "https://www.telenoche.com.uy/nacionales/asi-funcionaran-los-servicios-la-intendencia-montevideo-este-31-diciembre-y-1-enero-n5409274"
+      ],
+      [
+       "la diaria",
+       "https://ladiaria.com.uy/cotidiana/articulo/2026/12/como-funcionara-el-transporte-en-montevideo-este-31-de-diciembre/"
+      ]
+     ]
+    }
+   },
+   {
     "titulo": "El Gordo cayó en Montevideo: 7.597",
     "texto": [
      "Sorteado el 30: primer premio 07597 (160 millones de pesos), segundo 29762 (50 millones) y tercero 27820 (4 millones). Verifica tu billete en el extracto oficial."
@@ -637,7 +836,18 @@
       "https://uruguayaldia.com.uy/gordo-de-fin-de-ano-2026-7-597-gano-los-160-millones-y-cayo-en-montevideo/"
      ]
     ],
-    "estado": "confirmado"
+    "estado": "confirmado",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Un medio; confirma tu billete en el extracto oficial.",
+     "medios": [
+      [
+       "Uruguay al Día",
+       "https://uruguayaldia.com.uy/gordo-de-fin-de-ano-2026-7-597-gano-los-160-millones-y-cayo-en-montevideo/"
+      ]
+     ]
+    }
    },
    {
     "titulo": "Orsi hace balance; la encuesta es menos amable",
@@ -654,7 +864,31 @@
       "UyPress",
       "https://www.uypress.net/Politica/Orsi-cierra-2026-con-49-de-rechazo-y-diez-ministros-con-saldo-negativo-segun-Usina-de-Percepcion-Ciudadana-uc158729"
      ]
-    ]
+    ],
+    "fiab": {
+     "nivel": 3,
+     "origenes": 2,
+     "motivo": "Cifras del propio presidente y una encuesta privada; no verificadas por nosotros.",
+     "medios": [
+      [
+       "El Observador",
+       "https://www.elobservador.com.uy/nacional/se-que-la-seguridad-es-una-las-mayores-preocupaciones-nuestra-gente-orsi-realizo-balance-del-2026-n6068292"
+      ],
+      [
+       "UyPress",
+       "https://www.uypress.net/Politica/Orsi-cierra-2026-con-49-de-rechazo-y-diez-ministros-con-saldo-negativo-segun-Usina-de-Percepcion-Ciudadana-uc158729"
+      ],
+      [
+       "Ámbito",
+       "https://www.ambito.com/uruguay/politica/yamandu-orsi-reivindico-los-avances-su-gestion-este-ano-pero-reconocio-que-aun-queda-mucho-hacer-seguridad-n6359730"
+      ],
+      [
+       "Subrayado",
+       "https://www.subrayado.com.uy/orsi-destaco-la-recuperacion-la-economia-generacion-empleo-mejora-del-ingreso-y-reduccion-la-pobreza-n1026734"
+      ]
+     ]
+    },
+    "estado": "confirmado"
    },
    {
     "titulo": "El tiempo: Nochevieja sin lluvia en Montevideo",
@@ -666,10 +900,67 @@
       "El Observador (Inumet)",
       "https://www.elobservador.com.uy/nacional/festejar-afuera-la-tormenta-como-estara-el-clima-uruguay-este-31-diciembre-y-los-primeros-dias-enero-que-pronostican-inumet-ramis-cisneros-y-bidegain-n6068813"
      ]
-    ]
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Pronóstico basado en Inumet.",
+     "medios": [
+      [
+       "El Observador (Inumet)",
+       "https://www.elobservador.com.uy/nacional/festejar-afuera-la-tormenta-como-estara-el-clima-uruguay-este-31-diciembre-y-los-primeros-dias-enero-que-pronostican-inumet-ramis-cisneros-y-bidegain-n6068813"
+      ]
+     ]
+    },
+    "estado": "confirmado"
    }
   ],
   "economia": [
+   {
+    "titulo": "Uruguay: el dólar cerró en 41,34 pesos",
+    "estado": "confirmado",
+    "texto": [
+     "Según Dow Jones, citado por Infobae. La nota indica una subida de 3,3 % en el día pero solo 0,11 % en la semana; conviene comprobar la cotización del BCU antes de operar."
+    ],
+    "fiab": {
+     "nivel": 2,
+     "origenes": 1,
+     "motivo": "Una sola fuente y con cifras que llaman la atención.",
+     "medios": [
+      [
+       "Infobae",
+       "https://www.infobae.com/noticias/2026/12/31/precio-del-dolar-hoy-en-uruguay-cotizacion-de-cierre-del-31-de-diciembre/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Wall Street cae y el petróleo sube en el último día del año",
+    "estado": "confirmado",
+    "texto": [
+     "A media sesión el S&P 500 bajaba en torno a 1,2 %, el Dow 1,2 % y el Nasdaq 1,4 %, mientras los futuros del crudo subían cerca de 6 % por la mañana. No son datos de cierre.",
+     "Hasta el miércoles, el S&P 500 acumulaba 6,9 % en el año, el Nasdaq 6,4 % y el Dow 3,3 %."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Varios medios financieros coinciden en el sentido; las cifras son intradía.",
+     "medios": [
+      [
+       "Yahoo Finance",
+       "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+      ],
+      [
+       "CNBC",
+       "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
+      ],
+      [
+       "American Bazaar",
+       "https://americanbazaaronline.com/2026/12/31/wall-street-ends-2026-on-edge-495790/"
+      ]
+     ]
+    }
+   },
    {
     "titulo": "Expectativas en Uruguay para 2027",
     "texto": [
@@ -680,7 +971,19 @@
       "Infobae",
       "https://www.infobae.com/noticias/2026/12/31/precio-del-dolar-hoy-en-uruguay-cotizacion-de-apertura-del-31-de-diciembre/"
      ]
-    ]
+    ],
+    "estado": "confirmado",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Un solo medio revisado.",
+     "medios": [
+      [
+       "Infobae",
+       "https://www.infobae.com/noticias/2026/12/31/precio-del-dolar-hoy-en-uruguay-cotizacion-de-apertura-del-31-de-diciembre/"
+      ]
+     ]
+    }
    },
    {
     "titulo": "Balance regional",
@@ -696,7 +999,23 @@
       "EFE en Infobae",
       "https://infobae.com/america/agencias/2026/12/31/jueves-31-de-diciembre-de-2026-0800-gmt"
      ]
-    ]
+    ],
+    "estado": "confirmado",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Un solo medio revisado.",
+     "medios": [
+      [
+       "EFE en El Dinero",
+       "https://eldinero.com.do/392390/latinoamerica-despide-2026-con-argentina-y-chile-en-apuros-y-brasil-en-desaceleracion/"
+      ],
+      [
+       "EFE en Infobae",
+       "https://infobae.com/america/agencias/2026/12/31/jueves-31-de-diciembre-de-2026-0800-gmt"
+      ]
+     ]
+    }
    }
   ],
   "tecnologia": [
@@ -710,7 +1029,19 @@
       "ByteBrief (con enlaces originales)",
       "https://bytebrief.ai/brief/2026-12-31"
      ]
-    ]
+    ],
+    "estado": "sin-confirmar",
+    "fiab": {
+     "nivel": 2,
+     "origenes": 1,
+     "motivo": "Tomado de un agregador; no abrimos los originales.",
+     "medios": [
+      [
+       "ByteBrief (agregador)",
+       "https://bytebrief.ai/brief/2026-12-31"
+      ]
+     ]
+    }
    },
    {
     "titulo": "Un fallo de 26 años en glibc",
@@ -722,7 +1053,19 @@
       "ByteBrief (con enlaces originales)",
       "https://bytebrief.ai/brief/2026-12-31"
      ]
-    ]
+    ],
+    "estado": "sin-confirmar",
+    "fiab": {
+     "nivel": 2,
+     "origenes": 1,
+     "motivo": "Tomado de un agregador; no abrimos los originales.",
+     "medios": [
+      [
+       "ByteBrief (agregador)",
+       "https://bytebrief.ai/brief/2026-12-31"
+      ]
+     ]
+    }
    },
    {
     "titulo": "En breve",
@@ -734,7 +1077,19 @@
       "ByteBrief (con enlaces originales)",
       "https://bytebrief.ai/brief/2026-12-31"
      ]
-    ]
+    ],
+    "estado": "sin-confirmar",
+    "fiab": {
+     "nivel": 2,
+     "origenes": 1,
+     "motivo": "Tomado de un agregador; no abrimos los originales.",
+     "medios": [
+      [
+       "ByteBrief (agregador)",
+       "https://bytebrief.ai/brief/2026-12-31"
+      ]
+     ]
+    }
    }
   ],
   "cultura": [
@@ -751,7 +1106,19 @@
       "El Observador",
       "https://www.elobservador.com.uy/cultura-y-espectaculos/verano-el-cine-enero-y-febrero-estan-cargados-estrenos-la-bola-negra-la-nueva-version-narnia-y-las-peliculas-del-oscar-n6067997"
      ]
-    ]
+    ],
+    "estado": "confirmado",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Un medio revisado; las fechas de estreno pueden cambiar.",
+     "medios": [
+      [
+       "El Observador",
+       "https://www.elobservador.com.uy/cultura-y-espectaculos/verano-el-cine-enero-y-febrero-estan-cargados-estrenos-la-bola-negra-la-nueva-version-narnia-y-las-peliculas-del-oscar-n6067997"
+      ]
+     ]
+    }
    },
    {
     "titulo": "2027 tiene nombre: García Márquez",
@@ -763,21 +1130,44 @@
       "El Tiempo",
       "https://www.eltiempo.com/cultura/las-citas-culturales-del-2027-mas-alla-del-centenario-de-gabo-los-50-anos-de-star-wars-y-medellin-como-capital-mundial-del-libro-3612568"
      ]
-    ]
+    ],
+    "estado": "confirmado",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Un medio revisado; las fechas de estreno pueden cambiar.",
+     "medios": [
+      [
+       "El Tiempo",
+       "https://www.eltiempo.com/cultura/las-citas-culturales-del-2027-mas-alla-del-centenario-de-gabo-los-50-anos-de-star-wars-y-medellin-como-capital-mundial-del-libro-3612568"
+      ]
+     ]
+    }
    }
   ],
   "deportes": [
    {
-    "titulo": "NBA y NFL en el último día del año",
+    "titulo": "NBA: nueve partidos para despedir el año",
+    "estado": "confirmado",
     "texto": [
-     "NBA: Spurs–Hornets, Magic–Pacers, Nuggets–Timberwolves, Lakers–Pelicans y Heat–Thunder. NFL: Bengals–Ravens."
+     "Spurs–Hornets, Bucks–Hawks, Clippers–Cavaliers, Magic–Pacers, Nuggets–Timberwolves, Nets–Kings, Lakers–Pelicans, Heat–Thunder y Knicks–Suns (visitante primero).",
+     "NFL: Bengals–Ravens. Los resultados irán en la próxima edición."
     ],
-    "fuentes": [
-     [
-      "TUDN",
-      "https://www.tudn.com/mas-deportes/partidos-de-hoy-jueves-31-de-diciembre-accion-de-la-nfl-y-la-nba"
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Calendario publicado por ESPN y TUDN.",
+     "medios": [
+      [
+       "ESPN",
+       "https://www.espn.com.co/basquetbol/nba/resultados/_/fecha/20261231"
+      ],
+      [
+       "TUDN",
+       "https://www.tudn.com/mas-deportes/partidos-de-hoy-jueves-31-de-diciembre-accion-de-la-nfl-y-la-nba"
+      ]
      ]
-    ]
+    }
    },
    {
     "titulo": "Béisbol dominicano: semifinal de la Lidom",
@@ -789,7 +1179,19 @@
       "Prensa Latina",
       "https://www.prensa-latina.cu/2026/12/31/primer-boletin-de-deportes-1015/"
      ]
-    ]
+    ],
+    "estado": "confirmado",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Un boletín revisado.",
+     "medios": [
+      [
+       "Prensa Latina",
+       "https://www.prensa-latina.cu/2026/12/31/primer-boletin-de-deportes-1015/"
+      ]
+     ]
+    }
    }
   ],
   "curiosidades": [
@@ -870,6 +1272,18 @@
   ]
  },
  "lecturas": [
+  {
+   "id": "bulos",
+   "titulo": "Antes de reenviar: cómo cazar un video falso",
+   "tipo": "Guía",
+   "minutos": 2,
+   "fuentes": [
+    [
+     "EFE Verifica en Infobae",
+     "https://www.infobae.com/america/agencias/2026/12/31/las-narrativas-de-desinformacion-que-han-circulado-tras-el-ataque-de-eeuu-a-cuba/"
+    ]
+   ]
+  },
   {
    "id": "dictaduras",
    "titulo": "Cómo terminan las dictaduras: seis historias y lo que enseñan",
