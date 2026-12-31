@@ -577,6 +577,69 @@
    "tipo": "Cuento",
    "minutos": 3,
    "fuentes": []
+  },
+  {
+   "id": "muro",
+   "titulo": "La noche en que cayó el Muro",
+   "tipo": "Historia",
+   "minutos": 2,
+   "fuentes": []
+  },
+  {
+   "id": "cuento2",
+   "titulo": "Turno de fin de año",
+   "tipo": "Cuento",
+   "minutos": 3,
+   "fuentes": []
+  },
+  {
+   "id": "holguin",
+   "titulo": "Holguín, la ciudad de los parques",
+   "tipo": "Perfil",
+   "minutos": 1,
+   "fuentes": []
+  },
+  {
+   "id": "son",
+   "titulo": "El son: la música que salió del oriente",
+   "tipo": "Cultura",
+   "minutos": 2,
+   "fuentes": []
+  },
+  {
+   "id": "snow",
+   "titulo": "El médico que interrogó a una bomba de agua",
+   "tipo": "Historia de la medicina",
+   "minutos": 2,
+   "fuentes": []
+  },
+  {
+   "id": "semmelweis",
+   "titulo": "Semmelweis y el lavado de manos",
+   "tipo": "Historia de la medicina",
+   "minutos": 2,
+   "fuentes": []
+  },
+  {
+   "id": "fleming",
+   "titulo": "La penicilina: del descuido al medicamento",
+   "tipo": "Historia de la medicina",
+   "minutos": 2,
+   "fuentes": []
+  },
+  {
+   "id": "voyager",
+   "titulo": "Voyager: la carta que se aleja",
+   "tipo": "Ciencia",
+   "minutos": 1,
+   "fuentes": []
+  },
+  {
+   "id": "mate",
+   "titulo": "El mate, manual para recién llegados",
+   "tipo": "Costumbres",
+   "minutos": 1,
+   "fuentes": []
   }
  ],
  "crucigrama": {
