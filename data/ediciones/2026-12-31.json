@@ -1,0 +1,668 @@
+{
+ "fecha": "2026-12-31",
+ "numero": 1,
+ "portada": [
+  {
+   "titulo": "Blindados y soldados en La Habana en la víspera del Año Nuevo",
+   "texto": [
+    "Un testigo de Reuters y medios independientes reportan vehículos militares armados y soldados apostados en puntos de la capital, incluida la zona de la Plaza de la Revolución. CiberCuba habla además de baterías antiaéreas.",
+    "El ataque estadounidense del 28 de diciembre contra un astillero militar en la bahía de La Habana dejó un herido, según lo informado. Cuba rompió relaciones diplomáticas. El presidente de EE. UU. ha descrito los golpes como limitados y ha escrito que la primera fase no es el final."
+   ],
+   "fuentes": [
+    [
+     "Periódico Cubano",
+     "https://www.periodicocubano.com/movilizacion-militar-en-la-habana-blindados-en-la-plaza-de-la-revolucion-y-soldados-en-otros-puntos-de-la-capital/"
+    ],
+    [
+     "CiberCuba",
+     "https://www.cibercuba.com/noticias/2026-12-31-u1-e13-s27061-nid349805-vehiculos-militares-armados-baterias-antiaereas-soldados"
+    ]
+   ],
+   "estado": "confirmado"
+  },
+  {
+   "titulo": "Temporal en el norte: dos muertos y miles de desplazados",
+   "texto": [
+    "El río Uruguay crecido y lluvias intensas golpearon Salto, donde se registraron 151 mm. El último informe citado del Sinae contaba 2.827 personas desplazadas en Artigas, Salto, Paysandú y Durazno. La presidenta interina, Carolina Cosse, visitó Salto."
+   ],
+   "fuentes": [
+    [
+     "El Observador",
+     "https://www.elobservador.com.uy/nacional/en-fotos-asi-quedo-salto-agua-el-temporal-151-milimetros-y-la-crecida-del-rio-uruguay-que-dejo-dos-muertos-n6068839"
+    ]
+   ],
+   "estado": "confirmado"
+  },
+  {
+   "titulo": "Argentina: al menos 37 muertos por calor extremo",
+   "texto": [
+    "La mayoría de los casos se concentran en Jujuy: 34 personas mayores de 60 años fallecidas en sus casas entre el 24 y el 27 de diciembre. En El Talar la sensación térmica llegó a 55 °C. Salta confirmó tres muertes. Se esperan tormentas fuertes en los próximos días."
+   ],
+   "fuentes": [
+    [
+     "Euronews",
+     "https://es.euronews.com/2026/12/30/una-ola-de-calor-con-sensacion-termica-de-hasta-55-grados-deja-al-menos-37-muertos-en-arge"
+    ]
+   ],
+   "estado": "confirmado"
+  },
+  {
+   "titulo": "Alemania: ocho muertos en el derrumbe de Leverkusen",
+   "texto": [
+    "El edificio se desplomó el lunes 28. Los cuerpos fueron recuperados el miércoles. La Fiscalía de Colonia investiga a un hombre de 56 años, hospitalizado en estado crítico, sospechoso de provocar una explosión que contribuyó al colapso."
+   ],
+   "fuentes": [
+    [
+     "Euronews",
+     "https://es.euronews.com/video/2026/12/31/derrumbe-de-edificio-en-leverkusen-deja-8-muertos-mientras-retiran-los-escombros"
+    ]
+   ],
+   "estado": "confirmado"
+  },
+  {
+   "titulo": "El Pentágono habría pedido planes de contingencia",
+   "texto": [
+    "NBC, citando a un solo funcionario anónimo, informa que se pidió al Comando Sur preparar opciones ante represalias contra Guantánamo y ante un eventual colapso del régimen. Preparar planes no significa que se vayan a ejecutar."
+   ],
+   "fuentes": [
+    [
+     "CiberCuba (cita a NBC)",
+     "https://www.cibercuba.com/noticias/2026-12-31-u1-e199894-s27061-nid349748-pentagono-ordena-al-comando-sur-preparar-planes"
+    ]
+   ],
+   "estado": "sin-confirmar"
+  }
+ ],
+ "secciones": {
+  "cuba": [
+   {
+    "titulo": "Blindados y soldados en La Habana en la víspera del Año Nuevo",
+    "texto": [
+     "Un testigo de Reuters y medios independientes reportan vehículos militares armados y soldados apostados en puntos de la capital, incluida la zona de la Plaza de la Revolución. CiberCuba habla además de baterías antiaéreas.",
+     "El ataque estadounidense del 28 de diciembre contra un astillero militar en la bahía de La Habana dejó un herido, según lo informado. Cuba rompió relaciones diplomáticas. El presidente de EE. UU. ha descrito los golpes como limitados y ha escrito que la primera fase no es el final."
+    ],
+    "fuentes": [
+     [
+      "Periódico Cubano",
+      "https://www.periodicocubano.com/movilizacion-militar-en-la-habana-blindados-en-la-plaza-de-la-revolucion-y-soldados-en-otros-puntos-de-la-capital/"
+     ],
+     [
+      "CiberCuba",
+      "https://www.cibercuba.com/noticias/2026-12-31-u1-e13-s27061-nid349805-vehiculos-militares-armados-baterias-antiaereas-soldados"
+     ]
+    ],
+    "estado": "confirmado"
+   },
+   {
+    "titulo": "El Pentágono habría pedido planes de contingencia",
+    "texto": [
+     "NBC, citando a un solo funcionario anónimo, informa que se pidió al Comando Sur preparar opciones ante represalias contra Guantánamo y ante un eventual colapso del régimen. Preparar planes no significa que se vayan a ejecutar."
+    ],
+    "fuentes": [
+     [
+      "CiberCuba (cita a NBC)",
+      "https://www.cibercuba.com/noticias/2026-12-31-u1-e199894-s27061-nid349748-pentagono-ordena-al-comando-sur-preparar-planes"
+     ]
+    ],
+    "estado": "sin-confirmar"
+   },
+   {
+    "titulo": "Denuncias de movilización forzosa",
+    "texto": [
+     "Crecen las denuncias de familias sobre citaciones y movilización militar de jóvenes, también en la provincia de Holguín."
+    ],
+    "fuentes": [
+     [
+      "14ymedio",
+      "https://www.14ymedio.com/cuba/defiendan-crecen-denuncias-movilizacion-militar_1_1135156.html"
+     ]
+    ],
+    "estado": "sin-confirmar"
+   },
+   {
+    "titulo": "Evacuaciones cerca de instalaciones militares de Holguín",
+    "texto": [
+     "Circulan reportes en redes sobre órdenes de evacuación cerca de instalaciones militares. No hay confirmación oficial ni independiente."
+    ],
+    "fuentes": [
+     [
+      "Periódico Cubano",
+      "https://www.periodicocubano.com/reportan-la-evacuacion-de-comunidades-cercanas-a-instalaciones-militares-de-holguin/"
+     ]
+    ],
+    "estado": "sin-confirmar"
+   },
+   {
+    "titulo": "Apagones en la noche de fin de año",
+    "texto": [
+     "El parte previsto para este 31 anticipaba unos 850 MW de afectación en el pico nocturno. El 30 el déficit máximo fue de 1.512 MW. Son previsiones de la mañana, no mediciones en vivo."
+    ],
+    "fuentes": [
+     [
+      "Directorio Cubano",
+      "https://www.directoriocubano.info/noticias/apagones-cuba-fin-de-ano-2026-actualizacion-20261231/"
+     ]
+    ],
+    "estado": "confirmado"
+   }
+  ],
+  "internacional": [
+   {
+    "titulo": "Alemania: ocho muertos en el derrumbe de Leverkusen",
+    "texto": [
+     "El edificio se desplomó el lunes 28. Los cuerpos fueron recuperados el miércoles. La Fiscalía de Colonia investiga a un hombre de 56 años, hospitalizado en estado crítico, sospechoso de provocar una explosión que contribuyó al colapso."
+    ],
+    "fuentes": [
+     [
+      "Euronews",
+      "https://es.euronews.com/video/2026/12/31/derrumbe-de-edificio-en-leverkusen-deja-8-muertos-mientras-retiran-los-escombros"
+     ]
+    ],
+    "estado": "confirmado"
+   },
+   {
+    "titulo": "California bajo temporal y evacuaciones en Los Ángeles",
+    "texto": [
+     "Una tormenta de invierno obliga a evacuar zonas de Los Ángeles en plena víspera de Año Nuevo."
+    ],
+    "fuentes": [
+     [
+      "EFE en Infobae",
+      "https://infobae.com/america/agencias/2026/12/31/jueves-31-de-diciembre-de-2026-0800-gmt"
+     ]
+    ]
+   },
+   {
+    "titulo": "Lituania toma el timón de la UE",
+    "texto": [
+     "El 1 de enero asume la presidencia del Consejo de la Unión Europea. Además, el euro cumple 25 años en billetes y monedas y entran en juego cambios arancelarios para paquetes de tiendas como Temu, Shein o AliExpress."
+    ],
+    "fuentes": [
+     [
+      "EFE en Infobae",
+      "https://infobae.com/america/agencias/2026/12/31/jueves-31-de-diciembre-de-2026-0800-gmt"
+     ]
+    ]
+   },
+   {
+    "titulo": "Discursos y fiestas de fin de año",
+    "texto": [
+     "Macron ofrece su último mensaje de Año Nuevo como presidente y Xi Jinping pronuncia el suyo. Sídney abrió las celebraciones con sus fuegos artificiales."
+    ],
+    "fuentes": [
+     [
+      "EFE en Infobae",
+      "https://infobae.com/america/agencias/2026/12/31/jueves-31-de-diciembre-de-2026-0800-gmt"
+     ]
+    ]
+   }
+  ],
+  "latinoamerica": [
+   {
+    "titulo": "Argentina: al menos 37 muertos por calor extremo",
+    "texto": [
+     "La mayoría de los casos se concentran en Jujuy: 34 personas mayores de 60 años fallecidas en sus casas entre el 24 y el 27 de diciembre. En El Talar la sensación térmica llegó a 55 °C. Salta confirmó tres muertes. Se esperan tormentas fuertes en los próximos días."
+    ],
+    "fuentes": [
+     [
+      "Euronews",
+      "https://es.euronews.com/2026/12/30/una-ola-de-calor-con-sensacion-termica-de-hasta-55-grados-deja-al-menos-37-muertos-en-arge"
+     ]
+    ],
+    "estado": "confirmado"
+   },
+   {
+    "titulo": "Paraguay: inundaciones asociadas a El Niño",
+    "texto": [
+     "Las crecidas dejan 32 muertos y más de 50.000 familias afectadas, según el resumen de EFE."
+    ],
+    "fuentes": [
+     [
+      "EFE en Infobae",
+      "https://infobae.com/america/agencias/2026/12/31/jueves-31-de-diciembre-de-2026-0800-gmt"
+     ]
+    ]
+   },
+   {
+    "titulo": "Un año de crecimiento flojo",
+    "texto": [
+     "La Cepal recortó a 1,9 % la proyección regional. Brasil se desacelera (1,7 % esperado por el mercado), México crecería 1,9 %, Colombia 2,1 %, Argentina apenas 0,6 % tras entrar en recesión técnica, Chile proyecta una caída de 0,5 % y Cuba de 11,5 %."
+    ],
+    "fuentes": [
+     [
+      "EFE en El Dinero",
+      "https://eldinero.com.do/392390/latinoamerica-despide-2026-con-argentina-y-chile-en-apuros-y-brasil-en-desaceleracion/"
+     ]
+    ]
+   },
+   {
+    "titulo": "Viudas de Año Viejo y la San Silvestre",
+    "texto": [
+     "Quito despide el año con sus «viudas» y São Paulo corre la edición 101 de la São Silvestre. En Ciudad de Guatemala también hubo carrera."
+    ],
+    "fuentes": [
+     [
+      "EFE en Infobae",
+      "https://infobae.com/america/agencias/2026/12/31/jueves-31-de-diciembre-de-2026-0800-gmt"
+     ],
+     [
+      "Prensa Latina",
+      "https://www.prensa-latina.cu/2026/12/31/primer-boletin-de-deportes-1015/"
+     ]
+    ]
+   }
+  ],
+  "uruguay": [
+   {
+    "titulo": "Temporal en el norte: dos muertos y miles de desplazados",
+    "texto": [
+     "El río Uruguay crecido y lluvias intensas golpearon Salto, donde se registraron 151 mm. El último informe citado del Sinae contaba 2.827 personas desplazadas en Artigas, Salto, Paysandú y Durazno. La presidenta interina, Carolina Cosse, visitó Salto."
+    ],
+    "fuentes": [
+     [
+      "El Observador",
+      "https://www.elobservador.com.uy/nacional/en-fotos-asi-quedo-salto-agua-el-temporal-151-milimetros-y-la-crecida-del-rio-uruguay-que-dejo-dos-muertos-n6068839"
+     ]
+    ],
+    "estado": "confirmado"
+   },
+   {
+    "titulo": "El Gordo cayó en Montevideo: 7.597",
+    "texto": [
+     "Sorteado el 30: primer premio 07597 (160 millones de pesos), segundo 29762 (50 millones) y tercero 27820 (4 millones). Verifica tu billete en el extracto oficial."
+    ],
+    "fuentes": [
+     [
+      "Uruguay al Día",
+      "https://uruguayaldia.com.uy/gordo-de-fin-de-ano-2026-7-597-gano-los-160-millones-y-cayo-en-montevideo/"
+     ]
+    ],
+    "estado": "confirmado"
+   },
+   {
+    "titulo": "Orsi hace balance; la encuesta es menos amable",
+    "texto": [
+     "El presidente destacó 95.000 personas menos en pobreza, pobreza infantil de 32,4 % a 24,9 %, desempleo de 6,5 % en octubre y 1.500 policías nuevos. Son cifras de su mensaje.",
+     "Una encuesta de la Usina de Percepción Ciudadana (500 casos) le da 27 % de aprobación y 49 % de desaprobación, con la seguridad como principal crítica (62 %)."
+    ],
+    "fuentes": [
+     [
+      "El Observador",
+      "https://www.elobservador.com.uy/nacional/se-que-la-seguridad-es-una-las-mayores-preocupaciones-nuestra-gente-orsi-realizo-balance-del-2026-n6068292"
+     ],
+     [
+      "UyPress",
+      "https://www.uypress.net/Politica/Orsi-cierra-2026-con-49-de-rechazo-y-diez-ministros-con-saldo-negativo-segun-Usina-de-Percepcion-Ciudadana-uc158729"
+     ]
+    ]
+   },
+   {
+    "titulo": "El tiempo: Nochevieja sin lluvia en Montevideo",
+    "texto": [
+     "31 de diciembre: 10 a 23 °C. 1 de enero: 13 a 26 °C. 2 de enero: 15 a 26 °C."
+    ],
+    "fuentes": [
+     [
+      "El Observador (Inumet)",
+      "https://www.elobservador.com.uy/nacional/festejar-afuera-la-tormenta-como-estara-el-clima-uruguay-este-31-diciembre-y-los-primeros-dias-enero-que-pronostican-inumet-ramis-cisneros-y-bidegain-n6068813"
+     ]
+    ]
+   }
+  ],
+  "economia": [
+   {
+    "titulo": "Expectativas en Uruguay para 2027",
+    "texto": [
+     "La encuesta del Banco Central citada hoy prevé crecimiento del PIB de 1,87 % e inflación de 4,40 %."
+    ],
+    "fuentes": [
+     [
+      "Infobae",
+      "https://www.infobae.com/noticias/2026/12/31/precio-del-dolar-hoy-en-uruguay-cotizacion-de-apertura-del-31-de-diciembre/"
+     ]
+    ]
+   },
+   {
+    "titulo": "Balance regional",
+    "texto": [
+     "Brasil cierra con tasa de interés de 13,75 % e inflación de 4,63 %. Chile ronda el 10 % de desempleo, su máximo en cinco años. El peso mexicano acumula una depreciación cercana al 10 % en 2026."
+    ],
+    "fuentes": [
+     [
+      "EFE en El Dinero",
+      "https://eldinero.com.do/392390/latinoamerica-despide-2026-con-argentina-y-chile-en-apuros-y-brasil-en-desaceleracion/"
+     ],
+     [
+      "EFE en Infobae",
+      "https://infobae.com/america/agencias/2026/12/31/jueves-31-de-diciembre-de-2026-0800-gmt"
+     ]
+    ]
+   }
+  ],
+  "tecnologia": [
+   {
+    "titulo": "Récord de robos en criptomonedas",
+    "texto": [
+     "Chainalysis calcula más de 10.000 millones de dólares perdidos en hackeos en 2026, frente a 4.340 millones en 2025."
+    ],
+    "fuentes": [
+     [
+      "ByteBrief (con enlaces originales)",
+      "https://bytebrief.ai/brief/2026-12-31"
+     ]
+    ]
+   },
+   {
+    "titulo": "Un fallo de 26 años en glibc",
+    "texto": [
+     "Una vulnerabilidad muy antigua en una biblioteca básica de Linux fue hallada con ayuda de agentes de IA y corregida el 8 de diciembre. Actualiza tus sistemas."
+    ],
+    "fuentes": [
+     [
+      "ByteBrief (con enlaces originales)",
+      "https://bytebrief.ai/brief/2026-12-31"
+     ]
+    ]
+   },
+   {
+    "titulo": "En breve",
+    "texto": [
+     "Oracle tomará prestados hasta 15.700 millones de Broadcom para chips destinados a OpenAI. Agencias de EE. UU. advierten que la IA pone en riesgo la criptografía. Un juez deja en pie la ley californiana AB 1709. Firmas financieras italianas sufrieron un ciberataque."
+    ],
+    "fuentes": [
+     [
+      "ByteBrief (con enlaces originales)",
+      "https://bytebrief.ai/brief/2026-12-31"
+     ]
+    ]
+   }
+  ],
+  "cultura": [
+   {
+    "titulo": "Cine del verano: lo que llega en enero",
+    "texto": [
+     "7: «La bola negra», de Javier Calvo y Javier Ambrossi, con Penélope Cruz y Glenn Close; y «Tigre de papel», de James Gray, con Adam Driver y Scarlett Johansson.",
+     "21: «El gran debut», de Jesse Eisenberg, con Julianne Moore; y «Werwulf», de Robert Eggers.",
+     "28: «El tiempo que nos queda», de Ryusuke Hamaguchi; y «Elsinore», con Andrew Scott y Olivia Colman.",
+     "En febrero: «Artificial», de Luca Guadagnino, y «Narnia: El sobrino del mago», de Greta Gerwig."
+    ],
+    "fuentes": [
+     [
+      "El Observador",
+      "https://www.elobservador.com.uy/cultura-y-espectaculos/verano-el-cine-enero-y-febrero-estan-cargados-estrenos-la-bola-negra-la-nueva-version-narnia-y-las-peliculas-del-oscar-n6067997"
+     ]
+    ]
+   },
+   {
+    "titulo": "2027 tiene nombre: García Márquez",
+    "texto": [
+     "Es el año de su centenario. Además: Medellín será Capital Mundial del Libro desde el 23 de abril, se cumplen 200 años de la muerte de Beethoven (26 de marzo) y 50 de «Star Wars». Se espera en español la nueva novela de Murakami."
+    ],
+    "fuentes": [
+     [
+      "El Tiempo",
+      "https://www.eltiempo.com/cultura/las-citas-culturales-del-2027-mas-alla-del-centenario-de-gabo-los-50-anos-de-star-wars-y-medellin-como-capital-mundial-del-libro-3612568"
+     ]
+    ]
+   }
+  ],
+  "deportes": [
+   {
+    "titulo": "NBA y NFL en el último día del año",
+    "texto": [
+     "NBA: Spurs–Hornets, Magic–Pacers, Nuggets–Timberwolves, Lakers–Pelicans y Heat–Thunder. NFL: Bengals–Ravens."
+    ],
+    "fuentes": [
+     [
+      "TUDN",
+      "https://www.tudn.com/mas-deportes/partidos-de-hoy-jueves-31-de-diciembre-accion-de-la-nfl-y-la-nba"
+     ]
+    ]
+   },
+   {
+    "titulo": "Béisbol dominicano: semifinal de la Lidom",
+    "texto": [
+     "Según el boletín de la mañana: Estrellas Orientales y Águilas Cibaeñas 3-1, Leones 2-2."
+    ],
+    "fuentes": [
+     [
+      "Prensa Latina",
+      "https://www.prensa-latina.cu/2026/12/31/primer-boletin-de-deportes-1015/"
+     ]
+    ]
+   }
+  ],
+  "curiosidades": [
+   {
+    "titulo": "El mosquito que solo pica por maternidad",
+    "texto": [
+     "En Aedes aegypti solo la hembra se alimenta de sangre: la necesita para sus huevos. El macho vive de néctar."
+    ],
+    "estado": "curiosidad"
+   },
+   {
+    "titulo": "Una señal que tarda un día",
+    "texto": [
+     "Hablar con Voyager 1 es como enviar una carta por luz: cada mensaje tarda casi 24 horas en llegar y otras tantas en volver."
+    ],
+    "estado": "curiosidad"
+   },
+   {
+    "titulo": "Fin de año a 26 horas de distancia",
+    "texto": [
+     "Entre los primeros y los últimos lugares habitados o no del planeta en cambiar de año hay más de un día, porque los husos horarios van de UTC+14 a UTC−12."
+    ],
+    "estado": "curiosidad"
+   },
+   {
+    "titulo": "Por qué febrero es corto y diciembre no es el décimo",
+    "texto": [
+     "Diciembre viene del latín «decem», diez: en el calendario romano antiguo el año comenzaba en marzo. Febrero quedaba al final y por eso absorbió los ajustes."
+    ],
+    "estado": "curiosidad"
+   },
+   {
+    "titulo": "El saludo que se volvió costumbre",
+    "texto": [
+     "En varios barrios cubanos se despide el año lanzando un cubo de agua a la calle, para que se lleve lo malo. En Ecuador se queman monigotes del año viejo."
+    ],
+    "estado": "curiosidad"
+   }
+  ],
+  "humor": [
+   {
+    "titulo": "Parte oficial: «Todo normal»",
+    "texto": [
+     "La redacción imaginaria del Ministerio de la Normalidad informa que la jornada transcurre normalmente: la luz falta con total normalidad, la cola avanza con normalidad hacia atrás y los tanques de la esquina han salido, normalmente, a tomar el fresco."
+    ],
+    "estado": "satira"
+   },
+   {
+    "titulo": "Se busca refugio antiaéreo con wifi",
+    "texto": [
+     "Vecino consultado asegura estar preparado para cualquier emergencia: lleva años entrenando sin electricidad, sin agua y sin gas. «Lo único para lo que no estoy preparado», dice el personaje, «es para que vengan las tres cosas a la vez»."
+    ],
+    "estado": "satira"
+   },
+   {
+    "titulo": "Clasificados",
+    "texto": [
+     "Cambio discurso de resistencia heroica, poco uso y muy repetido, por una libra de arroz. Abstenerse quienes ofrezcan más discursos."
+    ],
+    "estado": "satira"
+   },
+   {
+    "titulo": "Lo que circula en redes",
+    "texto": [
+     "Tras el ataque se viralizaron parodias y videos hechos con IA sobre la «defensa» de la isla. Puedes verlos en las notas enlazadas; no los reproducimos aquí."
+    ],
+    "fuentes": [
+     [
+      "N Digital",
+      "https://n.com.do/2026/12/28/llegaron-ellos-memes-y-parodias-sobre-cuba-inundan-las-redes-tras-ataque-militar-de-ee-uu/"
+     ],
+     [
+      "Periódico Cubano",
+      "https://www.periodicocubano.com/arcos-y-flechas-para-defender-cuba-regimen-desata-burlas-tras-ataque-de-eeuu/"
+     ]
+    ]
+   }
+  ]
+ },
+ "lecturas": [
+  {
+   "id": "dictaduras",
+   "titulo": "Cómo terminan las dictaduras: seis historias y lo que enseñan",
+   "tipo": "Reportaje",
+   "minutos": 4,
+   "fuentes": []
+  },
+  {
+   "id": "cuba-2026",
+   "titulo": "Cuba 2026: el año que llevó la isla al límite",
+   "tipo": "Balance",
+   "minutos": 2,
+   "fuentes": [
+    [
+     "CubaNet",
+     "https://www.cubanet.org/cuba-al-limite-15-noticias-que-marcaron-el-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "poderes-de-guerra",
+   "titulo": "¿Puede el Congreso frenar a Trump? Guía de los poderes de guerra",
+   "tipo": "Explicador",
+   "minutos": 2,
+   "fuentes": []
+  },
+  {
+   "id": "finlay",
+   "titulo": "Finlay y el mosquito: el médico que tenía razón",
+   "tipo": "Historia de la medicina",
+   "minutos": 2,
+   "fuentes": []
+  },
+  {
+   "id": "ciencia-2026",
+   "titulo": "La ciencia de 2026 en siete paradas",
+   "tipo": "Ciencia",
+   "minutos": 2,
+   "fuentes": [
+    [
+     "elDiario.es",
+     "https://www.eldiario.es/spin/diez-cifras-entender-magnitud-conseguido-ciencia-2026-problemas-todavia-quedan-resolver-pm_1_13755063.html"
+    ],
+    [
+     "El Día",
+     "https://www.eldia.com/informacion-general/diez-logros-cientificos-que-marcaron-el-2026-informacion-general_1798637070"
+    ]
+   ]
+  },
+  {
+   "id": "uruguay-verano",
+   "titulo": "Recibir el año en verano sin pasar por la guardia",
+   "tipo": "Salud",
+   "minutos": 1,
+   "fuentes": [
+    [
+     "Euronews",
+     "https://es.euronews.com/2026/12/30/una-ola-de-calor-con-sensacion-termica-de-hasta-55-grados-deja-al-menos-37-muertos-en-arge"
+    ]
+   ]
+  },
+  {
+   "id": "cuento",
+   "titulo": "La radio de la azotea",
+   "tipo": "Cuento",
+   "minutos": 3,
+   "fuentes": []
+  }
+ ],
+ "crucigrama": {
+  "filas": 10,
+  "columnas": 10,
+  "palabras": [
+   {
+    "r": "CLAVEL",
+    "f": 0,
+    "c": 1,
+    "d": "v",
+    "pista": "Flor de la revolución portuguesa",
+    "n": 1
+   },
+   {
+    "r": "MALECON",
+    "f": 1,
+    "c": 3,
+    "d": "h",
+    "pista": "Muro habanero donde rompe el mar",
+    "n": 2
+   },
+   {
+    "r": "MOSQUITO",
+    "f": 1,
+    "c": 3,
+    "d": "v",
+    "pista": "El intermediario que señaló Finlay",
+    "n": 2
+   },
+   {
+    "r": "GABO",
+    "f": 2,
+    "c": 0,
+    "d": "h",
+    "pista": "Cumpliría cien años en 2027",
+    "n": 3
+   },
+   {
+    "r": "VOYAGER",
+    "f": 3,
+    "c": 9,
+    "d": "v",
+    "pista": "Sonda que ya está a un día luz",
+    "n": 4
+   },
+   {
+    "r": "SALTO",
+    "f": 4,
+    "c": 5,
+    "d": "h",
+    "pista": "Departamento uruguayo golpeado por el temporal",
+    "n": 5
+   },
+   {
+    "r": "APAGON",
+    "f": 4,
+    "c": 6,
+    "d": "v",
+    "pista": "Cuando «se va la corriente»",
+    "n": 6
+   },
+   {
+    "r": "FINLAY",
+    "f": 6,
+    "c": 2,
+    "d": "h",
+    "pista": "Médico cubano de la fiebre amarilla",
+    "n": 7
+   },
+   {
+    "r": "VOTO",
+    "f": 8,
+    "c": 0,
+    "d": "h",
+    "pista": "Con él Chile dijo No en 1988",
+    "n": 8
+   },
+   {
+    "r": "LUNA",
+    "f": 9,
+    "c": 4,
+    "d": "h",
+    "pista": "La rodeó Artemis II",
+    "n": 9
+   }
+  ]
+ }
+}

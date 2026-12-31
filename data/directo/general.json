@@ -1,0 +1,39 @@
+[
+ {
+  "fecha": "2026-12-31",
+  "hora": "15:00",
+  "titulo": "Arranca PandarIA News",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "Temporal en el norte de Uruguay: dos muertos y más de 2.800 desplazados según el último informe citado.",
+    "fuentes": [
+     [
+      "El Observador",
+      "https://www.elobservador.com.uy/nacional/en-fotos-asi-quedo-salto-agua-el-temporal-151-milimetros-y-la-crecida-del-rio-uruguay-que-dejo-dos-muertos-n6068839"
+     ]
+    ]
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Calor extremo en el norte argentino: al menos 37 muertos.",
+    "fuentes": [
+     [
+      "Euronews",
+      "https://es.euronews.com/2026/12/30/una-ola-de-calor-con-sensacion-termica-de-hasta-55-grados-deja-al-menos-37-muertos-en-arge"
+     ]
+    ]
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Ocho muertos en el derrumbe de Leverkusen.",
+    "fuentes": [
+     [
+      "Euronews",
+      "https://es.euronews.com/video/2026/12/31/derrumbe-de-edificio-en-leverkusen-deja-8-muertos-mientras-retiran-los-escombros"
+     ]
+    ]
+   }
+  ]
+ }
+]

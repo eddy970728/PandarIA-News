@@ -1,0 +1,25 @@
+Las dictaduras parecen eternas hasta la víspera de su final. Casi nadie, a comienzos de 1989, anunciaba que antes de Navidad habría cambiado el mapa político de media Europa. Tampoco es cierto lo contrario: muchos regímenes dados por muertos sobrevivieron décadas. Este reportaje repasa seis salidas distintas para entender qué suele pesar cuando un poder cerrado se abre o se rompe.
+
+## Portugal, 1974: los militares cambian de lado
+El Estado Novo, construido por António de Oliveira Salazar, duró más de cuatro décadas. Lo desgastaron sobre todo las guerras coloniales en África: años de combate en Angola, Mozambique y Guinea-Bisáu, sin salida militar visible. Fueron oficiales jóvenes, organizados en el Movimiento de las Fuerzas Armadas, quienes actuaron el 25 de abril de 1974. La señal fue una canción emitida por radio, «Grândola, Vila Morena». La gente salió a la calle pese a que se le pidió quedarse en casa, y los claveles en los fusiles dieron nombre a la revolución. La democracia no llegó de inmediato: hubo dos años de gran tensión hasta la Constitución de 1976. La lección: el golpe puede durar un día; construir instituciones lleva mucho más.
+
+## España, 1975-1978: reforma desde dentro
+Francisco Franco murió en la cama en noviembre de 1975 después de casi cuarenta años. El cambio no llegó por derrota, sino por una negociación entre reformistas del propio régimen y la oposición. Adolfo Suárez, un hombre salido del aparato franquista, impulsó la Ley para la Reforma Política, que las mismas Cortes del régimen aprobaron. En 1977 hubo elecciones libres y en 1978 una Constitución refrendada en las urnas. El proceso convivió con violencia política y con un intento de golpe en 1981. La transición se elogió por el pacto y se discute por lo que dejó sin juzgar.
+
+## Uruguay, 1980-1985: el voto que dijo no
+En 1980 los militares uruguayos sometieron a plebiscito una reforma constitucional que consolidaba su papel. Contaban con el control de casi todo, y perdieron. Ese «No» abrió un camino largo: elecciones internas de los partidos en 1982, el gran acto del Obelisco en 1983, el acuerdo del Club Naval en 1984 y las elecciones de ese año. En marzo de 1985 volvió un gobierno civil. Fue una salida pactada, con líderes proscritos y heridas sobre verdad y justicia que siguieron abiertas durante décadas.
+
+## Polonia, 1980-1989: la sociedad organizada
+El sindicato Solidaridad nació en los astilleros de Gdansk en 1980 y llegó a reunir millones de afiliados. El gobierno impuso la ley marcial en diciembre de 1981 y encarceló a sus dirigentes. Parecía el final. Pero la organización sobrevivió en la clandestinidad, con apoyo de parte de la Iglesia y redes de publicaciones. En 1989, con la economía hundida y una Unión Soviética que ya no estaba dispuesta a intervenir, gobierno y oposición se sentaron en la Mesa Redonda. Las elecciones de junio, solo parcialmente libres, fueron un terremoto. La lección: las redes construidas en los años malos son las que están listas cuando se abre la ventana.
+
+## Chile, 1988: ganar con las reglas del adversario
+La Constitución de Augusto Pinochet preveía un plebiscito sobre su continuidad. Muchos opositores dudaban de participar en un proceso diseñado por la dictadura. Finalmente se unieron, inscribieron votantes, montaron un sistema propio de recuento y ofrecieron una campaña que hablaba de futuro y de alegría. El No ganó en octubre de 1988. Pinochet dejó la presidencia en 1990, pero siguió al mando del Ejército hasta 1998 y conservó amarres institucionales que costó años desmontar.
+
+## Rumania, 1989: el derrumbe violento
+El régimen de Nicolae Ceausescu no negoció. En diciembre de 1989 la represión en Timisoara encendió protestas que llegaron a Bucarest. Cuando parte del Ejército dejó de obedecer, todo cayó en días, con más de mil muertos. El matrimonio Ceausescu fue ejecutado tras un juicio sumario. El poder quedó en manos de figuras que venían del propio partido. La lección es dura: una caída rápida no garantiza una democracia limpia.
+
+## Qué se repite
+Los politólogos no tienen una fórmula, pero hay patrones frecuentes. Primero, las fracturas en la élite: cuando quienes sostienen el poder dejan de creer que les conviene sostenerlo. Segundo, la conducta de las fuerzas armadas en el momento decisivo. Tercero, una oposición capaz de ofrecer un después creíble, incluso para funcionarios que temen represalias. Cuarto, el contexto exterior, que puede ayudar o perjudicar. La presión extranjera por sí sola ha tenido resultados muy dispares: a veces debilita al régimen y a veces le permite envolverse en la bandera.
+
+## Qué significa para Cuba
+Cuba combina una economía en caída, apagones, emigración masiva y malestar visible con un aparato de control experimentado y un partido único. Nada de esta historia permite predecir un desenlace. Sí ayuda a mirar señales concretas en lugar de rumores: deserciones o desobediencia en mandos, divisiones públicas en la dirigencia, negociaciones reconocidas, liberación de presos políticos, capacidad de la sociedad para organizarse y garantías para los civiles. Son las cosas que conviene vigilar.

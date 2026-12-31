@@ -1,0 +1,53 @@
+[
+ {
+  "fecha": "2026-12-31",
+  "hora": "14:39",
+  "titulo": "La Habana militarizada en la víspera de Año Nuevo",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "Vehículos militares y soldados en puntos de la capital.",
+    "fuentes": [
+     [
+      "Periódico Cubano",
+      "https://www.periodicocubano.com/movilizacion-militar-en-la-habana-blindados-en-la-plaza-de-la-revolucion-y-soldados-en-otros-puntos-de-la-capital/"
+     ],
+     [
+      "CiberCuba",
+      "https://www.cibercuba.com/noticias/2026-12-31-u1-e13-s27061-nid349805-vehiculos-militares-armados-baterias-antiaereas-soldados"
+     ]
+    ]
+   },
+   {
+    "estado": "sin-confirmar",
+    "texto": "NBC: el Pentágono pidió planes de contingencia al Comando Sur (una sola fuente anónima).",
+    "fuentes": [
+     [
+      "CiberCuba (cita a NBC)",
+      "https://www.cibercuba.com/noticias/2026-12-31-u1-e199894-s27061-nid349748-pentagono-ordena-al-comando-sur-preparar-planes"
+     ]
+    ]
+   },
+   {
+    "estado": "sin-confirmar",
+    "texto": "Reportes de evacuaciones cerca de instalaciones militares en Holguín.",
+    "fuentes": [
+     [
+      "Periódico Cubano",
+      "https://www.periodicocubano.com/reportan-la-evacuacion-de-comunidades-cercanas-a-instalaciones-militares-de-holguin/"
+     ]
+    ]
+   },
+   {
+    "estado": "sin-confirmar",
+    "texto": "Denuncias de movilización forzosa de jóvenes.",
+    "fuentes": [
+     [
+      "14ymedio",
+      "https://www.14ymedio.com/cuba/defiendan-crecen-denuncias-movilizacion-militar_1_1135156.html"
+     ]
+    ]
+   }
+  ]
+ }
+]
