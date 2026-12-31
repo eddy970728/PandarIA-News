@@ -266,5 +266,127 @@
     }
    }
   ]
+ },
+ {
+  "fecha": "2026-12-31",
+  "hora": "20:11",
+  "titulo": "Dudas sobre la justificación, Holguín oficial y represión",
+  "puntos": [
+   {
+    "estado": "sin-confirmar",
+    "texto": "La CIA habría concluido que los drones cubanos no llegaban a EE. UU.. Según CNN, que cita a tres personas que conocen los informes, una evaluación de los últimos dos meses concluyó que los drones de fabricación cubana no podían alcanzar el territorio continental estadounidense. CBS News lo habría confirmado con dos funcionarios.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 2,
+     "motivo": "Filtración con fuentes anónimas, confirmada por más de una redacción.",
+     "medios": [
+      [
+       "Infodefensa",
+       "https://www.infodefensa.com/texto-diario/mostrar/6150618/informe-cia-concluye-drones-cubanos-no-podian-alcanzar-territorio-continental-estados-unidos-como-aseguro-trump"
+      ],
+      [
+       "The Objective",
+       "https://theobjective.com/internacional/2026-12-31/cia-drones-cubanos-territorios-eeuu/"
+      ],
+      [
+       "Univision",
+       "https://www.univision.com/noticias/estados-unidos/cia-contradice-a-trump-drones-de-cuba-no-podian-llegar-a-estados-unidos-que-descubrio"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "sin-confirmar",
+    "texto": "¿Hay negociación? El NYT dice que Rubio llamó al nieto de Raúl Castro. The New York Times informó de una llamada, la noche del ataque, entre Marco Rubio y Raúl Guillermo Rodríguez Castro, nieto y jefe de escoltas de Raúl Castro. EFE, citando al diario, la describe como breve y de poco contenido.",
+    "fiab": {
+     "nivel": 2,
+     "origenes": 1,
+     "motivo": "Un solo origen (NYT) con fuentes anónimas; Cuba lo niega.",
+     "medios": [
+      [
+       "14ymedio",
+       "https://www.14ymedio.com/cuba/rubio-hablo-nieto-raul-castro-tras-ataque-ee-uu-cuba_1_1135125.html"
+      ],
+      [
+       "EFE en Infobae",
+       "https://www.infobae.com/america/agencias/2026/12/29/rubio-hablo-con-el-nieto-de-raul-castro-tras-el-ataque-de-estados-unidos-a-cuba/"
+      ],
+      [
+       "CBS News",
+       "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Holguín, lo oficial: visita para revisar la defensa y las reservas. El 30 de diciembre Salvador Valdés Mesa recorrió Holguín para revisar la protección de la población, la incorporación de reservistas a las unidades y las misiones de las brigadas de producción y defensa. Lo acompañaron el presidente del Consejo de Defensa Provincial y el jefe del Ejército Oriental.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Lo publica la prensa estatal; es una misma información repetida.",
+     "medios": [
+      [
+       "Canal Caribe",
+       "https://www.canalcaribe.icrt.cu/comprueban-alistamiento-del-sistema-defensivo-territorial-en-holguin/"
+      ],
+      [
+       "Radio Rebelde",
+       "https://www.radiorebelde.cu/vicepresidente-del-consejo-de-defensa-nacional-comprueba-alistamiento-del-sistema-defensivo-territorial-en-holguin-30122026/"
+      ],
+      [
+       "Radio Habana Cuba",
+       "https://www.radiohc.cu/vicepresidente-del-consejo-de-defensa-nacional-comprueba-sistema-defensivo-en-holguin/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Cuesta Morúa sale del calabozo, pero queda en arresto domiciliario. El opositor fue liberado el 30 de diciembre tras 57 horas detenido en Alamar, según el Consejo para la Transición Democrática en Cuba. Lo acusan de «instigación a delinquir», con arresto domiciliario y multa de 7.000 pesos.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 3,
+     "motivo": "Fuente directa del afectado y casos con nombre; los totales varían.",
+     "medios": [
+      [
+       "14ymedio",
+       "https://www.14ymedio.com/cuba/liberado-despues-detencion-57-horas-cuesta-morua-arresto-domiciliario_1_1135172.html"
+      ],
+      [
+       "Diario de Cuba",
+       "https://diariodecuba.com/derechos-humanos/1798715464_70527.html"
+      ],
+      [
+       "Euronews",
+       "https://es.euronews.com/2026/12/31/cuba-libera-al-opositor-manuel-cuesta-morua-pero-lo-mantiene-bajo-arresto-domiciliario"
+      ],
+      [
+       "CubaNet",
+       "https://www.cubanet.org/cuba-al-menos-cuatro-detenidos-el-dia-del-ataque-de-ee-uu-a-una-instalacion-militar/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "EE. UU. advierte que deportará cubanos a terceros países. Tom Homan, responsable de fronteras de la Casa Blanca, dijo que si La Habana no los recibe, los cubanos con orden de deportación irán a África o Sudamérica. No precisó países, cifras ni fechas.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Declaración pública textual de un funcionario.",
+     "medios": [
+      [
+       "Univision",
+       "https://www.univision.com/local/miami-wltv/cubanos-con-ordenes-de-deportacion-podrian-terminar-en-africa-o-sudamerica-tras-ruptura-entre-cuba-y-ee-uu"
+      ],
+      [
+       "El Tiempo",
+       "https://www.eltiempo.com/mundo/eeuu-y-canada/estados-unidos-deportara-a-inmigrantes-cubanos-a-otros-paises-si-la-habana-se-niega-a-recibirlos-tras-la-ruptura-de-relaciones-bilaterales-3612917"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]

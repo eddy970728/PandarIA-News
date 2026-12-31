@@ -263,5 +263,88 @@
     }
    }
   ]
+ },
+ {
+  "fecha": "2026-12-31",
+  "hora": "20:11",
+  "titulo": "Irán, Venezuela, Nicaragua y el petróleo",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "Irán: Trump estudia nuevos ataques y Teherán dice estar listo. Trump reunió el 30 a su equipo de seguridad. CNN, The New York Times y Axios informan de que estudia reanudar grandes operaciones; no ha decidido. El canciller iraní respondió que sus fuerzas están preparadas.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 3,
+     "motivo": "La reunión está confirmada por varias redacciones; el ataque no está decidido.",
+     "medios": [
+      [
+       "CNN",
+       "https://www.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump"
+      ],
+      [
+       "Axios",
+       "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+      ],
+      [
+       "NYT en Seattle Times",
+       "https://www.seattletimes.com/nation-world/trump-weighing-new-round-of-major-strikes-against-iran/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Venezuela guarda silencio sobre Cuba. El principal aliado de La Habana hasta enero no ha condenado públicamente el ataque. Delcy Rodríguez habló el 28 a las Fuerzas Armadas sin mencionarlo y firmó una amnistía tributaria.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 2,
+     "motivo": "Ausencia de declaración recogida por dos medios.",
+     "medios": [
+      [
+       "Latin Times",
+       "https://www.latintimes.com/venezuela-rewrites-its-tax-rules-delcy-rodriguez-stays-silent-us-strike-cuba-603611"
+      ],
+      [
+       "elDiario.es",
+       "https://www.eldiario.es/internacional/ataque-eeuu-cuba-directo-trump-amenaza-nuevas-agresiones-si-hay-respuesta-habana_133_13761118.html"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Nicaragua: Murillo alude a Cuba, Ortega sigue sin aparecer. Rosario Murillo se refirió brevemente a Cuba sin nombrar a Washington; Ortega cumplía 50 días sin apariciones. Al menos 32 nicaragüenses empezarán 2027 en desaparición forzada, según un mecanismo de presos políticos citado por La Prensa.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Prensa independiente y registro documentado.",
+     "medios": [
+      [
+       "Infobae",
+       "https://www.infobae.com/nicaragua/2026/12/30/la-codictadora-rosario-murillo-se-refirio-a-cuba-y-mantuvo-el-silencio-sobre-los-50-dias-sin-apariciones-de-ortega/"
+      ],
+      [
+       "La Prensa",
+       "https://www.laprensani.com/2026/12/31/politica/3828597-presos-politicos-nicaragua-desaparecidos-2027"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "El petróleo cierra 2026 con su mayor subida anual en cinco años. El 31 el Brent subió 7 % hasta 90,33 dólares y el WTI 5,9 % hasta 80,87. En el año acumulan 48 % y 41 %. Para Cuba, que importa combustible, un crudo caro encarece cada barco.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Datos de mercado vistos en un medio.",
+     "medios": [
+      [
+       "CNBC",
+       "https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]
