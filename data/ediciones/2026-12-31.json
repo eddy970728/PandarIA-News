@@ -67,29 +67,6 @@
    }
   },
   {
-   "titulo": "Montevideo: hoy los ómnibus terminan temprano y mañana no hay",
-   "estado": "confirmado",
-   "texto": [
-    "Las últimas salidas urbanas de este 31 son entre las 18:00 y las 19:00. El viernes 1 no circulan, por el Día del Trabajador del Transporte.",
-    "La Intendencia pide no sacar residuos desde el mediodía del 31 hasta la primera hora del 2. El estacionamiento tarifado no funciona el 1."
-   ],
-   "fiab": {
-    "nivel": 5,
-    "origenes": 2,
-    "motivo": "Información de la Intendencia publicada por dos medios uruguayos.",
-    "medios": [
-     [
-      "Telenoche",
-      "https://www.telenoche.com.uy/nacionales/asi-funcionaran-los-servicios-la-intendencia-montevideo-este-31-diciembre-y-1-enero-n5409274"
-     ],
-     [
-      "la diaria",
-      "https://ladiaria.com.uy/cotidiana/articulo/2026/12/como-funcionara-el-transporte-en-montevideo-este-31-de-diciembre/"
-     ]
-    ]
-   }
-  },
-  {
    "titulo": "Temporal en Uruguay: tres muertes y 2.879 desplazados",
    "estado": "confirmado",
    "texto": [
@@ -252,6 +229,36 @@
       [
        "El Comercio",
        "https://www.elcomercio.com/actualidad/mundo/cuba-enfrenta-nueva-alerta-tension-estados-unidos/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Estados Unidos lanza una alerta para el Caribe por la situación en Cuba",
+    "estado": "confirmado",
+    "texto": [
+     "Alerta de EE. UU. para el Caribe: el Departamento de Estado describe la situación en Cuba como «compleja e impredecible», avisa de posibles afectaciones al transporte aéreo y pide evitar multitudes y manifestaciones. Según ABC, un aviso aparte para Cuba pide a los estadounidenses reducir su exposición, considerar resguardarse y considerar salir del país."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Aviso oficial de EE. UU. recogido por varios medios; no pudimos abrir la página de la embajada.",
+     "medios": [
+      [
+       "ABC News",
+       "https://abcnews.com/US/us-state-department-issues-rare-regional-warning-caribbean/story?id=139281803"
+      ],
+      [
+       "Yahoo News",
+       "https://www.yahoo.com/news/us/articles/us-state-department-issues-rare-163716960.html"
+      ],
+      [
+       "6abc",
+       "https://6abc.com/story/us-cuba-news-state-department-issues-rare-regional-travel-warning-caribbean-strikes/20213416/"
+      ],
+      [
+       "WEIS",
+       "https://weisradio.com/2026/12/31/us-state-department-issues-rare-regional-warning-for-caribbean-after-cuba-attack/"
       ]
      ]
     }
@@ -490,32 +497,47 @@
   ],
   "internacional": [
    {
-    "titulo": "Alemania: ocho muertos en el derrumbe de Leverkusen",
+    "titulo": "Rusia y Ucrania: tregua de Año Nuevo de 48 horas",
     "estado": "confirmado",
     "texto": [
-     "El edificio de apartamentos se desplomó el lunes 28. Una persona salió por sus medios y tres fueron rescatadas; los últimos cuerpos se recuperaron el miércoles.",
-     "La Fiscalía investiga a un residente de 56 años, hospitalizado en estado crítico, como sospechoso de haber provocado una explosión. La causa no está determinada y se presume su inocencia."
+     "France 24 informa de que la tregua parecía respetarse este jueves y de que los ucranianos la reciben con dudas sobre lo que vendrá. Aparte, anota un canje de 350 prisioneros por cada lado con mediación de EE. UU."
     ],
     "fiab": {
-     "nivel": 5,
-     "origenes": 2,
-     "motivo": "Autoridades alemanas y varias agencias y diarios coinciden.",
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Solo vimos titulares de France 24; faltan los términos del acuerdo.",
      "medios": [
       [
-       "Israel Hayom (cita a Bild)",
-       "https://www.israelhayom.com/2026/12/30/leverkusen-apartment-building-collapse-eight-dead"
+       "France 24",
+       "https://www.modernghana.com/videonews/france24/1/780333"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Un año de crecimiento flojo",
+    "texto": [
+     "La Cepal recortó a 1,9 % la proyección regional. Brasil se desacelera (1,7 % esperado por el mercado), México crecería 1,9 %, Colombia 2,1 %, Argentina apenas 0,6 % tras entrar en recesión técnica, Chile proyecta una caída de 0,5 % y Cuba de 11,5 %."
+    ],
+    "fuentes": [
+     [
+      "EFE en El Dinero",
+      "https://eldinero.com.do/392390/latinoamerica-despide-2026-con-argentina-y-chile-en-apuros-y-brasil-en-desaceleracion/"
+     ]
+    ],
+    "estado": "confirmado",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Datos de Cepal y organismos citados por EFE.",
+     "medios": [
+      [
+       "EFE en El Dinero",
+       "https://eldinero.com.do/392390/latinoamerica-despide-2026-con-argentina-y-chile-en-apuros-y-brasil-en-desaceleracion/"
       ],
       [
-       "AOL",
-       "https://www.aol.com/articles/resident-investigated-eight-killed-german-113034000.html"
-      ],
-      [
-       "SANA",
-       "https://sana.sy/en/international/2372622/"
-      ],
-      [
-       "Euronews",
-       "https://es.euronews.com/video/2026/12/31/derrumbe-de-edificio-en-leverkusen-deja-8-muertos-mientras-retiran-los-escombros"
+       "EFE en Infobae",
+       "https://www.infobae.com/america/agencias/2026/12/18/latinoamerica-despide-2026-con-argentina-y-chile-en-apuros-y-brasil-en-desaceleracion/"
       ]
      ]
     }
@@ -552,19 +574,125 @@
     }
    },
    {
-    "titulo": "Rusia y Ucrania: tregua de Año Nuevo de 48 horas",
+    "titulo": "Paraguay: 32 muertos y más de 250.000 afectados por las inundaciones",
     "estado": "confirmado",
     "texto": [
-     "France 24 informa de que la tregua parecía respetarse este jueves y de que los ucranianos la reciben con dudas sobre lo que vendrá. Aparte, anota un canje de 350 prisioneros por cada lado con mediación de EE. UU."
+     "El balance del 31 habla de unas 256.000 personas afectadas (51.248 familias) y 32 muertes, 13 de ellas por tormentas.",
+     "En Alberdi el río llegó a 10,97 m; un funcionario de Obras Públicas sostiene que el muro, de unos 12,4 m, no corre riesgo. En Asunción el río marcó 9,39 m, por encima del récord de 1983. No se espera bajada antes de enero avanzado."
     ],
     "fiab": {
-     "nivel": 3,
+     "nivel": 4,
      "origenes": 1,
-     "motivo": "Solo vimos titulares de France 24; faltan los términos del acuerdo.",
+     "motivo": "Cifras atribuidas a autoridades paraguayas; las encontramos en pocos medios.",
      "medios": [
       [
-       "France 24",
-       "https://www.modernghana.com/videonews/france24/1/780333"
+       "Latin Times",
+       "https://www.latintimes.com/paraguay-alberdi-flood-wall-river-evacuation-603748"
+      ],
+      [
+       "EFE en Infobae",
+       "https://infobae.com/america/agencias/2026/12/31/jueves-31-de-diciembre-de-2026-0800-gmt"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Argentina: al menos 40 muertes asociadas al calor extremo",
+    "estado": "confirmado",
+    "texto": [
+     "Jujuy informó 34 muertes de mayores de 60 años entre el 24 y el 27 de diciembre, muy por encima de las 6 del mismo período de 2025. Salta informó 6.",
+     "En Chaco y Tucumán hay otras muertes en estudio, sin relación causal confirmada. En El Talar la sensación térmica llegó a 55 °C. Tucumán multó a su distribuidora eléctrica por cortes."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Cifras de autoridades sanitarias de Jujuy y Salta. Aún no hay balance nacional ni se sabe cuántas fueron por golpe de calor.",
+     "medios": [
+      [
+       "elDiarioAR",
+       "https://www.eldiarioar.com/sociedad/medio-ambiente/ola-calor-norte-argentino-hay-40-muertos-vinculan-temperaturas-extremas_1_13766857.html"
+      ],
+      [
+       "La Nación",
+       "https://www.lanacion.com.ar/sociedad/jujuy-murieron-34-adultos-mayores-durante-la-ola-de-calor-con-sensacion-termica-de-55c-nid30122026/"
+      ],
+      [
+       "Infobae",
+       "https://www.infobae.com/sociedad/2026/12/28/ola-de-calor-en-jujuy-el-same-confirmo-que-murieron-34-adultos-mayores-en-cuatro-dias-por-las-altas-temperaturas/"
+      ],
+      [
+       "MDZ",
+       "https://www.mdzol.com/sociedad/2026/12/29/jujuy-34-muertes-por-la-ola-de-calor-en-cuatro-dias-segun-el-same-2005348.html"
+      ],
+      [
+       "Diario Libre",
+       "https://www.diariolibre.com/mundo/america-latina/2026/12/30/ola-de-calor-argentina-causa-muertes-en-jujuy-y-salta/3762455"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Temporal en Uruguay: tres muertes y 2.879 desplazados",
+    "estado": "confirmado",
+    "texto": [
+     "Uruguay: los desplazados por las inundaciones suben a 2.879 (527 evacuados y 2.352 autoevacuados), con 1.054 viviendas afectadas, según el Sinae. A las dos muertes de Salto se suma la de un tripulante al volcar un remolcador en el puerto de Colonia durante el temporal.",
+     "El episodio de lluvias comenzó el 25 y se agravó la madrugada del 30, cuando murieron dos personas en Salto. Allí se registraron 151 mm y el río Uruguay creció."
+    ],
+    "fiab": {
+     "nivel": 5,
+     "origenes": 2,
+     "motivo": "Dato oficial del Sinae y cobertura de medios de Uruguay y Argentina.",
+     "medios": [
+      [
+       "EFE en Infobae",
+       "https://www.infobae.com/america/agencias/2026/12/31/aumentan-a-2879-los-desplazados-por-las-inundaciones-en-uruguay/"
+      ],
+      [
+       "Infobae",
+       "https://www.infobae.com/america/america-latina/2026/12/31/tres-muertos-y-miles-de-evacuados-en-uruguay-por-un-fuerte-temporal-que-provoco-inundaciones-y-destrozos/"
+      ],
+      [
+       "El Observador",
+       "https://www.elobservador.com.uy/nacional/tragedia-el-puerto-colonia-buquebus-suspendio-frecuencias-uruguay-y-argentina-y-remolcador-siniestrado-se-hundio-n6068815"
+      ],
+      [
+       "La Nación",
+       "https://www.lanacion.com.ar/el-mundo/murio-un-trabajador-de-buquebus-al-volcar-un-remolcador-en-pleno-temporal-nid30122026/"
+      ],
+      [
+       "Subrayado",
+       "https://www.subrayado.com.uy/movilizacion-y-paro-sindicatos-maritimos-ingreso-al-puerto-montevideo-muerte-un-trabajador-colonia-n1027358"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Alemania: ocho muertos en el derrumbe de Leverkusen",
+    "estado": "confirmado",
+    "texto": [
+     "El edificio de apartamentos se desplomó el lunes 28. Una persona salió por sus medios y tres fueron rescatadas; los últimos cuerpos se recuperaron el miércoles.",
+     "La Fiscalía investiga a un residente de 56 años, hospitalizado en estado crítico, como sospechoso de haber provocado una explosión. La causa no está determinada y se presume su inocencia."
+    ],
+    "fiab": {
+     "nivel": 5,
+     "origenes": 2,
+     "motivo": "Autoridades alemanas y varias agencias y diarios coinciden.",
+     "medios": [
+      [
+       "Israel Hayom (cita a Bild)",
+       "https://www.israelhayom.com/2026/12/30/leverkusen-apartment-building-collapse-eight-dead"
+      ],
+      [
+       "AOL",
+       "https://www.aol.com/articles/resident-investigated-eight-killed-german-113034000.html"
+      ],
+      [
+       "SANA",
+       "https://sana.sy/en/international/2372622/"
+      ],
+      [
+       "Euronews",
+       "https://es.euronews.com/video/2026/12/31/derrumbe-de-edificio-en-leverkusen-deja-8-muertos-mientras-retiran-los-escombros"
       ]
      ]
     }
@@ -646,94 +774,6 @@
      ]
     },
     "estado": "confirmado"
-   }
-  ],
-  "latinoamerica": [
-   {
-    "titulo": "Argentina: al menos 40 muertes asociadas al calor extremo",
-    "estado": "confirmado",
-    "texto": [
-     "Jujuy informó 34 muertes de mayores de 60 años entre el 24 y el 27 de diciembre, muy por encima de las 6 del mismo período de 2025. Salta informó 6.",
-     "En Chaco y Tucumán hay otras muertes en estudio, sin relación causal confirmada. En El Talar la sensación térmica llegó a 55 °C. Tucumán multó a su distribuidora eléctrica por cortes."
-    ],
-    "fiab": {
-     "nivel": 4,
-     "origenes": 2,
-     "motivo": "Cifras de autoridades sanitarias de Jujuy y Salta. Aún no hay balance nacional ni se sabe cuántas fueron por golpe de calor.",
-     "medios": [
-      [
-       "elDiarioAR",
-       "https://www.eldiarioar.com/sociedad/medio-ambiente/ola-calor-norte-argentino-hay-40-muertos-vinculan-temperaturas-extremas_1_13766857.html"
-      ],
-      [
-       "La Nación",
-       "https://www.lanacion.com.ar/sociedad/jujuy-murieron-34-adultos-mayores-durante-la-ola-de-calor-con-sensacion-termica-de-55c-nid30122026/"
-      ],
-      [
-       "Infobae",
-       "https://www.infobae.com/sociedad/2026/12/28/ola-de-calor-en-jujuy-el-same-confirmo-que-murieron-34-adultos-mayores-en-cuatro-dias-por-las-altas-temperaturas/"
-      ],
-      [
-       "MDZ",
-       "https://www.mdzol.com/sociedad/2026/12/29/jujuy-34-muertes-por-la-ola-de-calor-en-cuatro-dias-segun-el-same-2005348.html"
-      ],
-      [
-       "Diario Libre",
-       "https://www.diariolibre.com/mundo/america-latina/2026/12/30/ola-de-calor-argentina-causa-muertes-en-jujuy-y-salta/3762455"
-      ]
-     ]
-    }
-   },
-   {
-    "titulo": "Paraguay: 32 muertos y más de 250.000 afectados por las inundaciones",
-    "estado": "confirmado",
-    "texto": [
-     "El balance del 31 habla de unas 256.000 personas afectadas (51.248 familias) y 32 muertes, 13 de ellas por tormentas.",
-     "En Alberdi el río llegó a 10,97 m; un funcionario de Obras Públicas sostiene que el muro, de unos 12,4 m, no corre riesgo. En Asunción el río marcó 9,39 m, por encima del récord de 1983. No se espera bajada antes de enero avanzado."
-    ],
-    "fiab": {
-     "nivel": 4,
-     "origenes": 1,
-     "motivo": "Cifras atribuidas a autoridades paraguayas; las encontramos en pocos medios.",
-     "medios": [
-      [
-       "Latin Times",
-       "https://www.latintimes.com/paraguay-alberdi-flood-wall-river-evacuation-603748"
-      ],
-      [
-       "EFE en Infobae",
-       "https://infobae.com/america/agencias/2026/12/31/jueves-31-de-diciembre-de-2026-0800-gmt"
-      ]
-     ]
-    }
-   },
-   {
-    "titulo": "Un año de crecimiento flojo",
-    "texto": [
-     "La Cepal recortó a 1,9 % la proyección regional. Brasil se desacelera (1,7 % esperado por el mercado), México crecería 1,9 %, Colombia 2,1 %, Argentina apenas 0,6 % tras entrar en recesión técnica, Chile proyecta una caída de 0,5 % y Cuba de 11,5 %."
-    ],
-    "fuentes": [
-     [
-      "EFE en El Dinero",
-      "https://eldinero.com.do/392390/latinoamerica-despide-2026-con-argentina-y-chile-en-apuros-y-brasil-en-desaceleracion/"
-     ]
-    ],
-    "estado": "confirmado",
-    "fiab": {
-     "nivel": 4,
-     "origenes": 1,
-     "motivo": "Datos de Cepal y organismos citados por EFE.",
-     "medios": [
-      [
-       "EFE en El Dinero",
-       "https://eldinero.com.do/392390/latinoamerica-despide-2026-con-argentina-y-chile-en-apuros-y-brasil-en-desaceleracion/"
-      ],
-      [
-       "EFE en Infobae",
-       "https://www.infobae.com/america/agencias/2026/12/18/latinoamerica-despide-2026-con-argentina-y-chile-en-apuros-y-brasil-en-desaceleracion/"
-      ]
-     ]
-    }
    },
    {
     "titulo": "Viudas de Año Viejo y la San Silvestre",
@@ -764,174 +804,7 @@
     }
    }
   ],
-  "uruguay": [
-   {
-    "titulo": "Temporal en Uruguay: tres muertes y 2.879 desplazados",
-    "estado": "confirmado",
-    "texto": [
-     "Uruguay: los desplazados por las inundaciones suben a 2.879 (527 evacuados y 2.352 autoevacuados), con 1.054 viviendas afectadas, según el Sinae. A las dos muertes de Salto se suma la de un tripulante al volcar un remolcador en el puerto de Colonia durante el temporal.",
-     "El episodio de lluvias comenzó el 25 y se agravó la madrugada del 30, cuando murieron dos personas en Salto. Allí se registraron 151 mm y el río Uruguay creció."
-    ],
-    "fiab": {
-     "nivel": 5,
-     "origenes": 2,
-     "motivo": "Dato oficial del Sinae y cobertura de medios de Uruguay y Argentina.",
-     "medios": [
-      [
-       "EFE en Infobae",
-       "https://www.infobae.com/america/agencias/2026/12/31/aumentan-a-2879-los-desplazados-por-las-inundaciones-en-uruguay/"
-      ],
-      [
-       "Infobae",
-       "https://www.infobae.com/america/america-latina/2026/12/31/tres-muertos-y-miles-de-evacuados-en-uruguay-por-un-fuerte-temporal-que-provoco-inundaciones-y-destrozos/"
-      ],
-      [
-       "El Observador",
-       "https://www.elobservador.com.uy/nacional/tragedia-el-puerto-colonia-buquebus-suspendio-frecuencias-uruguay-y-argentina-y-remolcador-siniestrado-se-hundio-n6068815"
-      ],
-      [
-       "La Nación",
-       "https://www.lanacion.com.ar/el-mundo/murio-un-trabajador-de-buquebus-al-volcar-un-remolcador-en-pleno-temporal-nid30122026/"
-      ],
-      [
-       "Subrayado",
-       "https://www.subrayado.com.uy/movilizacion-y-paro-sindicatos-maritimos-ingreso-al-puerto-montevideo-muerte-un-trabajador-colonia-n1027358"
-      ]
-     ]
-    }
-   },
-   {
-    "titulo": "Montevideo: hoy los ómnibus terminan temprano y mañana no hay",
-    "estado": "confirmado",
-    "texto": [
-     "Las últimas salidas urbanas de este 31 son entre las 18:00 y las 19:00. El viernes 1 no circulan, por el Día del Trabajador del Transporte.",
-     "La Intendencia pide no sacar residuos desde el mediodía del 31 hasta la primera hora del 2. El estacionamiento tarifado no funciona el 1."
-    ],
-    "fiab": {
-     "nivel": 5,
-     "origenes": 2,
-     "motivo": "Información de la Intendencia publicada por dos medios uruguayos.",
-     "medios": [
-      [
-       "Telenoche",
-       "https://www.telenoche.com.uy/nacionales/asi-funcionaran-los-servicios-la-intendencia-montevideo-este-31-diciembre-y-1-enero-n5409274"
-      ],
-      [
-       "la diaria",
-       "https://ladiaria.com.uy/cotidiana/articulo/2026/12/como-funcionara-el-transporte-en-montevideo-este-31-de-diciembre/"
-      ]
-     ]
-    }
-   },
-   {
-    "titulo": "El Gordo cayó en Montevideo: 7.597",
-    "texto": [
-     "Sorteado el 30: primer premio 07597 (160 millones de pesos), segundo 29762 (50 millones) y tercero 27820 (4 millones). Verifica tu billete en el extracto oficial."
-    ],
-    "fuentes": [
-     [
-      "Uruguay al Día",
-      "https://uruguayaldia.com.uy/gordo-de-fin-de-ano-2026-7-597-gano-los-160-millones-y-cayo-en-montevideo/"
-     ]
-    ],
-    "estado": "confirmado",
-    "fiab": {
-     "nivel": 3,
-     "origenes": 1,
-     "motivo": "Un medio; confirma tu billete en el extracto oficial.",
-     "medios": [
-      [
-       "Uruguay al Día",
-       "https://uruguayaldia.com.uy/gordo-de-fin-de-ano-2026-7-597-gano-los-160-millones-y-cayo-en-montevideo/"
-      ]
-     ]
-    }
-   },
-   {
-    "titulo": "Orsi hace balance; la encuesta es menos amable",
-    "texto": [
-     "El presidente destacó 95.000 personas menos en pobreza, pobreza infantil de 32,4 % a 24,9 %, desempleo de 6,5 % en octubre y 1.500 policías nuevos. Son cifras de su mensaje.",
-     "Una encuesta de la Usina de Percepción Ciudadana (500 casos) le da 27 % de aprobación y 49 % de desaprobación, con la seguridad como principal crítica (62 %)."
-    ],
-    "fuentes": [
-     [
-      "El Observador",
-      "https://www.elobservador.com.uy/nacional/se-que-la-seguridad-es-una-las-mayores-preocupaciones-nuestra-gente-orsi-realizo-balance-del-2026-n6068292"
-     ],
-     [
-      "UyPress",
-      "https://www.uypress.net/Politica/Orsi-cierra-2026-con-49-de-rechazo-y-diez-ministros-con-saldo-negativo-segun-Usina-de-Percepcion-Ciudadana-uc158729"
-     ]
-    ],
-    "fiab": {
-     "nivel": 3,
-     "origenes": 2,
-     "motivo": "Cifras del propio presidente y una encuesta privada; no verificadas por nosotros.",
-     "medios": [
-      [
-       "El Observador",
-       "https://www.elobservador.com.uy/nacional/se-que-la-seguridad-es-una-las-mayores-preocupaciones-nuestra-gente-orsi-realizo-balance-del-2026-n6068292"
-      ],
-      [
-       "UyPress",
-       "https://www.uypress.net/Politica/Orsi-cierra-2026-con-49-de-rechazo-y-diez-ministros-con-saldo-negativo-segun-Usina-de-Percepcion-Ciudadana-uc158729"
-      ],
-      [
-       "Ámbito",
-       "https://www.ambito.com/uruguay/politica/yamandu-orsi-reivindico-los-avances-su-gestion-este-ano-pero-reconocio-que-aun-queda-mucho-hacer-seguridad-n6359730"
-      ],
-      [
-       "Subrayado",
-       "https://www.subrayado.com.uy/orsi-destaco-la-recuperacion-la-economia-generacion-empleo-mejora-del-ingreso-y-reduccion-la-pobreza-n1026734"
-      ]
-     ]
-    },
-    "estado": "confirmado"
-   },
-   {
-    "titulo": "El tiempo: Nochevieja sin lluvia en Montevideo",
-    "texto": [
-     "31 de diciembre: 10 a 23 °C. 1 de enero: 13 a 26 °C. 2 de enero: 15 a 26 °C."
-    ],
-    "fuentes": [
-     [
-      "El Observador (Inumet)",
-      "https://www.elobservador.com.uy/nacional/festejar-afuera-la-tormenta-como-estara-el-clima-uruguay-este-31-diciembre-y-los-primeros-dias-enero-que-pronostican-inumet-ramis-cisneros-y-bidegain-n6068813"
-     ]
-    ],
-    "fiab": {
-     "nivel": 4,
-     "origenes": 1,
-     "motivo": "Pronóstico basado en Inumet.",
-     "medios": [
-      [
-       "El Observador (Inumet)",
-       "https://www.elobservador.com.uy/nacional/festejar-afuera-la-tormenta-como-estara-el-clima-uruguay-este-31-diciembre-y-los-primeros-dias-enero-que-pronostican-inumet-ramis-cisneros-y-bidegain-n6068813"
-      ]
-     ]
-    },
-    "estado": "confirmado"
-   }
-  ],
   "economia": [
-   {
-    "titulo": "Uruguay: el dólar cerró en 41,34 pesos",
-    "estado": "confirmado",
-    "texto": [
-     "Según Dow Jones, citado por Infobae. La nota indica una subida de 3,3 % en el día pero solo 0,11 % en la semana; conviene comprobar la cotización del BCU antes de operar."
-    ],
-    "fiab": {
-     "nivel": 2,
-     "origenes": 1,
-     "motivo": "Una sola fuente y con cifras que llaman la atención.",
-     "medios": [
-      [
-       "Infobae",
-       "https://www.infobae.com/noticias/2026/12/31/precio-del-dolar-hoy-en-uruguay-cotizacion-de-cierre-del-31-de-diciembre/"
-      ]
-     ]
-    }
-   },
    {
     "titulo": "Wall Street cae y el petróleo sube en el último día del año",
     "estado": "confirmado",
@@ -955,30 +828,6 @@
       [
        "American Bazaar",
        "https://americanbazaaronline.com/2026/12/31/wall-street-ends-2026-on-edge-495790/"
-      ]
-     ]
-    }
-   },
-   {
-    "titulo": "Expectativas en Uruguay para 2027",
-    "texto": [
-     "La encuesta del Banco Central citada hoy prevé crecimiento del PIB de 1,87 % e inflación de 4,40 %."
-    ],
-    "fuentes": [
-     [
-      "Infobae",
-      "https://www.infobae.com/noticias/2026/12/31/precio-del-dolar-hoy-en-uruguay-cotizacion-de-apertura-del-31-de-diciembre/"
-     ]
-    ],
-    "estado": "confirmado",
-    "fiab": {
-     "nivel": 3,
-     "origenes": 1,
-     "motivo": "Un solo medio revisado.",
-     "medios": [
-      [
-       "Infobae",
-       "https://www.infobae.com/noticias/2026/12/31/precio-del-dolar-hoy-en-uruguay-cotizacion-de-apertura-del-31-de-diciembre/"
       ]
      ]
     }

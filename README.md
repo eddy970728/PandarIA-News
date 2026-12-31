@@ -12,12 +12,17 @@ Periódico personal, sin anuncios. Redacción: Claude (IA) · Revisión: LunaDog
 - El humor es sátira original, sin citas inventadas de personas reales.
 - El repositorio es público: nada de datos personales.
 
+## Línea editorial
+- Prioridad: Cuba, en su propio apartado y con su En directo.
+- Todo lo demás va en Internacional, con preferencia por lo que interesa a cubanos que quieren una Cuba libre. Uruguay se trata como cualquier otro país.
+- No se censura ningún medio cubano, independiente u oficial. Todo se verifica y se atribuye igual.
+
 ## Cinco pasadas en cada búsqueda
 1. Agencias internacionales: Reuters, AP, AFP, EFE, Anadolu.
 2. Medios internacionales: BBC, CNN, DW, France 24, Euronews, El País, La Jornada.
-3. Uruguay: Subrayado, Telenoche, El Observador, El País, Montevideo Portal, la diaria, fuentes oficiales (Sinae, Inumet).
-4. Cuba: independientes (14ymedio, Diario de Cuba, elTOQUE, CubaNet, CiberCuba, Periódico Cubano) y oficiales (Granma, Cubadebate, Prensa Latina).
-5. Contraste: origen de cada noticia, desmentidos, fecha real y, para Cuba, Holguín.
+3. Medios cubanos independientes y locales: 14ymedio, Diario de Cuba, elTOQUE, CubaNet, CiberCuba, Periódico Cubano, Directorio Cubano.
+4. Medios cubanos oficiales, nacionales y provinciales: Granma, Cubadebate, Prensa Latina, ¡ahora! (Holguín).
+5. Contraste: origen de cada noticia, desmentidos, fecha real y Holguín.
 
 ## Barra de fiabilidad (campo `fiab`)
 `{"nivel":1-5,"origenes":n,"motivo":"…","medios":[["Nombre","URL"]]}`

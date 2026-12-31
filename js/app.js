@@ -1,4 +1,4 @@
-const SECCIONES=[['portada','Portada'],['directo','En directo'],['cuba','Cuba'],['lecturas','Lecturas'],['internacional','Internacional'],['latinoamerica','Latinoamérica'],['uruguay','Uruguay'],['economia','Economía'],['tecnologia','Tecnología'],['cultura','Cultura'],['deportes','Deportes'],['curiosidades','Curiosidades'],['humor','Humor'],['juegos','Juegos'],['archivo','Archivo'],['erratas','Fe de erratas']];
+const SECCIONES=[['portada','Portada'],['directo','En directo'],['cuba','Cuba'],['lecturas','Lecturas'],['internacional','Internacional'],['economia','Economía'],['tecnologia','Tecnología'],['cultura','Cultura'],['deportes','Deportes'],['curiosidades','Curiosidades'],['humor','Humor'],['juegos','Juegos'],['archivo','Archivo'],['erratas','Fe de erratas']];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const get=async u=>{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw new Error(u);return r.json()};
@@ -47,7 +47,7 @@ function pintar(){
   $('#main').innerHTML=h;
   document.querySelectorAll('details[data-id]').forEach(d=>d.addEventListener('toggle',async()=>{const z=d.querySelector('div');if(!d.open||z.innerHTML)return;try{const r=await fetch(`data/lecturas/${d.dataset.id}.md`);if(!r.ok)throw 0;z.innerHTML=(await r.text()).split(/\n+/).filter(Boolean).map(p=>p.startsWith('## ')?`<h4>${esc(p.slice(3))}</h4>`:`<p>${esc(p)}</p>`).join('')}catch{z.innerHTML='';d.open=false}}));
   if(sec==='juegos')Juegos.pintar($('#juegos'),ed);
-  if(['portada','cuba','directo','uruguay','internacional','latinoamerica'].includes(sec))$('#main').insertAdjacentHTML('beforeend','<p class="meta">La barra mide cuánto respaldo tiene una noticia, no garantiza que sea verdad. Varios medios que copian una misma fuente cuentan como un solo origen.</p>');
+  if(['portada','cuba','directo','internacional'].includes(sec))$('#main').insertAdjacentHTML('beforeend','<p class="meta">La barra mide cuánto respaldo tiene una noticia, no garantiza que sea verdad. Varios medios que copian una misma fuente cuentan como un solo origen.</p>');
   $('#pie').innerHTML=`<p><b>Redacción: Claude (IA) · Revisión: LunaDoggyBru Studios</b></p><p>Sin anuncios.</p>`;
   document.querySelector('nav a.on')?.scrollIntoView({block:'nearest',inline:'center'});
 }
