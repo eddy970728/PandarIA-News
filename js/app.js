@@ -11,7 +11,7 @@ function barra(n){
   const f=n.fiab||{nivel:2,medios:n.fuentes||[],motivo:'Solo revisamos las fuentes listadas; aún no buscamos quién más la publica.'};
   if(!f.medios.length)return'';
   const m=f.medios.length;
-  return `<details class="fiab n${f.nivel}"><summary><span class="barra" role="img" aria-label="Fiabilidad ${f.nivel} de 5">${[1,2,3,4,5].map(i=>`<i${i<=f.nivel?' class="on"':''}></i>`).join('')}</span> ${NIVEL[f.nivel]} · ${m} ${m===1?'medio':'medios'}${f.origenes?` · ${f.origenes} ${f.origenes===1?'origen':'orígenes'}`:''}</summary><p class="meta">${esc(f.motivo)}</p></details>${enlaces(f.medios)}`;
+  return `<details class="fiab n${f.nivel}"><summary><span class="barra" role="img" aria-label="Fiabilidad ${f.nivel} de 5">${[1,2,3,4,5].map(i=>`<i${i<=f.nivel?' class="on"':''}></i>`).join('')}</span> ${NIVEL[f.nivel]} · ${m} ${m===1?'medio':'medios'}${f.origenes?` · ${f.origenes} ${f.origenes===1?'origen':'orígenes'}`:''}<span class="toca">Toca para ver la cobertura de los medios</span></summary><p class="meta">${esc(f.motivo)}</p>${enlaces(f.medios)}</details>`;
 }
 const nota=(n,c='')=>`<article class="card ${c}">${tag(n.estado)}<h3>${esc(n.titulo)}</h3>${(n.texto||[]).map(p=>`<p>${esc(p)}</p>`).join('')}${n.estado==='satira'||n.estado==='curiosidad'?fuentes(n.fuentes):barra(n)}</article>`;
 const grid=l=>l&&l.length?`<div class="grid">${l.map(n=>nota(n)).join('')}</div>`:'<p>Hoy no hay notas en esta sección.</p>';
