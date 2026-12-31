@@ -35,5 +35,89 @@
     ]
    }
   ]
+ },
+ {
+  "fecha": "2026-12-31",
+  "hora": "17:00",
+  "titulo": "Sube el balance del calor en Argentina; Paraguay y California, en alerta",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "Argentina: al menos 40 muertes asociadas al calor extremo. Jujuy informó 34 muertes de mayores de 60 años entre el 24 y el 27 de diciembre, muy por encima de las 6 del mismo período de 2025. Salta informó 6.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Cifras de autoridades sanitarias de Jujuy y Salta. Aún no hay balance nacional ni se sabe cuántas fueron por golpe de calor.",
+     "medios": [
+      [
+       "elDiarioAR",
+       "https://www.eldiarioar.com/sociedad/medio-ambiente/ola-calor-norte-argentino-hay-40-muertos-vinculan-temperaturas-extremas_1_13766857.html"
+      ],
+      [
+       "La Nación",
+       "https://www.lanacion.com.ar/sociedad/jujuy-murieron-34-adultos-mayores-durante-la-ola-de-calor-con-sensacion-termica-de-55c-nid30122026/"
+      ],
+      [
+       "Infobae",
+       "https://www.infobae.com/sociedad/2026/12/28/ola-de-calor-en-jujuy-el-same-confirmo-que-murieron-34-adultos-mayores-en-cuatro-dias-por-las-altas-temperaturas/"
+      ],
+      [
+       "MDZ",
+       "https://www.mdzol.com/sociedad/2026/12/29/jujuy-34-muertes-por-la-ola-de-calor-en-cuatro-dias-segun-el-same-2005348.html"
+      ],
+      [
+       "Diario Libre",
+       "https://www.diariolibre.com/mundo/america-latina/2026/12/30/ola-de-calor-argentina-causa-muertes-en-jujuy-y-salta/3762455"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Paraguay: 32 muertos y más de 250.000 afectados por las inundaciones. El balance del 31 habla de unas 256.000 personas afectadas (51.248 familias) y 32 muertes, 13 de ellas por tormentas.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Cifras atribuidas a autoridades paraguayas; las encontramos en pocos medios.",
+     "medios": [
+      [
+       "Latin Times",
+       "https://www.latintimes.com/paraguay-alberdi-flood-wall-river-evacuation-603748"
+      ],
+      [
+       "EFE en Infobae",
+       "https://infobae.com/america/agencias/2026/12/31/jueves-31-de-diciembre-de-2026-0800-gmt"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "California: evacuaciones por un temporal asociado a El Niño. Las autoridades de Los Ángeles evacuaron puerta a puerta unas 500 propiedades y advirtieron riesgo de aludes de barro. Se esperan más de 125 mm en el centro de Los Ángeles hasta el sábado.",
+    "fiab": {
+     "nivel": 5,
+     "origenes": 2,
+     "motivo": "Órdenes oficiales de evacuación y cobertura de varios medios internacionales.",
+     "medios": [
+      [
+       "Bloomberg",
+       "https://www.bloomberg.com/news/articles/2026-12-31/el-nino-storms-batter-california-upending-new-year-s-plans"
+      ],
+      [
+       "CNN",
+       "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino"
+      ],
+      [
+       "CBC",
+       "https://www.cbc.ca/news/world/california-storm-snow-flood-9.7477861"
+      ],
+      [
+       "PBS",
+       "https://www.pbs.org/newshour/nation/watch-live-los-angeles-officials-give-update-on-new-years-eve-weather-as-powerful-storm-rolls-in"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]

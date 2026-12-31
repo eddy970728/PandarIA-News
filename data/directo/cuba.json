@@ -49,5 +49,112 @@
     ]
    }
   ]
+ },
+ {
+  "fecha": "2026-12-31",
+  "hora": "17:00",
+  "titulo": "Aviso de Díaz-Canel, restricción aérea prolongada y más datos de Holguín",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "Díaz-Canel avisa que el peligro no ha terminado; EE. UU. prolonga la restricción aérea. El presidente cubano dijo que «ni las amenazas ni los peligros han terminado» y apuntó a las celebraciones del 1 de enero. Publicó además mensajes de fin de año en los que asegura que el país no se arrodillará.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Declaración pública del propio presidente, recogida por varios medios. Confirma que lo dijo, no que vaya a haber otro ataque.",
+     "medios": [
+      [
+       "La Jornada",
+       "https://www.jornada.com.mx/2026/12/31/mundo/015n1mun?partner=rss"
+      ],
+      [
+       "Semana",
+       "https://www.semana.com/mundo/articulo/con-la-frente-en-alto-diaz-canel-publica-video-de-fin-de-ano-tras-ataque-de-ee-uu-en-la-habana/202609/"
+      ],
+      [
+       "El Comercio",
+       "https://www.elcomercio.com/actualidad/mundo/cuba-enfrenta-nueva-alerta-tension-estados-unidos/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "sin-confirmar",
+    "texto": "Holguín: reportes de evacuaciones cerca de instalaciones militares. Vecinos y redes hablan de evacuaciones en viviendas próximas al Estado Mayor del Ejército Oriental, a la Unidad Militar 1640 y en la comunidad Hermanos Aguilera, además de policías con armas largas.",
+    "fiab": {
+     "nivel": 2,
+     "origenes": 1,
+     "motivo": "Testimonios de vecinos y redes. Ninguna fuente oficial ni verificación independiente.",
+     "medios": [
+      [
+       "Diario de Cuba",
+       "https://diariodecuba.com/cuba/1798723799_70529.html"
+      ],
+      [
+       "Periódico Cubano",
+       "https://www.periodicocubano.com/reportan-la-evacuacion-de-comunidades-cercanas-a-instalaciones-militares-de-holguin/"
+      ],
+      [
+       "Liveuamap (repite redes)",
+       "https://caribbean.liveuamap.com/en/2026/30-december-21-authorities-ordering-the-evacuation-of-military"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Apagones: se prevé un fin de año con menos cortes, pero con déficit. La Unión Eléctrica pronosticó 850 MW de afectación en el pico nocturno del 31, frente a 1.512 MW el día 30 y 1.532 MW el 29.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Parte oficial de la Unión Eléctrica. Es una previsión, no una medición en vivo.",
+     "medios": [
+      [
+       "Cubadebate (oficial)",
+       "http://www.cubadebate.cu/noticias/2026/12/31/la-une-pronostica-una-afectacion-de-850-mw-para-el-horario-pico-de-este-31-de-diciembre/"
+      ],
+      [
+       "Diario de Cuba",
+       "https://diariodecuba.com/cuba/1798726233_70531.html"
+      ],
+      [
+       "Cubanoticias360",
+       "https://www.cubanoticias360.com/cuba-despedira-el-2026-con-apagones-la-une-preve-una-afectacion-de-850-mw/"
+      ],
+      [
+       "Directorio Cubano",
+       "https://www.directoriocubano.info/noticias/apagones-cuba-fin-de-ano-2026-actualizacion-20261231/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Cubalex: 16 detenciones tras el ataque. La ONG registró 38 incidentes de represión desde el 28 de diciembre: 16 detenciones y cercos domiciliarios a 18 personas. Son datos al 29 y 30 de diciembre.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Recuento de la ONG Cubalex, replicado por varios medios.",
+     "medios": [
+      [
+       "Cubalex",
+       "https://cubalex.org/2026/12/29/represion-cuba-militarizacion-ataque-eeuu"
+      ],
+      [
+       "El Tiempo",
+       "https://www.eltiempo.com/mundo/latinoamerica/cuba-intensifica-la-presion-sobre-opositores-tras-el-ataque-de-estados-unidos-oeneges-denuncian-al-menos-16-detenciones-3612761"
+      ],
+      [
+       "Latinus",
+       "https://latinus.us/latam/2026/12/29/reportan-16-detenciones-de-opositores-en-cuba-tras-el-ataque-de-eu-en-la-habana-186672.html"
+      ],
+      [
+       "El Caribe",
+       "https://www.elcaribe.com.do/panorama/internacionales/cubalex-denuncio-38-incidentes-represivos-en-cuba-tras-el-ataque-de-ee-uu-incluidas-detenciones-cercos-domiciliarios-y-despliegues-militares/"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]

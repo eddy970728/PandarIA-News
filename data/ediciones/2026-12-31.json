@@ -3,85 +3,58 @@
  "numero": 1,
  "portada": [
   {
+   "titulo": "Díaz-Canel avisa que el peligro no ha terminado; EE. UU. prolonga la restricción aérea",
+   "estado": "confirmado",
+   "texto": [
+    "El presidente cubano dijo que «ni las amenazas ni los peligros han terminado» y apuntó a las celebraciones del 1 de enero. Publicó además mensajes de fin de año en los que asegura que el país no se arrodillará.",
+    "Según La Jornada, la autoridad aérea de EE. UU. prolongó este jueves las restricciones sobre parte del oriente cubano (Guantánamo, Baracoa, Moa y aguas cercanas) hasta las 14:00 del viernes, hora del este de EE. UU. (16:00 en Montevideo). Moa pertenece a la provincia de Holguín.",
+    "Sobre negociaciones: Trump asegura que hay conversaciones «extremadamente positivas»; el viceministro Carlos Fernández de Cossío responde que hubo comunicación antes de los ataques, pero que ahora no hay negociación."
+   ],
+   "fiab": {
+    "nivel": 4,
+    "origenes": 1,
+    "motivo": "Declaración pública del propio presidente, recogida por varios medios. Confirma que lo dijo, no que vaya a haber otro ataque.",
+    "medios": [
+     [
+      "La Jornada",
+      "https://www.jornada.com.mx/2026/12/31/mundo/015n1mun?partner=rss"
+     ],
+     [
+      "Semana",
+      "https://www.semana.com/mundo/articulo/con-la-frente-en-alto-diaz-canel-publica-video-de-fin-de-ano-tras-ataque-de-ee-uu-en-la-habana/202609/"
+     ],
+     [
+      "El Comercio",
+      "https://www.elcomercio.com/actualidad/mundo/cuba-enfrenta-nueva-alerta-tension-estados-unidos/"
+     ]
+    ]
+   }
+  },
+  {
    "titulo": "Blindados y soldados en La Habana en la víspera del Año Nuevo",
+   "estado": "confirmado",
    "texto": [
-    "Un testigo de Reuters y medios independientes reportan vehículos militares armados y soldados apostados en puntos de la capital, incluida la zona de la Plaza de la Revolución. CiberCuba habla además de baterías antiaéreas.",
-    "El ataque estadounidense del 28 de diciembre contra un astillero militar en la bahía de La Habana dejó un herido, según lo informado. Cuba rompió relaciones diplomáticas. El presidente de EE. UU. ha descrito los golpes como limitados y ha escrito que la primera fase no es el final."
+    "Testigos de Reuters y medios independientes reportan vehículos militares armados y soldados apostados en puntos de la capital, incluida la zona de la Plaza de la Revolución. CiberCuba habla además de baterías antiaéreas.",
+    "El despliegue llega tres días después del ataque estadounidense del lunes 28 contra instalaciones en el astillero naval de la bahía, que dejó un herido según lo informado. Cuba rompió relaciones diplomáticas y ordenó salir a los diplomáticos de Estados Unidos.",
+    "El momento es sensible: el 1 de enero es el aniversario del triunfo de la revolución."
    ],
-   "fuentes": [
-    [
-     "Periódico Cubano",
-     "https://www.periodicocubano.com/movilizacion-militar-en-la-habana-blindados-en-la-plaza-de-la-revolucion-y-soldados-en-otros-puntos-de-la-capital/"
-    ],
-    [
-     "CiberCuba",
-     "https://www.cibercuba.com/noticias/2026-12-31-u1-e13-s27061-nid349805-vehiculos-militares-armados-baterias-antiaereas-soldados"
-    ]
-   ],
-   "estado": "confirmado"
-  },
-  {
-   "titulo": "Temporal en el norte: dos muertos y miles de desplazados",
-   "texto": [
-    "El río Uruguay crecido y lluvias intensas golpearon Salto, donde se registraron 151 mm. El último informe citado del Sinae contaba 2.827 personas desplazadas en Artigas, Salto, Paysandú y Durazno. La presidenta interina, Carolina Cosse, visitó Salto."
-   ],
-   "fuentes": [
-    [
-     "El Observador",
-     "https://www.elobservador.com.uy/nacional/en-fotos-asi-quedo-salto-agua-el-temporal-151-milimetros-y-la-crecida-del-rio-uruguay-que-dejo-dos-muertos-n6068839"
-    ]
-   ],
-   "estado": "confirmado"
-  },
-  {
-   "titulo": "Argentina: al menos 37 muertos por calor extremo",
-   "texto": [
-    "La mayoría de los casos se concentran en Jujuy: 34 personas mayores de 60 años fallecidas en sus casas entre el 24 y el 27 de diciembre. En El Talar la sensación térmica llegó a 55 °C. Salta confirmó tres muertes. Se esperan tormentas fuertes en los próximos días."
-   ],
-   "fuentes": [
-    [
-     "Euronews",
-     "https://es.euronews.com/2026/12/30/una-ola-de-calor-con-sensacion-termica-de-hasta-55-grados-deja-al-menos-37-muertos-en-arge"
-    ]
-   ],
-   "estado": "confirmado"
-  },
-  {
-   "titulo": "Alemania: ocho muertos en el derrumbe de Leverkusen",
-   "texto": [
-    "El edificio se desplomó el lunes 28. Los cuerpos fueron recuperados el miércoles. La Fiscalía de Colonia investiga a un hombre de 56 años, hospitalizado en estado crítico, sospechoso de provocar una explosión que contribuyó al colapso."
-   ],
-   "fuentes": [
-    [
-     "Euronews",
-     "https://es.euronews.com/video/2026/12/31/derrumbe-de-edificio-en-leverkusen-deja-8-muertos-mientras-retiran-los-escombros"
-    ]
-   ],
-   "estado": "confirmado"
-  },
-  {
-   "titulo": "El Pentágono habría pedido planes de contingencia",
-   "texto": [
-    "NBC, citando a un solo funcionario anónimo, informa que se pidió al Comando Sur preparar opciones ante represalias contra Guantánamo y ante un eventual colapso del régimen. Preparar planes no significa que se vayan a ejecutar."
-   ],
-   "fuentes": [
-    [
-     "CiberCuba (cita a NBC)",
-     "https://www.cibercuba.com/noticias/2026-12-31-u1-e199894-s27061-nid349748-pentagono-ordena-al-comando-sur-preparar-planes"
-    ]
-   ],
-   "estado": "sin-confirmar"
-  }
- ],
- "secciones": {
-  "cuba": [
-   {
-    "titulo": "Blindados y soldados en La Habana en la víspera del Año Nuevo",
-    "texto": [
-     "Un testigo de Reuters y medios independientes reportan vehículos militares armados y soldados apostados en puntos de la capital, incluida la zona de la Plaza de la Revolución. CiberCuba habla además de baterías antiaéreas.",
-     "El ataque estadounidense del 28 de diciembre contra un astillero militar en la bahía de La Habana dejó un herido, según lo informado. Cuba rompió relaciones diplomáticas. El presidente de EE. UU. ha descrito los golpes como limitados y ha escrito que la primera fase no es el final."
-    ],
-    "fuentes": [
+   "fiab": {
+    "nivel": 4,
+    "origenes": 2,
+    "motivo": "Testigos de la agencia Reuters y medios cubanos independientes coinciden. Sin parte oficial que lo detalle.",
+    "medios": [
+     [
+      "GV Wire (Reuters)",
+      "https://gvwire.com/2026/12/31/armed-military-vehicles-soldiers-posted-in-cubas-capital-reuters-witnesses-say/"
+     ],
+     [
+      "WSAU (Reuters)",
+      "https://wsau.com/2026/12/31/armed-military-vehicles-soldiers-posted-in-cubas-capital-reuters-witness/"
+     ],
+     [
+      "Yahoo News (Reuters)",
+      "https://www.yahoo.com/news/world/articles/armed-military-vehicles-soldiers-posted-150022483.html"
+     ],
      [
       "Periódico Cubano",
       "https://www.periodicocubano.com/movilizacion-militar-en-la-habana-blindados-en-la-plaza-de-la-revolucion-y-soldados-en-otros-puntos-de-la-capital/"
@@ -90,87 +63,418 @@
       "CiberCuba",
       "https://www.cibercuba.com/noticias/2026-12-31-u1-e13-s27061-nid349805-vehiculos-militares-armados-baterias-antiaereas-soldados"
      ]
+    ]
+   }
+  },
+  {
+   "titulo": "Temporal en el norte de Uruguay: dos muertos y miles de desplazados",
+   "estado": "confirmado",
+   "texto": [
+    "El episodio de lluvias comenzó el 25 y se agravó la madrugada del 30, cuando murieron dos personas en Salto. Allí se registraron 151 mm y el río Uruguay creció.",
+    "El recuento del Sinae del 30 sumaba 2.548 desplazados (496 evacuados y 2.052 autoevacuados): 2.046 en Artigas, 408 en Paysandú y 94 en Salto. Un informe posterior citado por El Observador eleva el total a 2.827, ya con Durazno.",
+    "La presidenta interina, Carolina Cosse, visitó Salto. Las causas de las dos muertes se investigan."
+   ],
+   "fiab": {
+    "nivel": 5,
+    "origenes": 2,
+    "motivo": "Dato oficial del Sinae y cobertura propia de medios de Uruguay y Argentina.",
+    "medios": [
+     [
+      "El Observador",
+      "https://www.elobservador.com.uy/nacional/en-fotos-asi-quedo-salto-agua-el-temporal-151-milimetros-y-la-crecida-del-rio-uruguay-que-dejo-dos-muertos-n6068839"
+     ],
+     [
+      "Telenoche",
+      "https://www.telenoche.com.uy/nacionales/el-temporal-aumento-2548-los-desplazados-lluvias-y-crecidas-hubo-dos-muertos-salto-n5409248"
+     ],
+     [
+      "El Litoral",
+      "https://www.ellitoral.com/internacionales/temporal-uruguay-salto-inundaciones-uruguay-nino-inumet-sinae_0_PkFofCSQnP.html"
+     ],
+     [
+      "Río Negro",
+      "https://www.rionegro.com.ar/mundo/dos-muertos-en-uruguay-por-el-nino-salto-la-ciudad-frente-al-litoral-que-tambien-sufre-las-inundaciones-4855186/"
+     ],
+     [
+      "El Argentino",
+      "https://elargentino.com.ar/mundo/31/12/2026/uruguay-el-temporal-en-salto-dejo-dos-muertos-y-unos-100-desplazados/"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Argentina: al menos 40 muertes asociadas al calor extremo",
+   "estado": "confirmado",
+   "texto": [
+    "Jujuy informó 34 muertes de mayores de 60 años entre el 24 y el 27 de diciembre, muy por encima de las 6 del mismo período de 2025. Salta informó 6.",
+    "En Chaco y Tucumán hay otras muertes en estudio, sin relación causal confirmada. En El Talar la sensación térmica llegó a 55 °C. Tucumán multó a su distribuidora eléctrica por cortes."
+   ],
+   "fiab": {
+    "nivel": 4,
+    "origenes": 2,
+    "motivo": "Cifras de autoridades sanitarias de Jujuy y Salta. Aún no hay balance nacional ni se sabe cuántas fueron por golpe de calor.",
+    "medios": [
+     [
+      "elDiarioAR",
+      "https://www.eldiarioar.com/sociedad/medio-ambiente/ola-calor-norte-argentino-hay-40-muertos-vinculan-temperaturas-extremas_1_13766857.html"
+     ],
+     [
+      "La Nación",
+      "https://www.lanacion.com.ar/sociedad/jujuy-murieron-34-adultos-mayores-durante-la-ola-de-calor-con-sensacion-termica-de-55c-nid30122026/"
+     ],
+     [
+      "Infobae",
+      "https://www.infobae.com/sociedad/2026/12/28/ola-de-calor-en-jujuy-el-same-confirmo-que-murieron-34-adultos-mayores-en-cuatro-dias-por-las-altas-temperaturas/"
+     ],
+     [
+      "MDZ",
+      "https://www.mdzol.com/sociedad/2026/12/29/jujuy-34-muertes-por-la-ola-de-calor-en-cuatro-dias-segun-el-same-2005348.html"
+     ],
+     [
+      "Diario Libre",
+      "https://www.diariolibre.com/mundo/america-latina/2026/12/30/ola-de-calor-argentina-causa-muertes-en-jujuy-y-salta/3762455"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Alemania: ocho muertos en el derrumbe de Leverkusen",
+   "estado": "confirmado",
+   "texto": [
+    "El edificio de apartamentos se desplomó el lunes 28. Una persona salió por sus medios y tres fueron rescatadas; los últimos cuerpos se recuperaron el miércoles.",
+    "La Fiscalía investiga a un residente de 56 años, hospitalizado en estado crítico, como sospechoso de haber provocado una explosión. La causa no está determinada y se presume su inocencia."
+   ],
+   "fiab": {
+    "nivel": 5,
+    "origenes": 2,
+    "motivo": "Autoridades alemanas y varias agencias y diarios coinciden.",
+    "medios": [
+     [
+      "Israel Hayom (cita a Bild)",
+      "https://www.israelhayom.com/2026/12/30/leverkusen-apartment-building-collapse-eight-dead"
+     ],
+     [
+      "AOL",
+      "https://www.aol.com/articles/resident-investigated-eight-killed-german-113034000.html"
+     ],
+     [
+      "SANA",
+      "https://sana.sy/en/international/2372622/"
+     ],
+     [
+      "Euronews",
+      "https://es.euronews.com/video/2026/12/31/derrumbe-de-edificio-en-leverkusen-deja-8-muertos-mientras-retiran-los-escombros"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "El Pentágono habría pedido planes de contingencia",
+   "estado": "sin-confirmar",
+   "texto": [
+    "NBC informa que se pidió al Comando Sur afinar opciones ante posibles represalias, por ejemplo contra Guantánamo, y ante un eventual colapso del gobierno cubano.",
+    "La noticia está en muchos medios, pero todos parten de la misma fuente anónima. Además, los ejércitos preparan planes de forma habitual: tener un plan no significa que se vaya a ejecutar."
+   ],
+   "fiab": {
+    "nivel": 2,
+    "origenes": 1,
+    "motivo": "Muchos medios, pero todos repiten lo mismo: NBC citando a un solo funcionario anónimo.",
+    "medios": [
+     [
+      "Anadolu",
+      "https://aa.com.tr/en/americas/pentagon-updates-contingency-plans-for-possible-cuban-retaliation-report/4176395"
+     ],
+     [
+      "ANI News",
+      "https://www.aninews.in/news/world/us/pentagon-directs-us-southern-command-to-refine-contingency-plans-for-potential-cuban-retaliation-regime-collapse-report20261231110413/"
+     ],
+     [
+      "The Express Tribune",
+      "https://tribune.com.pk/story/2648268/pentagon-updates-contingency-plans-for-possible-cuban-retaliation-report"
+     ],
+     [
+      "Türkiye Today",
+      "https://www.turkiyetoday.com/world/pentagon-prepares-for-possible-cuban-retaliation-government-collapse-report-3235594"
+     ],
+     [
+      "CiberCuba",
+      "https://www.cibercuba.com/noticias/2026-12-31-u1-e199894-s27061-nid349748-pentagono-ordena-al-comando-sur-preparar-planes"
+     ]
+    ]
+   }
+  }
+ ],
+ "secciones": {
+  "cuba": [
+   {
+    "titulo": "Díaz-Canel avisa que el peligro no ha terminado; EE. UU. prolonga la restricción aérea",
+    "estado": "confirmado",
+    "texto": [
+     "El presidente cubano dijo que «ni las amenazas ni los peligros han terminado» y apuntó a las celebraciones del 1 de enero. Publicó además mensajes de fin de año en los que asegura que el país no se arrodillará.",
+     "Según La Jornada, la autoridad aérea de EE. UU. prolongó este jueves las restricciones sobre parte del oriente cubano (Guantánamo, Baracoa, Moa y aguas cercanas) hasta las 14:00 del viernes, hora del este de EE. UU. (16:00 en Montevideo). Moa pertenece a la provincia de Holguín.",
+     "Sobre negociaciones: Trump asegura que hay conversaciones «extremadamente positivas»; el viceministro Carlos Fernández de Cossío responde que hubo comunicación antes de los ataques, pero que ahora no hay negociación."
     ],
-    "estado": "confirmado"
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Declaración pública del propio presidente, recogida por varios medios. Confirma que lo dijo, no que vaya a haber otro ataque.",
+     "medios": [
+      [
+       "La Jornada",
+       "https://www.jornada.com.mx/2026/12/31/mundo/015n1mun?partner=rss"
+      ],
+      [
+       "Semana",
+       "https://www.semana.com/mundo/articulo/con-la-frente-en-alto-diaz-canel-publica-video-de-fin-de-ano-tras-ataque-de-ee-uu-en-la-habana/202609/"
+      ],
+      [
+       "El Comercio",
+       "https://www.elcomercio.com/actualidad/mundo/cuba-enfrenta-nueva-alerta-tension-estados-unidos/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Blindados y soldados en La Habana en la víspera del Año Nuevo",
+    "estado": "confirmado",
+    "texto": [
+     "Testigos de Reuters y medios independientes reportan vehículos militares armados y soldados apostados en puntos de la capital, incluida la zona de la Plaza de la Revolución. CiberCuba habla además de baterías antiaéreas.",
+     "El despliegue llega tres días después del ataque estadounidense del lunes 28 contra instalaciones en el astillero naval de la bahía, que dejó un herido según lo informado. Cuba rompió relaciones diplomáticas y ordenó salir a los diplomáticos de Estados Unidos.",
+     "El momento es sensible: el 1 de enero es el aniversario del triunfo de la revolución."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Testigos de la agencia Reuters y medios cubanos independientes coinciden. Sin parte oficial que lo detalle.",
+     "medios": [
+      [
+       "GV Wire (Reuters)",
+       "https://gvwire.com/2026/12/31/armed-military-vehicles-soldiers-posted-in-cubas-capital-reuters-witnesses-say/"
+      ],
+      [
+       "WSAU (Reuters)",
+       "https://wsau.com/2026/12/31/armed-military-vehicles-soldiers-posted-in-cubas-capital-reuters-witness/"
+      ],
+      [
+       "Yahoo News (Reuters)",
+       "https://www.yahoo.com/news/world/articles/armed-military-vehicles-soldiers-posted-150022483.html"
+      ],
+      [
+       "Periódico Cubano",
+       "https://www.periodicocubano.com/movilizacion-militar-en-la-habana-blindados-en-la-plaza-de-la-revolucion-y-soldados-en-otros-puntos-de-la-capital/"
+      ],
+      [
+       "CiberCuba",
+       "https://www.cibercuba.com/noticias/2026-12-31-u1-e13-s27061-nid349805-vehiculos-militares-armados-baterias-antiaereas-soldados"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Holguín: reportes de evacuaciones cerca de instalaciones militares",
+    "estado": "sin-confirmar",
+    "texto": [
+     "Vecinos y redes hablan de evacuaciones en viviendas próximas al Estado Mayor del Ejército Oriental, a la Unidad Militar 1640 y en la comunidad Hermanos Aguilera, además de policías con armas largas.",
+     "Lo que sí publicó la prensa oficial: Salvador Valdés Mesa estuvo en Holguín revisando la protección de la población y la incorporación de reservistas. No encontramos reportes de ataques en la provincia."
+    ],
+    "fiab": {
+     "nivel": 2,
+     "origenes": 1,
+     "motivo": "Testimonios de vecinos y redes. Ninguna fuente oficial ni verificación independiente.",
+     "medios": [
+      [
+       "Diario de Cuba",
+       "https://diariodecuba.com/cuba/1798723799_70529.html"
+      ],
+      [
+       "Periódico Cubano",
+       "https://www.periodicocubano.com/reportan-la-evacuacion-de-comunidades-cercanas-a-instalaciones-militares-de-holguin/"
+      ],
+      [
+       "Liveuamap (repite redes)",
+       "https://caribbean.liveuamap.com/en/2026/30-december-21-authorities-ordering-the-evacuation-of-military"
+      ]
+     ]
+    }
    },
    {
     "titulo": "El Pentágono habría pedido planes de contingencia",
+    "estado": "sin-confirmar",
     "texto": [
-     "NBC, citando a un solo funcionario anónimo, informa que se pidió al Comando Sur preparar opciones ante represalias contra Guantánamo y ante un eventual colapso del régimen. Preparar planes no significa que se vayan a ejecutar."
+     "NBC informa que se pidió al Comando Sur afinar opciones ante posibles represalias, por ejemplo contra Guantánamo, y ante un eventual colapso del gobierno cubano.",
+     "La noticia está en muchos medios, pero todos parten de la misma fuente anónima. Además, los ejércitos preparan planes de forma habitual: tener un plan no significa que se vaya a ejecutar."
     ],
-    "fuentes": [
-     [
-      "CiberCuba (cita a NBC)",
-      "https://www.cibercuba.com/noticias/2026-12-31-u1-e199894-s27061-nid349748-pentagono-ordena-al-comando-sur-preparar-planes"
+    "fiab": {
+     "nivel": 2,
+     "origenes": 1,
+     "motivo": "Muchos medios, pero todos repiten lo mismo: NBC citando a un solo funcionario anónimo.",
+     "medios": [
+      [
+       "Anadolu",
+       "https://aa.com.tr/en/americas/pentagon-updates-contingency-plans-for-possible-cuban-retaliation-report/4176395"
+      ],
+      [
+       "ANI News",
+       "https://www.aninews.in/news/world/us/pentagon-directs-us-southern-command-to-refine-contingency-plans-for-potential-cuban-retaliation-regime-collapse-report20261231110413/"
+      ],
+      [
+       "The Express Tribune",
+       "https://tribune.com.pk/story/2648268/pentagon-updates-contingency-plans-for-possible-cuban-retaliation-report"
+      ],
+      [
+       "Türkiye Today",
+       "https://www.turkiyetoday.com/world/pentagon-prepares-for-possible-cuban-retaliation-government-collapse-report-3235594"
+      ],
+      [
+       "CiberCuba",
+       "https://www.cibercuba.com/noticias/2026-12-31-u1-e199894-s27061-nid349748-pentagono-ordena-al-comando-sur-preparar-planes"
+      ]
      ]
+    }
+   },
+   {
+    "titulo": "Apagones: se prevé un fin de año con menos cortes, pero con déficit",
+    "estado": "confirmado",
+    "texto": [
+     "La Unión Eléctrica pronosticó 850 MW de afectación en el pico nocturno del 31, frente a 1.512 MW el día 30 y 1.532 MW el 29.",
+     "Diario de Cuba atribuye la mejora a una contención puntual para las fiestas y cita expertos que esperan que el déficit vuelva a crecer en enero por falta de petróleo."
     ],
-    "estado": "sin-confirmar"
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Parte oficial de la Unión Eléctrica. Es una previsión, no una medición en vivo.",
+     "medios": [
+      [
+       "Cubadebate (oficial)",
+       "http://www.cubadebate.cu/noticias/2026/12/31/la-une-pronostica-una-afectacion-de-850-mw-para-el-horario-pico-de-este-31-de-diciembre/"
+      ],
+      [
+       "Diario de Cuba",
+       "https://diariodecuba.com/cuba/1798726233_70531.html"
+      ],
+      [
+       "Cubanoticias360",
+       "https://www.cubanoticias360.com/cuba-despedira-el-2026-con-apagones-la-une-preve-una-afectacion-de-850-mw/"
+      ],
+      [
+       "Directorio Cubano",
+       "https://www.directoriocubano.info/noticias/apagones-cuba-fin-de-ano-2026-actualizacion-20261231/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Cubalex: 16 detenciones tras el ataque",
+    "estado": "confirmado",
+    "texto": [
+     "La ONG registró 38 incidentes de represión desde el 28 de diciembre: 16 detenciones y cercos domiciliarios a 18 personas. Son datos al 29 y 30 de diciembre.",
+     "Antes del ataque, el Gobierno había anunciado el 15 de diciembre un indulto para 709 presos; Cubalex confirmaba 33 excarcelaciones de presos políticos hasta el día 21."
+    ],
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Recuento de la ONG Cubalex, replicado por varios medios.",
+     "medios": [
+      [
+       "Cubalex",
+       "https://cubalex.org/2026/12/29/represion-cuba-militarizacion-ataque-eeuu"
+      ],
+      [
+       "El Tiempo",
+       "https://www.eltiempo.com/mundo/latinoamerica/cuba-intensifica-la-presion-sobre-opositores-tras-el-ataque-de-estados-unidos-oeneges-denuncian-al-menos-16-detenciones-3612761"
+      ],
+      [
+       "Latinus",
+       "https://latinus.us/latam/2026/12/29/reportan-16-detenciones-de-opositores-en-cuba-tras-el-ataque-de-eu-en-la-habana-186672.html"
+      ],
+      [
+       "El Caribe",
+       "https://www.elcaribe.com.do/panorama/internacionales/cubalex-denuncio-38-incidentes-represivos-en-cuba-tras-el-ataque-de-ee-uu-incluidas-detenciones-cercos-domiciliarios-y-despliegues-militares/"
+      ]
+     ]
+    }
    },
    {
     "titulo": "Denuncias de movilización forzosa",
+    "estado": "sin-confirmar",
     "texto": [
-     "Crecen las denuncias de familias sobre citaciones y movilización militar de jóvenes, también en la provincia de Holguín."
+     "Familias denuncian citaciones y movilización de jóvenes, también en la provincia de Holguín. No hay cifras ni confirmación oficial."
     ],
-    "fuentes": [
-     [
-      "14ymedio",
-      "https://www.14ymedio.com/cuba/defiendan-crecen-denuncias-movilizacion-militar_1_1135156.html"
+    "fiab": {
+     "nivel": 2,
+     "origenes": 1,
+     "motivo": "Denuncias recogidas por medios independientes; no verificadas.",
+     "medios": [
+      [
+       "14ymedio",
+       "https://www.14ymedio.com/cuba/defiendan-crecen-denuncias-movilizacion-militar_1_1135156.html"
+      ]
      ]
-    ],
-    "estado": "sin-confirmar"
-   },
-   {
-    "titulo": "Evacuaciones cerca de instalaciones militares de Holguín",
-    "texto": [
-     "Circulan reportes en redes sobre órdenes de evacuación cerca de instalaciones militares. No hay confirmación oficial ni independiente."
-    ],
-    "fuentes": [
-     [
-      "Periódico Cubano",
-      "https://www.periodicocubano.com/reportan-la-evacuacion-de-comunidades-cercanas-a-instalaciones-militares-de-holguin/"
-     ]
-    ],
-    "estado": "sin-confirmar"
-   },
-   {
-    "titulo": "Apagones en la noche de fin de año",
-    "texto": [
-     "El parte previsto para este 31 anticipaba unos 850 MW de afectación en el pico nocturno. El 30 el déficit máximo fue de 1.512 MW. Son previsiones de la mañana, no mediciones en vivo."
-    ],
-    "fuentes": [
-     [
-      "Directorio Cubano",
-      "https://www.directoriocubano.info/noticias/apagones-cuba-fin-de-ano-2026-actualizacion-20261231/"
-     ]
-    ],
-    "estado": "confirmado"
+    }
    }
   ],
   "internacional": [
    {
     "titulo": "Alemania: ocho muertos en el derrumbe de Leverkusen",
+    "estado": "confirmado",
     "texto": [
-     "El edificio se desplomó el lunes 28. Los cuerpos fueron recuperados el miércoles. La Fiscalía de Colonia investiga a un hombre de 56 años, hospitalizado en estado crítico, sospechoso de provocar una explosión que contribuyó al colapso."
+     "El edificio de apartamentos se desplomó el lunes 28. Una persona salió por sus medios y tres fueron rescatadas; los últimos cuerpos se recuperaron el miércoles.",
+     "La Fiscalía investiga a un residente de 56 años, hospitalizado en estado crítico, como sospechoso de haber provocado una explosión. La causa no está determinada y se presume su inocencia."
     ],
-    "fuentes": [
-     [
-      "Euronews",
-      "https://es.euronews.com/video/2026/12/31/derrumbe-de-edificio-en-leverkusen-deja-8-muertos-mientras-retiran-los-escombros"
+    "fiab": {
+     "nivel": 5,
+     "origenes": 2,
+     "motivo": "Autoridades alemanas y varias agencias y diarios coinciden.",
+     "medios": [
+      [
+       "Israel Hayom (cita a Bild)",
+       "https://www.israelhayom.com/2026/12/30/leverkusen-apartment-building-collapse-eight-dead"
+      ],
+      [
+       "AOL",
+       "https://www.aol.com/articles/resident-investigated-eight-killed-german-113034000.html"
+      ],
+      [
+       "SANA",
+       "https://sana.sy/en/international/2372622/"
+      ],
+      [
+       "Euronews",
+       "https://es.euronews.com/video/2026/12/31/derrumbe-de-edificio-en-leverkusen-deja-8-muertos-mientras-retiran-los-escombros"
+      ]
      ]
-    ],
-    "estado": "confirmado"
+    }
    },
    {
-    "titulo": "California bajo temporal y evacuaciones en Los Ángeles",
+    "titulo": "California: evacuaciones por un temporal asociado a El Niño",
+    "estado": "confirmado",
     "texto": [
-     "Una tormenta de invierno obliga a evacuar zonas de Los Ángeles en plena víspera de Año Nuevo."
+     "Las autoridades de Los Ángeles evacuaron puerta a puerta unas 500 propiedades y advirtieron riesgo de aludes de barro. Se esperan más de 125 mm en el centro de Los Ángeles hasta el sábado.",
+     "Unos 70.000 hogares y comercios estaban sin luz el miércoles y el Desfile de las Rosas se aplazó."
     ],
-    "fuentes": [
-     [
-      "EFE en Infobae",
-      "https://infobae.com/america/agencias/2026/12/31/jueves-31-de-diciembre-de-2026-0800-gmt"
+    "fiab": {
+     "nivel": 5,
+     "origenes": 2,
+     "motivo": "Órdenes oficiales de evacuación y cobertura de varios medios internacionales.",
+     "medios": [
+      [
+       "Bloomberg",
+       "https://www.bloomberg.com/news/articles/2026-12-31/el-nino-storms-batter-california-upending-new-year-s-plans"
+      ],
+      [
+       "CNN",
+       "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino"
+      ],
+      [
+       "CBC",
+       "https://www.cbc.ca/news/world/california-storm-snow-flood-9.7477861"
+      ],
+      [
+       "PBS",
+       "https://www.pbs.org/newshour/nation/watch-live-los-angeles-officials-give-update-on-new-years-eve-weather-as-powerful-storm-rolls-in"
+      ]
      ]
-    ]
+    }
    },
    {
     "titulo": "Lituania toma el timón de la UE",
@@ -199,29 +503,62 @@
   ],
   "latinoamerica": [
    {
-    "titulo": "Argentina: al menos 37 muertos por calor extremo",
+    "titulo": "Argentina: al menos 40 muertes asociadas al calor extremo",
+    "estado": "confirmado",
     "texto": [
-     "La mayoría de los casos se concentran en Jujuy: 34 personas mayores de 60 años fallecidas en sus casas entre el 24 y el 27 de diciembre. En El Talar la sensación térmica llegó a 55 °C. Salta confirmó tres muertes. Se esperan tormentas fuertes en los próximos días."
+     "Jujuy informó 34 muertes de mayores de 60 años entre el 24 y el 27 de diciembre, muy por encima de las 6 del mismo período de 2025. Salta informó 6.",
+     "En Chaco y Tucumán hay otras muertes en estudio, sin relación causal confirmada. En El Talar la sensación térmica llegó a 55 °C. Tucumán multó a su distribuidora eléctrica por cortes."
     ],
-    "fuentes": [
-     [
-      "Euronews",
-      "https://es.euronews.com/2026/12/30/una-ola-de-calor-con-sensacion-termica-de-hasta-55-grados-deja-al-menos-37-muertos-en-arge"
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Cifras de autoridades sanitarias de Jujuy y Salta. Aún no hay balance nacional ni se sabe cuántas fueron por golpe de calor.",
+     "medios": [
+      [
+       "elDiarioAR",
+       "https://www.eldiarioar.com/sociedad/medio-ambiente/ola-calor-norte-argentino-hay-40-muertos-vinculan-temperaturas-extremas_1_13766857.html"
+      ],
+      [
+       "La Nación",
+       "https://www.lanacion.com.ar/sociedad/jujuy-murieron-34-adultos-mayores-durante-la-ola-de-calor-con-sensacion-termica-de-55c-nid30122026/"
+      ],
+      [
+       "Infobae",
+       "https://www.infobae.com/sociedad/2026/12/28/ola-de-calor-en-jujuy-el-same-confirmo-que-murieron-34-adultos-mayores-en-cuatro-dias-por-las-altas-temperaturas/"
+      ],
+      [
+       "MDZ",
+       "https://www.mdzol.com/sociedad/2026/12/29/jujuy-34-muertes-por-la-ola-de-calor-en-cuatro-dias-segun-el-same-2005348.html"
+      ],
+      [
+       "Diario Libre",
+       "https://www.diariolibre.com/mundo/america-latina/2026/12/30/ola-de-calor-argentina-causa-muertes-en-jujuy-y-salta/3762455"
+      ]
      ]
-    ],
-    "estado": "confirmado"
+    }
    },
    {
-    "titulo": "Paraguay: inundaciones asociadas a El Niño",
+    "titulo": "Paraguay: 32 muertos y más de 250.000 afectados por las inundaciones",
+    "estado": "confirmado",
     "texto": [
-     "Las crecidas dejan 32 muertos y más de 50.000 familias afectadas, según el resumen de EFE."
+     "El balance del 31 habla de unas 256.000 personas afectadas (51.248 familias) y 32 muertes, 13 de ellas por tormentas.",
+     "En Alberdi el río llegó a 10,97 m; un funcionario de Obras Públicas sostiene que el muro, de unos 12,4 m, no corre riesgo. En Asunción el río marcó 9,39 m, por encima del récord de 1983. No se espera bajada antes de enero avanzado."
     ],
-    "fuentes": [
-     [
-      "EFE en Infobae",
-      "https://infobae.com/america/agencias/2026/12/31/jueves-31-de-diciembre-de-2026-0800-gmt"
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Cifras atribuidas a autoridades paraguayas; las encontramos en pocos medios.",
+     "medios": [
+      [
+       "Latin Times",
+       "https://www.latintimes.com/paraguay-alberdi-flood-wall-river-evacuation-603748"
+      ],
+      [
+       "EFE en Infobae",
+       "https://infobae.com/america/agencias/2026/12/31/jueves-31-de-diciembre-de-2026-0800-gmt"
+      ]
      ]
-    ]
+    }
    },
    {
     "titulo": "Un año de crecimiento flojo",
@@ -254,17 +591,40 @@
   ],
   "uruguay": [
    {
-    "titulo": "Temporal en el norte: dos muertos y miles de desplazados",
+    "titulo": "Temporal en el norte de Uruguay: dos muertos y miles de desplazados",
+    "estado": "confirmado",
     "texto": [
-     "El río Uruguay crecido y lluvias intensas golpearon Salto, donde se registraron 151 mm. El último informe citado del Sinae contaba 2.827 personas desplazadas en Artigas, Salto, Paysandú y Durazno. La presidenta interina, Carolina Cosse, visitó Salto."
+     "El episodio de lluvias comenzó el 25 y se agravó la madrugada del 30, cuando murieron dos personas en Salto. Allí se registraron 151 mm y el río Uruguay creció.",
+     "El recuento del Sinae del 30 sumaba 2.548 desplazados (496 evacuados y 2.052 autoevacuados): 2.046 en Artigas, 408 en Paysandú y 94 en Salto. Un informe posterior citado por El Observador eleva el total a 2.827, ya con Durazno.",
+     "La presidenta interina, Carolina Cosse, visitó Salto. Las causas de las dos muertes se investigan."
     ],
-    "fuentes": [
-     [
-      "El Observador",
-      "https://www.elobservador.com.uy/nacional/en-fotos-asi-quedo-salto-agua-el-temporal-151-milimetros-y-la-crecida-del-rio-uruguay-que-dejo-dos-muertos-n6068839"
+    "fiab": {
+     "nivel": 5,
+     "origenes": 2,
+     "motivo": "Dato oficial del Sinae y cobertura propia de medios de Uruguay y Argentina.",
+     "medios": [
+      [
+       "El Observador",
+       "https://www.elobservador.com.uy/nacional/en-fotos-asi-quedo-salto-agua-el-temporal-151-milimetros-y-la-crecida-del-rio-uruguay-que-dejo-dos-muertos-n6068839"
+      ],
+      [
+       "Telenoche",
+       "https://www.telenoche.com.uy/nacionales/el-temporal-aumento-2548-los-desplazados-lluvias-y-crecidas-hubo-dos-muertos-salto-n5409248"
+      ],
+      [
+       "El Litoral",
+       "https://www.ellitoral.com/internacionales/temporal-uruguay-salto-inundaciones-uruguay-nino-inumet-sinae_0_PkFofCSQnP.html"
+      ],
+      [
+       "Río Negro",
+       "https://www.rionegro.com.ar/mundo/dos-muertos-en-uruguay-por-el-nino-salto-la-ciudad-frente-al-litoral-que-tambien-sufre-las-inundaciones-4855186/"
+      ],
+      [
+       "El Argentino",
+       "https://elargentino.com.ar/mundo/31/12/2026/uruguay-el-temporal-en-salto-dejo-dos-muertos-y-unos-100-desplazados/"
+      ]
      ]
-    ],
-    "estado": "confirmado"
+    }
    },
    {
     "titulo": "El Gordo cayó en Montevideo: 7.597",

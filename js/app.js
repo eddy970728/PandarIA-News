@@ -5,12 +5,19 @@ const get=async u=>{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw new
 const TAGS={'confirmado':'Confirmado','sin-confirmar':'Sin confirmar','desmentido':'Desmentido','satira':'Sátira','curiosidad':'Curiosidad'};
 const tag=e=>TAGS[e]?`<span class="tag ${e}">${TAGS[e]}</span>`:'';
 const fuentes=f=>f&&f.length?`<p class="fuentes">Fuentes: ${f.filter(x=>/^https?:/.test(x[1])).map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join(' · ')}</p>`:'';
-const nota=(n,c='')=>`<article class="card ${c}">${tag(n.estado)}<h3>${esc(n.titulo)}</h3>${(n.texto||[]).map(p=>`<p>${esc(p)}</p>`).join('')}${n.publicado?`<p class="meta">Publicado: ${esc(n.publicado)}</p>`:''}${fuentes(n.fuentes)}</article>`;
+const NIVEL=['','Rumor','Poco respaldo','Respaldo medio','Buen respaldo','Muy respaldada'];
+function barra(n){
+  const f=n.fiab||{nivel:2,medios:n.fuentes||[],motivo:'Solo revisamos las fuentes listadas; aún no buscamos quién más la publica.'};
+  if(!f.medios.length)return'';
+  const m=f.medios.length;
+  return `<details class="fiab n${f.nivel}"><summary><span class="barra" role="img" aria-label="Fiabilidad ${f.nivel} de 5">${[1,2,3,4,5].map(i=>`<i${i<=f.nivel?' class="on"':''}></i>`).join('')}</span> ${NIVEL[f.nivel]} · ${m} ${m===1?'medio':'medios'}${f.origenes?` · ${f.origenes} ${f.origenes===1?'origen':'orígenes'}`:''}</summary><p class="meta">${esc(f.motivo)}</p>${fuentes(f.medios).replace('Fuentes:','Lo publican:')}</details>`;
+}
+const nota=(n,c='')=>`<article class="card ${c}">${tag(n.estado)}<h3>${esc(n.titulo)}</h3>${(n.texto||[]).map(p=>`<p>${esc(p)}</p>`).join('')}${n.estado==='satira'||n.estado==='curiosidad'?fuentes(n.fuentes):barra(n)}</article>`;
 const grid=l=>l&&l.length?`<div class="grid">${l.map(n=>nota(n)).join('')}</div>`:'<p>Hoy no hay notas en esta sección.</p>';
 function directo(lista){
   if(!lista.length)return'<p>Todavía no hay actualizaciones.</p>';
   const dias={};[...lista].sort((a,b)=>(b.fecha+b.hora).localeCompare(a.fecha+a.hora)).forEach(u=>(dias[u.fecha]??=[]).push(u));
-  return Object.entries(dias).map(([d,l],i)=>`<details ${i?'':'open'}><summary>${fecha(d)} (${l.length})</summary>${l.map(u=>`<div class="upd"><p class="meta"><b>${esc(u.hora)}</b> Montevideo</p><h3>${esc(u.titulo)}</h3><ul>${u.puntos.map(p=>`<li>${tag(p.estado)}${esc(p.texto)}${fuentes(p.fuentes)}</li>`).join('')}</ul></div>`).join('')}</details>`).join('');
+  return Object.entries(dias).map(([d,l],i)=>`<details ${i?'':'open'}><summary>${fecha(d)} (${l.length})</summary>${l.map(u=>`<div class="upd"><p class="meta"><b>${esc(u.hora)}</b> Montevideo</p><h3>${esc(u.titulo)}</h3><ul>${u.puntos.map(p=>`<li>${tag(p.estado)}${esc(p.texto)}${barra(p)}</li>`).join('')}</ul></div>`).join('')}</details>`).join('');
 }
 const fecha=d=>new Date(d+'T12:00:00').toLocaleDateString('es-UY',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
 let idx,ed,dg,dc,er;
@@ -39,6 +46,7 @@ function pintar(){
   $('#main').innerHTML=h;
   document.querySelectorAll('details[data-id]').forEach(d=>d.addEventListener('toggle',async()=>{const z=d.querySelector('div');if(!d.open||z.innerHTML)return;try{const r=await fetch(`data/lecturas/${d.dataset.id}.md`);if(!r.ok)throw 0;z.innerHTML=(await r.text()).split(/\n+/).filter(Boolean).map(p=>p.startsWith('## ')?`<h4>${esc(p.slice(3))}</h4>`:`<p>${esc(p)}</p>`).join('')}catch{z.innerHTML='';d.open=false}}));
   if(sec==='juegos')Juegos.pintar($('#juegos'),ed);
+  if(['portada','cuba','directo','uruguay','internacional','latinoamerica'].includes(sec))$('#main').insertAdjacentHTML('beforeend','<p class="meta">La barra mide cuánto respaldo tiene una noticia, no garantiza que sea verdad. Varios medios que copian una misma fuente cuentan como un solo origen.</p>');
   $('#pie').innerHTML=`<p><b>Redacción: Claude (IA) · Revisión: LunaDoggyBru Studios</b></p><p>Sin anuncios.</p>`;
   document.querySelector('nav a.on')?.scrollIntoView({block:'nearest',inline:'center'});
 }

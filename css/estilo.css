@@ -40,3 +40,6 @@ input.mal{color:var(--no)!important;text-decoration:underline}
 .acciones{text-align:center}
 footer{border-top:3px double var(--fg);margin-top:30px;padding-top:12px;padding-bottom:calc(30px + env(safe-area-inset-bottom));font:13px system-ui,sans-serif;color:var(--mut);text-align:center}
 .larga{max-width:720px;margin:0 auto 14px}.larga summary{font:700 1.25rem/1.3 Georgia,serif}h4{margin:20px 0 6px;font-size:1.1rem}
+.fiab summary{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font:600 13px system-ui,sans-serif;color:var(--mut)}
+.barra{display:inline-flex;gap:3px}.barra i{width:18px;height:8px;border-radius:2px;background:var(--line)}
+.n1 i.on,.n2 i.on{background:var(--no)}.n3 i.on{background:var(--duda)}.n4 i.on,.n5 i.on{background:var(--ok)}

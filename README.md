@@ -11,3 +11,15 @@ Periódico personal, sin anuncios. Redacción: Claude (IA) · Revisión: LunaDog
 - Cada nota lleva fuentes enlazadas, fecha y hora. Lo no verificado se marca como «sin confirmar».
 - El humor es sátira original, sin citas inventadas de personas reales.
 - El repositorio es público: nada de datos personales.
+
+## Cinco pasadas en cada búsqueda
+1. Agencias internacionales: Reuters, AP, AFP, EFE, Anadolu.
+2. Medios internacionales: BBC, CNN, DW, France 24, Euronews, El País, La Jornada.
+3. Uruguay: Subrayado, Telenoche, El Observador, El País, Montevideo Portal, la diaria, fuentes oficiales (Sinae, Inumet).
+4. Cuba: independientes (14ymedio, Diario de Cuba, elTOQUE, CubaNet, CiberCuba, Periódico Cubano) y oficiales (Granma, Cubadebate, Prensa Latina).
+5. Contraste: origen de cada noticia, desmentidos, fecha real y, para Cuba, Holguín.
+
+## Barra de fiabilidad (campo `fiab`)
+`{"nivel":1-5,"origenes":n,"motivo":"…","medios":[["Nombre","URL"]]}`
+1 rumor en redes · 2 un solo origen anónimo o testimonios sin verificar · 3 un origen identificado · 4 fuente oficial o dos orígenes · 5 oficial y además verificación independiente.
+Copiar una misma fuente no suma orígenes. Solo se listan medios realmente consultados.
