@@ -209,5 +209,62 @@
     }
    }
   ]
+ },
+ {
+  "fecha": "2026-12-31",
+  "hora": "18:41",
+  "titulo": "EE. UU. lanza alerta para el Caribe; más detalles del despliegue en La Habana",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "Alerta de EE. UU. para el Caribe: el Departamento de Estado describe la situación en Cuba como «compleja e impredecible», avisa de posibles afectaciones al transporte aéreo y pide evitar multitudes y manifestaciones. Según ABC, un aviso aparte para Cuba pide a los estadounidenses reducir su exposición, considerar resguardarse y considerar salir del país.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Aviso oficial de EE. UU. recogido por varios medios; no pudimos abrir la página de la embajada.",
+     "medios": [
+      [
+       "ABC News",
+       "https://abcnews.com/US/us-state-department-issues-rare-regional-warning-caribbean/story?id=139281803"
+      ],
+      [
+       "Yahoo News",
+       "https://www.yahoo.com/news/us/articles/us-state-department-issues-rare-163716960.html"
+      ],
+      [
+       "6abc",
+       "https://6abc.com/story/us-cuba-news-state-department-issues-rare-regional-travel-warning-caribbean-strikes/20213416/"
+      ],
+      [
+       "WEIS",
+       "https://weisradio.com/2026/12/31/us-state-department-issues-rare-regional-warning-for-caribbean-after-cuba-attack/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "La Habana: testigos de Reuters vieron, además de soldados y vehículos, sistemas antiaéreos, una calle cerrada junto al Ministerio del Interior y un vehículo militar en Siboney. No hay señal de cuánto durará; el despliegue no implica por sí solo que haya una ofensiva inminente.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Un origen identificado (testigos de Reuters), replicado por otros medios.",
+     "medios": [
+      [
+       "El Imparcial (Reuters)",
+       "https://www.elimparcial.com/mundo/2026/12/31/cuba-despliega-soldados-vehiculos-militares-y-sistemas-antiaereos-en-la-habana-tres-dias-despues-de-los-bombardeos-de-estados-unidos/"
+      ],
+      [
+       "US News (Reuters)",
+       "https://www.usnews.com/news/world/articles/2026-12-31/armed-military-vehicles-soldiers-posted-in-cubas-capital-reuters-witness"
+      ],
+      [
+       "Yahoo News",
+       "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]

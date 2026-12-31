@@ -90,37 +90,36 @@
    }
   },
   {
-   "titulo": "Temporal en el norte de Uruguay: dos muertos y miles de desplazados",
+   "titulo": "Temporal en Uruguay: tres muertes y 2.879 desplazados",
    "estado": "confirmado",
    "texto": [
-    "El episodio de lluvias comenzó el 25 y se agravó la madrugada del 30, cuando murieron dos personas en Salto. Allí se registraron 151 mm y el río Uruguay creció.",
-    "El recuento del Sinae del 30 sumaba 2.548 desplazados (496 evacuados y 2.052 autoevacuados): 2.046 en Artigas, 408 en Paysandú y 94 en Salto. Un informe posterior citado por El Observador eleva el total a 2.827, ya con Durazno.",
-    "La presidenta interina, Carolina Cosse, visitó Salto. Las causas de las dos muertes se investigan."
+    "Uruguay: los desplazados por las inundaciones suben a 2.879 (527 evacuados y 2.352 autoevacuados), con 1.054 viviendas afectadas, según el Sinae. A las dos muertes de Salto se suma la de un tripulante al volcar un remolcador en el puerto de Colonia durante el temporal.",
+    "El episodio de lluvias comenzó el 25 y se agravó la madrugada del 30, cuando murieron dos personas en Salto. Allí se registraron 151 mm y el río Uruguay creció."
    ],
    "fiab": {
     "nivel": 5,
     "origenes": 2,
-    "motivo": "Dato oficial del Sinae y cobertura propia de medios de Uruguay y Argentina.",
+    "motivo": "Dato oficial del Sinae y cobertura de medios de Uruguay y Argentina.",
     "medios": [
      [
+      "EFE en Infobae",
+      "https://www.infobae.com/america/agencias/2026/12/31/aumentan-a-2879-los-desplazados-por-las-inundaciones-en-uruguay/"
+     ],
+     [
+      "Infobae",
+      "https://www.infobae.com/america/america-latina/2026/12/31/tres-muertos-y-miles-de-evacuados-en-uruguay-por-un-fuerte-temporal-que-provoco-inundaciones-y-destrozos/"
+     ],
+     [
       "El Observador",
-      "https://www.elobservador.com.uy/nacional/en-fotos-asi-quedo-salto-agua-el-temporal-151-milimetros-y-la-crecida-del-rio-uruguay-que-dejo-dos-muertos-n6068839"
+      "https://www.elobservador.com.uy/nacional/tragedia-el-puerto-colonia-buquebus-suspendio-frecuencias-uruguay-y-argentina-y-remolcador-siniestrado-se-hundio-n6068815"
      ],
      [
-      "Telenoche",
-      "https://www.telenoche.com.uy/nacionales/el-temporal-aumento-2548-los-desplazados-lluvias-y-crecidas-hubo-dos-muertos-salto-n5409248"
+      "La Nación",
+      "https://www.lanacion.com.ar/el-mundo/murio-un-trabajador-de-buquebus-al-volcar-un-remolcador-en-pleno-temporal-nid30122026/"
      ],
      [
-      "El Litoral",
-      "https://www.ellitoral.com/internacionales/temporal-uruguay-salto-inundaciones-uruguay-nino-inumet-sinae_0_PkFofCSQnP.html"
-     ],
-     [
-      "Río Negro",
-      "https://www.rionegro.com.ar/mundo/dos-muertos-en-uruguay-por-el-nino-salto-la-ciudad-frente-al-litoral-que-tambien-sufre-las-inundaciones-4855186/"
-     ],
-     [
-      "El Argentino",
-      "https://elargentino.com.ar/mundo/31/12/2026/uruguay-el-temporal-en-salto-dejo-dos-muertos-y-unos-100-desplazados/"
+      "Subrayado",
+      "https://www.subrayado.com.uy/movilizacion-y-paro-sindicatos-maritimos-ingreso-al-puerto-montevideo-muerte-un-trabajador-colonia-n1027358"
      ]
     ]
    }
@@ -767,37 +766,36 @@
   ],
   "uruguay": [
    {
-    "titulo": "Temporal en el norte de Uruguay: dos muertos y miles de desplazados",
+    "titulo": "Temporal en Uruguay: tres muertes y 2.879 desplazados",
     "estado": "confirmado",
     "texto": [
-     "El episodio de lluvias comenzó el 25 y se agravó la madrugada del 30, cuando murieron dos personas en Salto. Allí se registraron 151 mm y el río Uruguay creció.",
-     "El recuento del Sinae del 30 sumaba 2.548 desplazados (496 evacuados y 2.052 autoevacuados): 2.046 en Artigas, 408 en Paysandú y 94 en Salto. Un informe posterior citado por El Observador eleva el total a 2.827, ya con Durazno.",
-     "La presidenta interina, Carolina Cosse, visitó Salto. Las causas de las dos muertes se investigan."
+     "Uruguay: los desplazados por las inundaciones suben a 2.879 (527 evacuados y 2.352 autoevacuados), con 1.054 viviendas afectadas, según el Sinae. A las dos muertes de Salto se suma la de un tripulante al volcar un remolcador en el puerto de Colonia durante el temporal.",
+     "El episodio de lluvias comenzó el 25 y se agravó la madrugada del 30, cuando murieron dos personas en Salto. Allí se registraron 151 mm y el río Uruguay creció."
     ],
     "fiab": {
      "nivel": 5,
      "origenes": 2,
-     "motivo": "Dato oficial del Sinae y cobertura propia de medios de Uruguay y Argentina.",
+     "motivo": "Dato oficial del Sinae y cobertura de medios de Uruguay y Argentina.",
      "medios": [
       [
+       "EFE en Infobae",
+       "https://www.infobae.com/america/agencias/2026/12/31/aumentan-a-2879-los-desplazados-por-las-inundaciones-en-uruguay/"
+      ],
+      [
+       "Infobae",
+       "https://www.infobae.com/america/america-latina/2026/12/31/tres-muertos-y-miles-de-evacuados-en-uruguay-por-un-fuerte-temporal-que-provoco-inundaciones-y-destrozos/"
+      ],
+      [
        "El Observador",
-       "https://www.elobservador.com.uy/nacional/en-fotos-asi-quedo-salto-agua-el-temporal-151-milimetros-y-la-crecida-del-rio-uruguay-que-dejo-dos-muertos-n6068839"
+       "https://www.elobservador.com.uy/nacional/tragedia-el-puerto-colonia-buquebus-suspendio-frecuencias-uruguay-y-argentina-y-remolcador-siniestrado-se-hundio-n6068815"
       ],
       [
-       "Telenoche",
-       "https://www.telenoche.com.uy/nacionales/el-temporal-aumento-2548-los-desplazados-lluvias-y-crecidas-hubo-dos-muertos-salto-n5409248"
+       "La Nación",
+       "https://www.lanacion.com.ar/el-mundo/murio-un-trabajador-de-buquebus-al-volcar-un-remolcador-en-pleno-temporal-nid30122026/"
       ],
       [
-       "El Litoral",
-       "https://www.ellitoral.com/internacionales/temporal-uruguay-salto-inundaciones-uruguay-nino-inumet-sinae_0_PkFofCSQnP.html"
-      ],
-      [
-       "Río Negro",
-       "https://www.rionegro.com.ar/mundo/dos-muertos-en-uruguay-por-el-nino-salto-la-ciudad-frente-al-litoral-que-tambien-sufre-las-inundaciones-4855186/"
-      ],
-      [
-       "El Argentino",
-       "https://elargentino.com.ar/mundo/31/12/2026/uruguay-el-temporal-en-salto-dejo-dos-muertos-y-unos-100-desplazados/"
+       "Subrayado",
+       "https://www.subrayado.com.uy/movilizacion-y-paro-sindicatos-maritimos-ingreso-al-puerto-montevideo-muerte-un-trabajador-colonia-n1027358"
       ]
      ]
     }
