@@ -6,11 +6,12 @@ const TAGS={'confirmado':'Confirmado','sin-confirmar':'Sin confirmar','desmentid
 const tag=e=>TAGS[e]?`<span class="tag ${e}">${TAGS[e]}</span>`:'';
 const fuentes=f=>f&&f.length?`<p class="fuentes">Fuentes: ${f.filter(x=>/^https?:/.test(x[1])).map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join(' · ')}</p>`:'';
 const NIVEL=['','Rumor','Poco respaldo','Respaldo medio','Buen respaldo','Muy respaldada'];
+const enlaces=l=>`<div class="medios"><span>Léela en:</span>${l.filter(x=>/^https?:/.test(x[1])).map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])} ↗</a>`).join('')}</div>`;
 function barra(n){
   const f=n.fiab||{nivel:2,medios:n.fuentes||[],motivo:'Solo revisamos las fuentes listadas; aún no buscamos quién más la publica.'};
   if(!f.medios.length)return'';
   const m=f.medios.length;
-  return `<details class="fiab n${f.nivel}"><summary><span class="barra" role="img" aria-label="Fiabilidad ${f.nivel} de 5">${[1,2,3,4,5].map(i=>`<i${i<=f.nivel?' class="on"':''}></i>`).join('')}</span> ${NIVEL[f.nivel]} · ${m} ${m===1?'medio':'medios'}${f.origenes?` · ${f.origenes} ${f.origenes===1?'origen':'orígenes'}`:''}</summary><p class="meta">${esc(f.motivo)}</p>${fuentes(f.medios).replace('Fuentes:','Lo publican:')}</details>`;
+  return `<details class="fiab n${f.nivel}"><summary><span class="barra" role="img" aria-label="Fiabilidad ${f.nivel} de 5">${[1,2,3,4,5].map(i=>`<i${i<=f.nivel?' class="on"':''}></i>`).join('')}</span> ${NIVEL[f.nivel]} · ${m} ${m===1?'medio':'medios'}${f.origenes?` · ${f.origenes} ${f.origenes===1?'origen':'orígenes'}`:''}</summary><p class="meta">${esc(f.motivo)}</p></details>${enlaces(f.medios)}`;
 }
 const nota=(n,c='')=>`<article class="card ${c}">${tag(n.estado)}<h3>${esc(n.titulo)}</h3>${(n.texto||[]).map(p=>`<p>${esc(p)}</p>`).join('')}${n.estado==='satira'||n.estado==='curiosidad'?fuentes(n.fuentes):barra(n)}</article>`;
 const grid=l=>l&&l.length?`<div class="grid">${l.map(n=>nota(n)).join('')}</div>`:'<p>Hoy no hay notas en esta sección.</p>';

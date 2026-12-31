@@ -43,3 +43,4 @@ footer{border-top:3px double var(--fg);margin-top:30px;padding-top:12px;padding-
 .fiab summary{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font:600 13px system-ui,sans-serif;color:var(--mut)}
 .barra{display:inline-flex;gap:3px}.barra i{width:18px;height:8px;border-radius:2px;background:var(--line)}
 .n1 i.on,.n2 i.on{background:var(--no)}.n3 i.on{background:var(--duda)}.n4 i.on,.n5 i.on{background:var(--ok)}
+.medios{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font:13px system-ui,sans-serif;color:var(--mut);margin:4px 0}.medios a{border:1px solid var(--line);border-radius:6px;padding:7px 10px;text-decoration:none}
