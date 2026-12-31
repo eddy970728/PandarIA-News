@@ -388,5 +388,84 @@
     }
    }
   ]
+ },
+ {
+  "fecha": "2026-12-31",
+  "hora": "20:42",
+  "titulo": "Trump busca sacar a sus ciudadanos; Díaz-Canel dice que el peligro no ha pasado",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "Trump dijo a NBC News que su gobierno está trabajando para sacar de Cuba a los estadounidenses varados. No dio detalles. La embajada ya había aconsejado considerar la salida.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Declaración del propio presidente a NBC, recogida por varios medios.",
+     "medios": [
+      [
+       "Diario Libre (EFE)",
+       "https://www.diariolibre.com/mundo/estados-unidos/2026/12/31/trump-dice-tras-ataque-a-cuba-trabaja-para-sacar-estadounidenses/3763340"
+      ],
+      [
+       "CiberCuba",
+       "https://cibercuba.com/noticias/2026-12-31-u1-e135253-s27061-nid349826-trump-estadounidenses-varados-cuba-estamos"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Trump firmó un memorando que pide investigar, con una ley anticomunista de 1954, a personas y organizaciones vinculadas al gobierno cubano. No nombra ninguna. Defensores de la libertad de expresión advierten que las pesquisas federales se han usado contra críticos.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Cable de Reuters sobre un documento oficial.",
+     "medios": [
+      [
+       "Reuters en Duke FM",
+       "https://duke.fm/2026/12/31/trump-urges-use-of-cold-war-era-law-to-probe-those-accused-of-ties-to-cuban-government/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "En su mensaje de fin de año, Díaz-Canel dijo que «ni las amenazas ni los peligros han terminado».",
+    "fiab": {
+     "nivel": 5,
+     "origenes": 1,
+     "motivo": "Mensaje público del gobernante.",
+     "medios": [
+      [
+       "Infobae",
+       "https://www.infobae.com/america/agencias/2026/12/31/diaz-canel-advierte-a-los-cubanos-de-que-ni-las-amenazas-ni-los-peligros-han-terminado/"
+      ],
+      [
+       "Cooperativa",
+       "https://www.cooperativa.cl/noticias/mundo/cuba/diaz-canel-ni-las-amenazas-ni-los-peligros-han-terminado/2026-12-31/162012.html"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Menos apagones por Fin de Año: la Unión Eléctrica previó 850 MW de afectación en el pico, frente a 1.512 MW del día anterior. Diario de Cuba sostiene que es un alivio temporal para evitar protestas; eso es su interpretación, sin documento que lo confirme.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "La cifra es un pronóstico oficial; la causa no está probada.",
+     "medios": [
+      [
+       "Diario de Cuba",
+       "https://diariodecuba.com/cuba/1798726233_70531.html"
+      ],
+      [
+       "Cuba Noticias 360",
+       "https://www.cubanoticias360.com/cuba-despedira-el-2026-con-apagones-la-une-preve-una-afectacion-de-850-mw/"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]
