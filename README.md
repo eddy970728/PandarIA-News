@@ -4,7 +4,7 @@ Periódico personal, sin anuncios. Redacción: Claude (IA) · Revisión: LunaDog
 
 ## Cómo se actualiza
 - `data/directo/general.json` y `data/directo/cuba.json`: se añade una entrada cada 2 horas.
-- `data/ediciones/AAAA-MM-DD.json`: edición diaria a las 06:00 (Montevideo); se registra en `data/index.json`.
+- `data/ediciones/AAAA-MM-DD.json`: edición diaria a las 06:00 (Montevideo, 04:00 o 05:00 en Cuba según la época); se registra en `data/index.json`.
 - `data/erratas.json`: correcciones.
 
 ## Reglas
@@ -13,6 +13,7 @@ Periódico personal, sin anuncios. Redacción: Claude (IA) · Revisión: LunaDog
 - El repositorio es público: nada de datos personales.
 
 ## Línea editorial
+- El periódico es para cualquier cubano, viva donde viva: ninguna provincia, familia ni país de residencia recibe trato especial. Las horas de las noticias y de «En directo» van en hora de Cuba (America/Havana).
 - Prioridad: Cuba, en su propio apartado y con su En directo.
 - En la web, «En directo» tiene dos apartados: «Cuba Live» (data/directo/cuba.json, se abre primero) y «Mundo» (general.json).
 - Todo lo demás va en Internacional, con preferencia por lo que interesa a cubanos que quieren una Cuba libre. Uruguay se trata como cualquier otro país.
@@ -22,8 +23,8 @@ Periódico personal, sin anuncios. Redacción: Claude (IA) · Revisión: LunaDog
 1. Agencias internacionales: Reuters, AP, AFP, EFE, Anadolu.
 2. Medios internacionales: BBC, CNN, DW, France 24, Euronews, El País, La Jornada.
 3. Medios cubanos independientes y locales: 14ymedio, Diario de Cuba, elTOQUE, CubaNet, CiberCuba, Periódico Cubano, Directorio Cubano.
-4. Medios cubanos oficiales, nacionales y provinciales: Granma, Cubadebate, Prensa Latina, ¡ahora! (Holguín).
-5. Contraste: origen de cada noticia, desmentidos, fecha real y Holguín.
+4. Medios cubanos oficiales, nacionales y provinciales: Granma, Cubadebate, Prensa Latina, ¡ahora! y demás prensa provincial.
+5. Contraste: origen de cada noticia, desmentidos, fecha real y lo que pase en cualquier provincia.
 
 ## Barra de fiabilidad (campo `fiab`)
 `{"nivel":1-5,"origenes":n,"motivo":"…","medios":[["Nombre","URL"]]}`
@@ -43,4 +44,4 @@ Campo `marti` de cada edición: `frase` (del día), `notas` (hechos o textos suy
 ## Avisos al teléfono
 Escribir `data/avisos.json` y hacer push envía una notificación (flujo `.github/workflows/avisos.yml`).
 Formato: `{"id":"AAAA-MM-DD-HHMM","titulo":"…","cuerpo":"…","url":"#directo"}` (url: `#portada` o `#directo`).
-Enviar SOLO: al publicar la edición de las 06:00, y en una actualización en directo si es urgente (nuevo ataque, algo confirmado en Holguín, cambio político grande en Cuba). Sin rumores ni avisos repetidos. No tocar el archivo en los demás casos. Nunca subir claves al repo.
+Enviar SOLO: al publicar la edición de las 06:00, y en una actualización en directo si es urgente (nuevo ataque, algo grave confirmado en cualquier provincia, cambio político grande en Cuba). Sin rumores ni avisos repetidos. No tocar el archivo en los demás casos. Nunca subir claves al repo.

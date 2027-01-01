@@ -1,7 +1,7 @@
 [
  {
   "fecha": "2026-12-31",
-  "hora": "14:39",
+  "hora": "13:39",
   "titulo": "La Habana militarizada en la víspera de Año Nuevo",
   "puntos": [
    {
@@ -52,7 +52,7 @@
  },
  {
   "fecha": "2026-12-31",
-  "hora": "16:48",
+  "hora": "15:48",
   "titulo": "Aviso de Díaz-Canel, restricción aérea prolongada y más datos de Holguín",
   "puntos": [
    {
@@ -159,7 +159,7 @@
  },
  {
   "fecha": "2026-12-31",
-  "hora": "16:50",
+  "hora": "15:50",
   "titulo": "Videos falsos en circulación y el dólar informal",
   "puntos": [
    {
@@ -212,7 +212,7 @@
  },
  {
   "fecha": "2026-12-31",
-  "hora": "18:41",
+  "hora": "17:41",
   "titulo": "EE. UU. lanza alerta para el Caribe; más detalles del despliegue en La Habana",
   "puntos": [
    {
@@ -269,7 +269,7 @@
  },
  {
   "fecha": "2026-12-31",
-  "hora": "20:11",
+  "hora": "19:11",
   "titulo": "Dudas sobre la justificación, Holguín oficial y represión",
   "puntos": [
    {
@@ -391,7 +391,7 @@
  },
  {
   "fecha": "2026-12-31",
-  "hora": "20:42",
+  "hora": "19:42",
   "titulo": "Trump busca sacar a sus ciudadanos; Díaz-Canel dice que el peligro no ha pasado",
   "puntos": [
    {
@@ -470,7 +470,7 @@
  },
  {
   "fecha": "2026-12-31",
-  "hora": "22:43",
+  "hora": "21:43",
   "titulo": "Fin de año en alerta: propuesta de diálogo y cielo restringido en el oriente",
   "puntos": [
    {
@@ -494,7 +494,7 @@
    },
    {
     "estado": "confirmado",
-    "texto": "La aviación de EE. UU. (FAA) restringe vuelos sobre Guantánamo, Baracoa y Moa (Moa es de la provincia de Holguín) hasta las 16:00 del 1 de enero en Montevideo, por actividad militar. No es un anuncio de ataque.",
+    "texto": "La aviación de EE. UU. (FAA) restringe vuelos sobre Guantánamo, Baracoa y Moa hasta las 14:00 del 1 de enero, hora de Cuba, por actividad militar. No es un anuncio de ataque.",
     "fiab": {
      "nivel": 4,
      "origenes": 1,
@@ -532,7 +532,7 @@
    },
    {
     "estado": "confirmado",
-    "texto": "La Habana recibe 2027 con blindados y artillería antiaérea cerca de la Plaza de la Revolución, vistos por AFP. Estaban previstos 21 cañonazos a medianoche (02:00 en Montevideo).",
+    "texto": "La Habana recibe 2027 con blindados y artillería antiaérea cerca de la Plaza de la Revolución, vistos por AFP. Estaban previstos 21 cañonazos a medianoche (hora de Cuba).",
     "fiab": {
      "nivel": 4,
      "origenes": 1,
@@ -563,8 +563,8 @@
   ]
  },
  {
-  "fecha": "2027-01-01",
-  "hora": "00:43",
+  "fecha": "2026-12-31",
+  "hora": "23:43",
   "titulo": "Habla Raúl Castro; Cubalex cuenta 106 actos de represión desde el ataque",
   "puntos": [
    {
@@ -603,7 +603,7 @@
    },
    {
     "estado": "confirmado",
-    "texto": "Hasta las 00:43 de Montevideo no encontramos reportes de un nuevo ataque estadounidense.",
+    "texto": "Hasta las 22:43 del 31 de diciembre en Cuba no encontramos reportes de un nuevo ataque estadounidense.",
     "fiab": {
      "nivel": 3,
      "origenes": 1,

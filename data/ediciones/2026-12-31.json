@@ -58,33 +58,6 @@
    }
   },
   {
-   "titulo": "Holguín, lo oficial: visita para revisar la defensa y las reservas",
-   "estado": "confirmado",
-   "texto": [
-    "El 30 de diciembre Salvador Valdés Mesa recorrió Holguín para revisar la protección de la población, la incorporación de reservistas a las unidades y las misiones de las brigadas de producción y defensa. Lo acompañaron el presidente del Consejo de Defensa Provincial y el jefe del Ejército Oriental.",
-    "La prensa oficial dice que se revisó lo necesario por si el ataque «escala a una confrontación mayor» e insistió en que la población conozca sus refugios."
-   ],
-   "fiab": {
-    "nivel": 4,
-    "origenes": 1,
-    "motivo": "Lo publica la prensa estatal; es una misma información repetida.",
-    "medios": [
-     [
-      "Canal Caribe",
-      "https://www.canalcaribe.icrt.cu/comprueban-alistamiento-del-sistema-defensivo-territorial-en-holguin/"
-     ],
-     [
-      "Radio Rebelde",
-      "https://www.radiorebelde.cu/vicepresidente-del-consejo-de-defensa-nacional-comprueba-alistamiento-del-sistema-defensivo-territorial-en-holguin-30122026/"
-     ],
-     [
-      "Radio Habana Cuba",
-      "https://www.radiohc.cu/vicepresidente-del-consejo-de-defensa-nacional-comprueba-sistema-defensivo-en-holguin/"
-     ]
-    ]
-   }
-  },
-  {
    "titulo": "Cuesta Morúa sale del calabozo, pero queda en arresto domiciliario",
    "estado": "confirmado",
    "texto": [
@@ -266,7 +239,7 @@
     "titulo": "Qué se sabe del ataque del 28 de diciembre",
     "estado": "confirmado",
     "texto": [
-     "Según Cubadebate, aviones estadounidenses atacaron hacia las 3:10 de la madrugada (05:10 en Montevideo) una instalación del sistema empresarial militar en Casablanca, municipio de Regla, en la bahía de La Habana. El gobierno cubano reconoce un herido y daños materiales.",
+     "Según Cubadebate, aviones estadounidenses atacaron hacia las 3:10 de la madrugada (hora de Cuba) una instalación del sistema empresarial militar en Casablanca, municipio de Regla, en la bahía de La Habana. El gobierno cubano reconoce un herido y daños materiales.",
      "Trump habló de un «ataque de precisión» contra el programa de drones y misiles y advirtió que una represalia tendría una respuesta «mucho más poderosa». Hegseth dijo que participaron cazas F-35.",
      "La Habana rompió las relaciones que quedaban, ordenó salir a los diplomáticos estadounidenses, suspendió los vuelos de deportados y pidió una reunión del Consejo de Seguridad. No respondió militarmente."
     ],
@@ -326,7 +299,7 @@
     "estado": "sin-confirmar",
     "texto": [
      "Fuentes de la provincia dijeron a Diario de Cuba que evacuaban a vecinos cercanos al Estado Mayor del Ejército Oriental y a la Unidad Militar 1640; el periodista Mag Jorge Castro habló también del entorno del aeropuerto militar.",
-     "No hay confirmación ni desmentido oficial. No encontramos ningún informe sobre el Reparto 26 de Julio ni que mencione el aeropuerto Frank País."
+     "No hay confirmación ni desmentido oficial."
     ],
     "fiab": {
      "nivel": 2,
@@ -1578,18 +1551,6 @@
    ]
   },
   {
-   "id": "uruguay-verano",
-   "titulo": "Recibir el año en verano sin pasar por la guardia",
-   "tipo": "Salud",
-   "minutos": 1,
-   "fuentes": [
-    [
-     "Euronews",
-     "https://es.euronews.com/2026/12/30/una-ola-de-calor-con-sensacion-termica-de-hasta-55-grados-deja-al-menos-37-muertos-en-arge"
-    ]
-   ]
-  },
-  {
    "id": "cuento",
    "titulo": "La radio de la azotea",
    "tipo": "Cuento",
@@ -1608,13 +1569,6 @@
    "titulo": "Turno de fin de año",
    "tipo": "Cuento",
    "minutos": 3,
-   "fuentes": []
-  },
-  {
-   "id": "holguin",
-   "titulo": "Holguín, la ciudad de los parques",
-   "tipo": "Perfil",
-   "minutos": 1,
    "fuentes": []
   },
   {
@@ -1649,13 +1603,6 @@
    "id": "voyager",
    "titulo": "Voyager: la carta que se aleja",
    "tipo": "Ciencia",
-   "minutos": 1,
-   "fuentes": []
-  },
-  {
-   "id": "mate",
-   "titulo": "El mate, manual para recién llegados",
-   "tipo": "Costumbres",
    "minutos": 1,
    "fuentes": []
   }

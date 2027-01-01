@@ -20,9 +20,9 @@ const grid=l=>l&&l.length?`<div class="grid">${l.map(n=>nota(n)).join('')}</div>
 function directo(lista){
   if(!lista.length)return'<p>Todavía no hay actualizaciones.</p>';
   const dias={};[...lista].sort((a,b)=>(b.fecha+b.hora).localeCompare(a.fecha+a.hora)).forEach(u=>(dias[u.fecha]??=[]).push(u));
-  return Object.entries(dias).map(([d,l],i)=>`<details ${i?'':'open'}><summary>${fecha(d)} (${l.length})</summary>${l.map(u=>`<div class="upd"><p class="meta"><b>${esc(u.hora)}</b> Montevideo</p><h3>${esc(u.titulo)}</h3><ul>${u.puntos.map(p=>`<li>${tag(p.estado)}${esc(p.texto)}${barra(p)}</li>`).join('')}</ul></div>`).join('')}</details>`).join('');
+  return Object.entries(dias).map(([d,l],i)=>`<details ${i?'':'open'}><summary>${fecha(d)} (${l.length})</summary>${l.map(u=>`<div class="upd"><p class="meta"><b>${esc(u.hora)}</b> hora de Cuba</p><h3>${esc(u.titulo)}</h3><ul>${u.puntos.map(p=>`<li>${tag(p.estado)}${esc(p.texto)}${barra(p)}</li>`).join('')}</ul></div>`).join('')}</details>`).join('');
 }
-const fecha=d=>new Date(d+'T12:00:00').toLocaleDateString('es-UY',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const fecha=d=>new Date(d+'T12:00:00').toLocaleDateString('es-CU',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
 let idx,ed,dg,dc,er;
 async function cargar(dia){
   idx=await get('data/index.json');

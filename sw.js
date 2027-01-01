@@ -1,4 +1,4 @@
-const C='pn-v10';
+const C='pn-v11';
 const BASE=['./','index.html','css/estilo.css','js/app.js','js/juegos.js','js/avisos.js','manifest.webmanifest','data/index.json'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(BASE)));self.skipWaiting()});
 self.addEventListener('activate',e=>e.waitUntil(clients.claim()));

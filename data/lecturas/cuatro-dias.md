@@ -2,7 +2,7 @@ Del lunes 28 al jueves 31 de diciembre de 2026. Este texto reúne las noticias d
 
 ## Qué se sabe del ataque del 28 de diciembre
 
-Según Cubadebate, aviones estadounidenses atacaron hacia las 3:10 de la madrugada (05:10 en Montevideo) una instalación del sistema empresarial militar en Casablanca, municipio de Regla, en la bahía de La Habana. El gobierno cubano reconoce un herido y daños materiales.
+Según Cubadebate, aviones estadounidenses atacaron hacia las 3:10 de la madrugada (hora de Cuba) una instalación del sistema empresarial militar en Casablanca, municipio de Regla, en la bahía de La Habana. El gobierno cubano reconoce un herido y daños materiales.
 
 Trump habló de un «ataque de precisión» contra el programa de drones y misiles y advirtió que una represalia tendría una respuesta «mucho más poderosa». Hegseth dijo que participaron cazas F-35.
 
@@ -22,7 +22,7 @@ Estado: confirmado. Lo publica la prensa estatal; es una misma información repe
 
 Fuentes de la provincia dijeron a Diario de Cuba que evacuaban a vecinos cercanos al Estado Mayor del Ejército Oriental y a la Unidad Militar 1640; el periodista Mag Jorge Castro habló también del entorno del aeropuerto militar.
 
-No hay confirmación ni desmentido oficial. No encontramos ningún informe sobre el Reparto 26 de Julio ni que mencione el aeropuerto Frank País.
+No hay confirmación ni desmentido oficial.
 
 Estado: sin confirmar. Testimonios anónimos sin imágenes verificadas.
 
