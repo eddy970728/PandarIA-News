@@ -383,5 +383,46 @@
     }
    }
   ]
+ },
+ {
+  "fecha": "2027-01-01",
+  "hora": "03:47",
+  "titulo": "Irán: Trump dice que no hay nada inminente; reportes de explosiones sin confirmar",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "Trump dijo a periodistas en Mar-a-Lago que no hay «nada inminente» contra Irán, aunque «se está portando mal».",
+    "fiab": {
+     "nivel": 5,
+     "origenes": 1,
+     "motivo": "Declaración pública, recogida por varios medios.",
+     "medios": [
+      [
+       "The Defense Post (AFP)",
+       "https://thedefensepost.com/2026/12/31/trump-says-no-new-iran-strike-is-imminent/"
+      ],
+      [
+       "The Media Line",
+       "https://themedialine.org/headlines/trump-denies-knowledge-of-reported-explosions-in-iran-says-no-imminent-strikes-planned/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "sin-confirmar",
+    "texto": "Medios iraníes reportaron explosiones en la zona de Bandar Abbas y la isla de Qeshm. Mandos de EE. UU. niegan haber atacado y la causa no está verificada.",
+    "fiab": {
+     "nivel": 2,
+     "origenes": 1,
+     "motivo": "Reportes locales sin verificación independiente y desmentido de EE. UU.",
+     "medios": [
+      [
+       "The Defense Post (AFP)",
+       "https://thedefensepost.com/2026/12/31/trump-says-no-new-iran-strike-is-imminent/"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]
