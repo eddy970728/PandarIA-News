@@ -682,5 +682,46 @@
     ]
    }
   ]
+ },
+ {
+  "fecha": "2027-01-01",
+  "hora": "07:48",
+  "titulo": "Díaz-Canel propone diálogo; Trump no descarta tropas",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "El presidente Díaz-Canel dijo que las diferencias pueden resolverse con diálogo, «en igualdad», sin injerencia ni precondiciones. Cuba afirma que no hay negociación en curso.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Declaraciones públicas recogidas por la agencia AP y por un medio argentino.",
+     "medios": [
+      [
+       "AP en WRAL",
+       "https://www.wral.com/news/ap/trump-cuba-strikes-will-us-send-troops-january-2027/"
+      ],
+      [
+       "La Gaceta",
+       "https://www.lagaceta.com.ar/nota/1169325/mundo/dialogo-si-negociacion-no-mensaje-diazcanel-trump-cuba-empezo-2027.html"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "El jueves 31, Trump no descartó enviar tropas terrestres a Cuba («todas las opciones están abiertas») y firmó una orden para que se aplique la Ley de Control de las Actividades Comunistas.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Declaraciones y orden firmada, recogidas por la agencia AP.",
+     "medios": [
+      [
+       "AP en WRAL",
+       "https://www.wral.com/news/ap/trump-cuba-strikes-will-us-send-troops-january-2027/"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]
