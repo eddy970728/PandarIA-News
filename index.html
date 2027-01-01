@@ -14,7 +14,7 @@
 </head>
 <body>
 <header>
-  <div class="top"><span id="fecha"></span><span><button id="avisos" aria-label="Activar avisos">🔔</button> <button id="tema" aria-label="Cambiar tema claro u oscuro">◐</button></span></div>
+  <div class="top"><span id="fecha"></span><span><button id="avisos" aria-label="Activar avisos">🔔</button> <button id="tema" aria-label="Ajustes de lectura">⚙️</button></span></div>
   <h1><a href="#portada">PandarIA News</a></h1>
   <p class="sub" id="meta"></p>
   <nav id="nav"></nav>
@@ -22,9 +22,10 @@
 <div id="ultima"></div>
 <main id="main"><p>Cargando la edición…</p></main>
 <footer id="pie"></footer>
+<dialog id="ajustes"><h3>Tipo de papel</h3><div id="papeles"></div><form method="dialog"><button>Cerrar</button></form></dialog>
+<dialog id="avisos-dlg"><h3>Avisos</h3><div id="avisos-cuerpo"></div><form method="dialog"><button>Cerrar</button></form></dialog>
 <script src="js/juegos.js"></script>
 <script src="js/app.js"></script>
-<dialog id="avisos-dlg"><h3>Avisos</h3><div id="avisos-cuerpo"></div><form method="dialog"><button>Cerrar</button></form></dialog>
 <script src="js/avisos.js"></script>
 </body>
 </html>

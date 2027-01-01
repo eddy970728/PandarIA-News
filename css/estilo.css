@@ -54,3 +54,29 @@ blockquote{margin:0;font-size:1.3em;line-height:1.35;font-style:italic}
 dialog{background:var(--bg,#fff);color:var(--fg);border:2px solid var(--fg);border-radius:10px;max-width:min(92vw,440px);font:15px system-ui,sans-serif}
 dialog button{padding:10px 14px;margin:6px 0;cursor:pointer}
 dialog textarea{width:100%;box-sizing:border-box;font:11px monospace}
+
+/* Tipos de papel */
+:root[data-theme=blanco]{color-scheme:light;--bg:#ffffff;--card:#ffffff;--fg:#111111;--mut:#5c5c5c;--line:#dddddd;--acc:#a4161a;--ok:#1c6b3d;--duda:#855300;--no:#a3221b}
+:root[data-theme=periodico]{color-scheme:light;--bg:#e6e3da;--card:#ecE9e1;--fg:#1c1b19;--mut:#524f48;--line:#bdb8aa;--acc:#8c1215;--ok:#1c6b3d;--duda:#855300;--no:#a3221b}
+:root[data-theme=sepia]{color-scheme:light;--bg:#f1e4c9;--card:#f7ecd5;--fg:#43321f;--mut:#6f5a40;--line:#d6c29c;--acc:#93301c;--ok:#1c6b3d;--duda:#855300;--no:#a3221b}
+:root[data-theme=pergamino]{color-scheme:light;--bg:#ead7a8;--card:#f0e0b6;--fg:#33240f;--mut:#65502c;--line:#c4a86c;--acc:#7c2410;--ok:#1c6b3d;--duda:#855300;--no:#a3221b}
+:root[data-theme=cuaderno]{color-scheme:light;--bg:#fdfcf5;--card:transparent;--fg:#1d2540;--mut:#55597a;--line:#b9c6e0;--acc:#b0232a;--ok:#1c6b3d;--duda:#855300;--no:#a3221b}
+:root[data-theme=noche]{color-scheme:dark;--bg:#000;--card:#000;--fg:#b9b4aa;--mut:#8a857c;--line:#2a2824;--acc:#e06c6c;--ok:#55b87f;--duda:#d09d43;--no:#e06c6c}
+:root[data-theme=periodico] body,:root[data-theme=pergamino] body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.13'/%3E%3C/svg%3E")}
+:root[data-theme=pergamino] body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.13'/%3E%3C/svg%3E"),radial-gradient(ellipse at center,transparent 55%,rgba(120,80,20,.18));background-attachment:scroll,fixed}
+:root[data-theme=cuaderno] body{background-image:repeating-linear-gradient(transparent 0 27px,#cfdcf2 27px 28px)}
+:root[data-theme=cuaderno] dialog,:root[data-theme=cuaderno] button{background:#fdfcf5}
+#tema{padding:4px 8px}
+#papeles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+#papeles button{min-height:56px;margin:0;font-size:13px}
+#papeles [aria-pressed=true]{outline:3px solid var(--acc);font-weight:700}
+#papeles .m-auto{background:linear-gradient(135deg,#f7f4ee 50%,#121211 50%);color:#888}
+#papeles .m-light{background:#f7f4ee;color:#171717}
+#papeles .m-blanco{background:#fff;color:#111}
+#papeles .m-periodico{background:#e6e3da;color:#1c1b19}
+#papeles .m-sepia{background:#f1e4c9;color:#43321f}
+#papeles .m-pergamino{background:#ead7a8;color:#33240f}
+#papeles .m-cuaderno{background:repeating-linear-gradient(#fdfcf5 0 13px,#cfdcf2 13px 14px);color:#1d2540}
+#papeles .m-dark{background:#1c1b19;color:#ece8e0}
+#papeles .m-noche{background:#000;color:#b9b4aa}
+#papeles .m-auto{background:linear-gradient(135deg,#f7f4ee 30%,#8a857c 30% 70%,#121211 70%);color:#fff}

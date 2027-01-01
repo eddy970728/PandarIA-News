@@ -63,8 +63,14 @@ async function ir(){
 }
 addEventListener('hashchange',()=>{ir();scrollTo(0,0)});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&ed&&!location.hash.startsWith('#juegos')){ed=null;ir()}});
-const tema=t=>document.documentElement.dataset.theme=t;
-try{const t=localStorage.getItem('tema');if(t)tema(t)}catch{}
-$('#tema').onclick=()=>{const osc=(document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'))==='dark';const n=osc?'light':'dark';tema(n);try{localStorage.setItem('tema',n)}catch{}};
+const PAPELES=[['','Automático'],['light','Marfil'],['blanco','Blanco'],['periodico','Periódico'],['sepia','Sepia'],['pergamino','Pergamino'],['cuaderno','Cuaderno'],['dark','Oscuro'],['noche','Noche']];
+const tema=t=>{if(t)document.documentElement.dataset.theme=t;else delete document.documentElement.dataset.theme;
+  document.querySelector('meta[name=theme-color]').content=getComputedStyle(document.documentElement).getPropertyValue('--bg').trim();
+  document.querySelectorAll('#papeles button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t))};
+$('#papeles').innerHTML=PAPELES.map(([k,n])=>`<button type="button" data-t="${k}" class="m-${k||'auto'}">${n}</button>`).join('');
+$('#papeles').onclick=e=>{const b=e.target.closest('button');if(!b)return;tema(b.dataset.t);try{localStorage.setItem('tema',b.dataset.t)}catch{}};
+let guardado='';try{guardado=localStorage.getItem('tema')||''}catch{}
+tema(guardado);
+$('#tema').onclick=()=>$('#ajustes').showModal();
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
 ir();
