@@ -50,3 +50,7 @@ blockquote{margin:0;font-size:1.3em;line-height:1.35;font-style:italic}
 .subnav{display:flex;gap:8px;margin:0 0 14px;font:14px system-ui,sans-serif}
 .subnav a{padding:8px 16px;border:1px solid var(--fg);border-radius:20px;color:var(--fg);text-decoration:none}
 .subnav a.on{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+#avisos{background:none;border:1px solid var(--mut);border-radius:6px;color:var(--fg);padding:4px 8px;cursor:pointer}
+dialog{background:var(--bg,#fff);color:var(--fg);border:2px solid var(--fg);border-radius:10px;max-width:min(92vw,440px);font:15px system-ui,sans-serif}
+dialog button{padding:10px 14px;margin:6px 0;cursor:pointer}
+dialog textarea{width:100%;box-sizing:border-box;font:11px monospace}

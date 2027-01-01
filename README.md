@@ -39,3 +39,8 @@ Cada edición trae 3 artículos largos (1.000–1.800 palabras) sobre la actuali
 ## José Martí
 Campo `marti` de cada edición: `frase` (del día), `notas` (hechos o textos suyos ligados a la fecha y a la actualidad) y `frases` (unas 6); cada frase lleva `texto, fuente, relacion`.
 - Solo frases textuales comprobadas, con obra y año. Cambian cada día. La relación con hoy es interpretación nuestra, sin poner en boca de Martí lo que no dijo.
+
+## Avisos al teléfono
+Escribir `data/avisos.json` y hacer push envía una notificación (flujo `.github/workflows/avisos.yml`).
+Formato: `{"id":"AAAA-MM-DD-HHMM","titulo":"…","cuerpo":"…","url":"#directo"}` (url: `#portada` o `#directo`).
+Enviar SOLO: al publicar la edición de las 06:00, y en una actualización en directo si es urgente (nuevo ataque, algo confirmado en Holguín, cambio político grande en Cuba). Sin rumores ni avisos repetidos. No tocar el archivo en los demás casos. Nunca subir claves al repo.

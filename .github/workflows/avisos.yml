@@ -1,0 +1,19 @@
+name: Avisos
+on:
+  push:
+    branches: [main]
+    paths: [data/avisos.json]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pywebpush==2.5.0
+      - run: sleep 90 # espera a que la web publique el contenido
+      - run: python .github/scripts/aviso.py
+        env:
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          PUSH_SUB: ${{ secrets.PUSH_SUB }}
