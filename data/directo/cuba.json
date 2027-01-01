@@ -467,5 +467,99 @@
     }
    }
   ]
+ },
+ {
+  "fecha": "2026-12-31",
+  "hora": "22:43",
+  "titulo": "Fin de año en alerta: propuesta de diálogo y cielo restringido en el oriente",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "Díaz-Canel propuso a Trump un «diálogo respetuoso, serio y responsable», sin injerencia ni condiciones previas. Su vicecanciller sostiene que hoy no hay una negociación en marcha.",
+    "fiab": {
+     "nivel": 5,
+     "origenes": 1,
+     "motivo": "Mensaje público del gobernante, recogido por AFP.",
+     "medios": [
+      [
+       "La Nación de Costa Rica (AFP)",
+       "https://nacion.com/el-mundo/asi-se-prepara-cuba-para-recibir-2027-entre/LVNIZQH7PVHBRI647SCZSWULIA/story"
+      ],
+      [
+       "Jamaica Observer (AFP)",
+       "https://jamaicaobserver.com/2026/12/31/nervous-us-strikes-cubans-celebrate-new-year-guns-cakes"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "La aviación de EE. UU. (FAA) restringe vuelos sobre Guantánamo, Baracoa y Moa (Moa es de la provincia de Holguín) hasta las 16:00 del 1 de enero en Montevideo, por actividad militar. No es un anuncio de ataque.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Aviso oficial de la FAA, visto a través de dos medios.",
+     "medios": [
+      [
+       "Tribuna",
+       "https://tribuna.com.mx/mundo/2026/12/31/cuba-alerta-sobre-posible-ataque-de-eu-el-1-de-enero-faa-restringe-vuelos-en-la-isla_741158/"
+      ],
+      [
+       "Directorio Cubano",
+       "https://www.directoriocubano.info/cuba/diaz-canel-no-descarta-ataque-militar-cuba-primero-de-enero/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "sin-confirmar",
+    "texto": "No hay ninguna confirmación de que EE. UU. piense atacar el 1 de enero, aunque medios cubanos y extranjeros recogen que La Habana no lo descarta.",
+    "fiab": {
+     "nivel": 2,
+     "origenes": 1,
+     "motivo": "Es un temor y una advertencia del gobierno cubano, no un hecho.",
+     "medios": [
+      [
+       "Directorio Cubano",
+       "https://www.directoriocubano.info/cuba/diaz-canel-no-descarta-ataque-militar-cuba-primero-de-enero/"
+      ],
+      [
+       "Tribuna",
+       "https://tribuna.com.mx/mundo/2026/12/31/cuba-alerta-sobre-posible-ataque-de-eu-el-1-de-enero-faa-restringe-vuelos-en-la-isla_741158/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "La Habana recibe 2027 con blindados y artillería antiaérea cerca de la Plaza de la Revolución, vistos por AFP. Estaban previstos 21 cañonazos a medianoche (02:00 en Montevideo).",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Observación de periodistas de AFP en la calle.",
+     "medios": [
+      [
+       "La Nación de Costa Rica (AFP)",
+       "https://nacion.com/el-mundo/asi-se-prepara-cuba-para-recibir-2027-entre/LVNIZQH7PVHBRI647SCZSWULIA/story"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Un estudio de Carolina Barrero cuenta 393 protestas en Cuba entre enero y el 24 de octubre de 2026, frente a 78 en todo 2025.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Un solo informe, basado en datos de ACLED, Cubalex y Justicia 11J.",
+     "medios": [
+      [
+       "Infobae",
+       "https://www.infobae.com/cuba/2026/12/31/las-protestas-en-cuba-se-quintuplicaron-en-2026-pese-a-la-represion-del-regimen/"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]

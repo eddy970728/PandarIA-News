@@ -346,5 +346,42 @@
     }
    }
   ]
+ },
+ {
+  "fecha": "2026-12-31",
+  "hora": "22:43",
+  "titulo": "El mundo recibe 2027: tregua con denuncias en Ucrania y accidente en Turquía",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "La tregua de Año Nuevo entre Rusia y Ucrania se mantenía en general, con acusaciones mutuas de violaciones; Kiev denunció tres civiles muertos.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Un medio consultado; las denuncias son de las partes.",
+     "medios": [
+      [
+       "SWI swissinfo",
+       "https://www.swissinfo.ch/spa/%C3%9Altimos-acontecimientos:-el-mundo-despide-2026-y-recibe-2027/92619743"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Turquía: un autobús turístico que iba a Georgia se salió de la carretera helada cerca de Erzurum, con 23 muertos y 25 heridos.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Un medio consultado.",
+     "medios": [
+      [
+       "SWI swissinfo",
+       "https://www.swissinfo.ch/spa/%C3%9Altimos-acontecimientos:-el-mundo-despide-2026-y-recibe-2027/92619743"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]
