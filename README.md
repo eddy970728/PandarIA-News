@@ -14,6 +14,7 @@ Periódico personal, sin anuncios. Redacción: Claude (IA) · Revisión: LunaDog
 
 ## Línea editorial
 - Prioridad: Cuba, en su propio apartado y con su En directo.
+- En la web, «En directo» tiene dos apartados: «Cuba Live» (data/directo/cuba.json, se abre primero) y «Mundo» (general.json).
 - Todo lo demás va en Internacional, con preferencia por lo que interesa a cubanos que quieren una Cuba libre. Uruguay se trata como cualquier otro país.
 - No se censura ningún medio cubano, independiente u oficial. Todo se verifica y se atribuye igual.
 

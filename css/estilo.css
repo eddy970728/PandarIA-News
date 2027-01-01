@@ -47,3 +47,6 @@ footer{border-top:3px double var(--fg);margin-top:30px;padding-top:12px;padding-
 .toca{flex-basis:100%;font-weight:400;color:var(--acc)}.toca::before{content:"▸ "}.fiab[open] .toca::before{content:"▾ "}
 
 blockquote{margin:0;font-size:1.3em;line-height:1.35;font-style:italic}
+.subnav{display:flex;gap:8px;margin:0 0 14px;font:14px system-ui,sans-serif}
+.subnav a{padding:8px 16px;border:1px solid var(--fg);border-radius:20px;color:var(--fg);text-decoration:none}
+.subnav a.on{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}

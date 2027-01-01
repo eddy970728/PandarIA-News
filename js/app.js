@@ -31,16 +31,17 @@ async function cargar(dia){
 }
 function pintar(){
   let [sec,dia]=location.hash.slice(1).split('/');
+  const mundo=sec==='directo-mundo';if(mundo)sec='directo';
   if(!SECCIONES.some(s=>s[0]===sec))sec='portada';
   $('#nav').innerHTML=SECCIONES.map(([k,n])=>`<a href="#${k}" class="${k===sec?'on':''}">${n}</a>`).join('');
   $('#fecha').textContent=fecha(ed.fecha);
-  const ult=[...dg.map(u=>({...u,s:'directo'})),...dc.map(u=>({...u,s:'cuba'}))].sort((a,b)=>(b.fecha+b.hora).localeCompare(a.fecha+a.hora))[0];
+  const ult=[...dg.map(u=>({...u,s:'directo-mundo'})),...dc.map(u=>({...u,s:'directo'}))].sort((a,b)=>(b.fecha+b.hora).localeCompare(a.fecha+a.hora))[0];
   $('#meta').textContent=`Edición n.º ${ed.numero}${ult?` · Última actualización: ${ult.fecha.slice(8)}/${ult.fecha.slice(5,7)} ${ult.hora}`:''}`;
   $('#ultima').innerHTML=ult&&sec==='portada'?`<div><b>ÚLTIMA HORA</b> · <a href="#${ult.s}">${esc(ult.titulo)}</a></div>`:'';
   const t=SECCIONES.find(s=>s[0]===sec)[1];let h=`<h2>${t}</h2>`;
   if(sec==='portada')h=`<h2>Portada</h2><div class="grid">${ed.portada.map((n,i)=>nota(n,i?'':'principal')).join('')}</div>`;
-  else if(sec==='directo')h+=directo(dg);
-  else if(sec==='cuba')h+=`${grid(ed.secciones.cuba)}<h2>Cuba en directo</h2>${directo(dc)}`;
+  else if(sec==='directo')h+=`<div class="subnav"><a href="#directo" class="${mundo?'':'on'}">🔴 Cuba Live</a><a href="#directo-mundo" class="${mundo?'on':''}">Mundo</a></div>${directo(mundo?dg:dc)}`;
+  else if(sec==='cuba')h+=`<p><a href="#directo">🔴 Ver Cuba Live, minuto a minuto</a></p>${grid(ed.secciones.cuba)}`;
   else if(sec==='lecturas')h+=`<p class="meta">${ed.lecturas.length} textos · unos ${ed.lecturas.reduce((a,l)=>a+l.minutos,0)} minutos de lectura</p>`+ed.lecturas.map(l=>`<article class="card larga"><p class="meta">${esc(l.tipo)} · ${l.minutos} min</p><details data-id="${esc(l.id)}"><summary>${esc(l.titulo)}</summary><div></div></details>${fuentes(l.fuentes)}</article>`).join('');
   else if(sec==='reflexiones')h+='<p class="meta">Textos de opinión de la redacción. Se apoyan en datos, pero la conclusión es discutible.</p>'+((ed.reflexiones||[]).map(l=>`<article class="card larga"><p class="meta">Reflexión · ${l.minutos} min</p><details data-dir="reflexiones" data-id="${esc(l.id)}"><summary>${esc(l.titulo)}</summary><div></div></details><p>${esc(l.bajada)}</p>${fuentes(l.fuentes)}</article>`).join('')||'<p>Esta edición no tiene reflexiones.</p>');
   else if(sec==='marti')h+=ed.marti?marti(ed.marti):'<p>Esta edición no tiene esta sección.</p>';
