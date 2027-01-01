@@ -1,0 +1,1636 @@
+{
+ "fecha": "2027-01-01",
+ "numero": 2,
+ "portada": [
+  {
+   "titulo": "La Habana amanece en 2027 con blindados en las calles",
+   "estado": "confirmado",
+   "texto": [
+    "El 31 de diciembre aumentó el despliegue militar en la capital: soldados patrullando y vehículos blindados en puntos clave. La agencia AFP describe un blindado y cañones antiaéreos en la Plaza de la Revolución, además de otros dos blindados en la ciudad.",
+    "Al cierre de esta edición no encontramos reportes de un nuevo ataque estadounidense. Lo que hay es tensión y un pulso de declaraciones entre los dos gobiernos."
+   ],
+   "fiab": {
+    "nivel": 4,
+    "origenes": 2,
+    "motivo": "Dos agencias internacionales (AP y AFP) con observación propia.",
+    "medios": [
+     [
+      "AP en WSLS",
+      "https://www.wsls.com/news/world/2026/12/31/cuban-military-increases-havana-presence-days-after-trump-ordered-strikes/"
+     ],
+     [
+      "AFP en Channels TV",
+      "https://www.channelstv.com/2027/01/01/cubans-celebrate-new-year-against-backdrop-of-trump-warning/"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Trump dice que espera la salida de los Castro y no descarta tropas",
+   "estado": "confirmado",
+   "texto": [
+    "En Mar-a-Lago, en la noche del 31, Trump dijo que cree que los Castro se van a ir. Preguntado por tropas terrestres, respondió que todas las opciones están abiertas; sobre posibles concesiones, que ya se verá.",
+    "La AFP añade que calificó las conversaciones de «extremadamente buenas», algo que La Habana no describe así."
+   ],
+   "fiab": {
+    "nivel": 4,
+    "origenes": 2,
+    "motivo": "Declaraciones públicas recogidas por dos vías. Confirma que lo dijo, no lo que vaya a ocurrir.",
+    "medios": [
+     [
+      "Yahoo",
+      "https://www.yahoo.com/news/politics/articles/trump-says-expects-castros-leave-052950817.html"
+     ],
+     [
+      "AFP en Channels TV",
+      "https://www.channelstv.com/2027/01/01/cubans-celebrate-new-year-against-backdrop-of-trump-warning/"
+     ],
+     [
+      "AFP en Swissinfo",
+      "https://www.swissinfo.ch/spa/los-cubanos-despiden-el-a%c3%b1o-con-el-temor-de-nuevos-ataques-de-eeuu/92604415"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Díaz-Canel pide diálogo; su gobierno asegura que no hay negociación",
+   "estado": "confirmado",
+   "texto": [
+    "Díaz-Canel pidió en X un «diálogo respetuoso, serio y responsable», sin injerencia ni condiciones previas.",
+    "El día antes, el viceministro Carlos Fernández de Cossío escribió que no hay negociación ni un proceso de diálogo estructurado, aunque sí comunicación y disposición a conversar. Eso contrasta con las conversaciones de las que habla Trump.",
+    "El 31, Cossío dijo además no saber de planes de EE. UU. para enviar un avión militar a evacuar su embajada."
+   ],
+   "fiab": {
+    "nivel": 4,
+    "origenes": 2,
+    "motivo": "Publicaciones de los propios funcionarios, recogidas por agencias.",
+    "medios": [
+     [
+      "AFP en Swissinfo",
+      "https://www.swissinfo.ch/spa/los-cubanos-despiden-el-a%c3%b1o-con-el-temor-de-nuevos-ataques-de-eeuu/92604415"
+     ],
+     [
+      "EFE en BioBioChile",
+      "https://biobiochile.cl/noticias/internacional/america-latina/2026/12/31/gobierno-de-cuba-asegura-que-no-hay-negociacion-en-estos-momentos-con-eeuu-tras-ataque-a-la-habana.shtml"
+     ],
+     [
+      "AP en WSLS",
+      "https://www.wsls.com/news/world/2026/12/31/cuban-military-increases-havana-presence-days-after-trump-ordered-strikes/"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Raúl Castro reaparece por escrito: «un mejor 2027 es posible»",
+   "estado": "confirmado",
+   "texto": [
+    "A sus 95 años, envió un saludo de Año Nuevo que se leyó en la televisión estatal, su primer mensaje desde el ataque. Dijo también que «venceremos todos los obstáculos».",
+    "No mencionó el ataque ni a Trump, y no apareció ante las cámaras."
+   ],
+   "fiab": {
+    "nivel": 4,
+    "origenes": 1,
+    "motivo": "Mensaje difundido por medios oficiales y recogido por varios. Todos parten de la misma fuente.",
+    "medios": [
+     [
+      "Prensa Latina (oficial)",
+      "https://www.prensa-latina.cu/2027/01/01/cuba-celebra-aniversario-68-del-triunfo-de-la-revolucion/"
+     ],
+     [
+      "Infobae",
+      "https://www.infobae.com/cuba/2027/01/01/el-exdictador-cubano-raul-castro-se-pronuncio-por-primera-vez-tras-el-ataque-de-estados-unidos-venceremos-todos-los-obstaculos/"
+     ],
+     [
+      "CiberCuba",
+      "https://www.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349859-raul-castro-rompe-silencio-tras-ataque-eeuu-mensaje"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Cubalex eleva a 112 los hechos represivos desde el ataque",
+   "estado": "confirmado",
+   "texto": [
+    "La ONG contó hasta el 31 de diciembre 112 hechos en 11 provincias, entre ellos vigilancias, reclusiones en casa, restricciones de movimiento, amenazas, traslados, cortes de comunicación y detenciones, algunas quizá ya terminadas.",
+    "La Habana encabeza la lista con 50, seguida de Camagüey con 13 y Villa Clara con 10. Hay 61 personas identificadas: 49 hombres y 12 mujeres. No hallamos respuesta oficial."
+   ],
+   "fiab": {
+    "nivel": 3,
+    "origenes": 1,
+    "motivo": "Registro de una sola organización independiente.",
+    "medios": [
+     [
+      "Infobae",
+      "https://www.infobae.com/cuba/2027/01/01/cubalex-elevo-a-112-la-cifra-de-eventos-represivos-tras-el-operativo-de-estados-unidos-en-la-habana/"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Vuelos: regresan a medias y siguen las cancelaciones",
+   "estado": "confirmado",
+   "texto": [
+    "Southwest no vuelve a La Habana hasta el 4 de enero, American prevé hacerlo el 2 y Delta no tiene fecha. interCaribbean regresó el 31; Copa y Wingo reanudaron el 30. Se cancelaron al menos 104 vuelos entre Miami y Cuba.",
+    "La agencia europea de seguridad aérea recomienda evitar el espacio aéreo cubano hasta el 4. Antes de viajar, confirma tu vuelo con la aerolínea."
+   ],
+   "fiab": {
+    "nivel": 4,
+    "origenes": 2,
+    "motivo": "Avisos de aerolíneas recogidos por varios medios.",
+    "medios": [
+     [
+      "CiberCuba",
+      "https://www.cibercuba.com/noticias/2026-12-31-u1-e199291-s27061-nid349831-southwest-aplaza-regreso-cuba-cancela-todos-sus"
+     ],
+     [
+      "AFP en Yahoo",
+      "https://es-us.noticias.yahoo.com/cubanos-despiden-a%C3%B1o-temor-ataques-215122360.html"
+     ],
+     [
+      "Around Prague (agregador)",
+      "https://aroundprague.cz/en/news/world/cuba-news-today-december-31-2026-trump-sends-congress-war-powers-notice"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Irán: Trump dice que no hay nada «inminente»",
+   "estado": "confirmado",
+   "texto": [
+    "Desde Mar-a-Lago, Trump afirmó que no hay nada inminente, pero que Irán «se está portando mal». El canciller Araghchi aseguró que sus fuerzas están más preparadas que nunca.",
+    "Qatar y Omán mediaron el jueves, las conversaciones siguen estancadas y el petróleo subió con fuerza. Nuevos ataques son, por ahora, solo una posibilidad."
+   ],
+   "fiab": {
+    "nivel": 4,
+    "origenes": 3,
+    "motivo": "Varias redacciones coinciden en las declaraciones; no hay decisión anunciada.",
+    "medios": [
+     [
+      "The National",
+      "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/"
+     ],
+     [
+      "Critical Threats",
+      "https://www.criticalthreats.org/analysis/iran-update-december-31-2026-6b36e8c3f09b3"
+     ]
+    ]
+   }
+  }
+ ],
+ "secciones": {
+  "cuba": [
+   {
+    "titulo": "La Habana amanece en 2027 con blindados en las calles",
+    "estado": "confirmado",
+    "texto": [
+     "El 31 de diciembre aumentó el despliegue militar en la capital: soldados patrullando y vehículos blindados en puntos clave. La agencia AFP describe un blindado y cañones antiaéreos en la Plaza de la Revolución, además de otros dos blindados en la ciudad.",
+     "Al cierre de esta edición no encontramos reportes de un nuevo ataque estadounidense. Lo que hay es tensión y un pulso de declaraciones entre los dos gobiernos."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Dos agencias internacionales (AP y AFP) con observación propia.",
+     "medios": [
+      [
+       "AP en WSLS",
+       "https://www.wsls.com/news/world/2026/12/31/cuban-military-increases-havana-presence-days-after-trump-ordered-strikes/"
+      ],
+      [
+       "AFP en Channels TV",
+       "https://www.channelstv.com/2027/01/01/cubans-celebrate-new-year-against-backdrop-of-trump-warning/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Trump dice que espera la salida de los Castro y no descarta tropas",
+    "estado": "confirmado",
+    "texto": [
+     "En Mar-a-Lago, en la noche del 31, Trump dijo que cree que los Castro se van a ir. Preguntado por tropas terrestres, respondió que todas las opciones están abiertas; sobre posibles concesiones, que ya se verá.",
+     "La AFP añade que calificó las conversaciones de «extremadamente buenas», algo que La Habana no describe así."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Declaraciones públicas recogidas por dos vías. Confirma que lo dijo, no lo que vaya a ocurrir.",
+     "medios": [
+      [
+       "Yahoo",
+       "https://www.yahoo.com/news/politics/articles/trump-says-expects-castros-leave-052950817.html"
+      ],
+      [
+       "AFP en Channels TV",
+       "https://www.channelstv.com/2027/01/01/cubans-celebrate-new-year-against-backdrop-of-trump-warning/"
+      ],
+      [
+       "AFP en Swissinfo",
+       "https://www.swissinfo.ch/spa/los-cubanos-despiden-el-a%c3%b1o-con-el-temor-de-nuevos-ataques-de-eeuu/92604415"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Díaz-Canel pide diálogo; su gobierno asegura que no hay negociación",
+    "estado": "confirmado",
+    "texto": [
+     "Díaz-Canel pidió en X un «diálogo respetuoso, serio y responsable», sin injerencia ni condiciones previas.",
+     "El día antes, el viceministro Carlos Fernández de Cossío escribió que no hay negociación ni un proceso de diálogo estructurado, aunque sí comunicación y disposición a conversar. Eso contrasta con las conversaciones de las que habla Trump.",
+     "El 31, Cossío dijo además no saber de planes de EE. UU. para enviar un avión militar a evacuar su embajada."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Publicaciones de los propios funcionarios, recogidas por agencias.",
+     "medios": [
+      [
+       "AFP en Swissinfo",
+       "https://www.swissinfo.ch/spa/los-cubanos-despiden-el-a%c3%b1o-con-el-temor-de-nuevos-ataques-de-eeuu/92604415"
+      ],
+      [
+       "EFE en BioBioChile",
+       "https://biobiochile.cl/noticias/internacional/america-latina/2026/12/31/gobierno-de-cuba-asegura-que-no-hay-negociacion-en-estos-momentos-con-eeuu-tras-ataque-a-la-habana.shtml"
+      ],
+      [
+       "AP en WSLS",
+       "https://www.wsls.com/news/world/2026/12/31/cuban-military-increases-havana-presence-days-after-trump-ordered-strikes/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "La Casa Blanca informa al Congreso; los demócratas preparan límites",
+    "estado": "confirmado",
+    "texto": [
+     "La notificación exigida por la Ley de Poderes de Guerra, fechada el martes 29, describe ataques contra instalaciones de drones, incluido el astillero naval, sin tropas en tierra, y fuerzas en posición para defender Guantánamo y la embajada.",
+     "Los demócratas toman el control del Congreso el 3 de enero y planean una resolución para limitar nuevas acciones.",
+     "Sin confirmar: según NBC, citada por un agregador, el Pentágono pidió actualizar planes ante una posible represalia contra Guantánamo o un colapso del gobierno cubano. Se basa en fuente anónima."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "La notificación está confirmada; lo atribuido a NBC sobre el Pentágono no lo está.",
+     "medios": [
+      [
+       "AP en Kaieteur News",
+       "https://kaieteurnewsonline.com/2026/12/31/white-house-sends-war-powers-notification-on-cuba-to-congress/"
+      ],
+      [
+       "Around Prague (agregador)",
+       "https://aroundprague.cz/en/news/world/cuba-news-today-december-31-2026-trump-sends-congress-war-powers-notice"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Trump activa una ley anticomunista de 1954 contra vínculos con La Habana",
+    "estado": "confirmado",
+    "texto": [
+     "Un memorando firmado el 31 ordena al fiscal general, Todd Blanche, identificar objetivos para aplicar la Communist Control Act a personas y organizaciones vinculadas al gobierno cubano. No nombra a ninguna.",
+     "Defensores de la libertad de expresión, como la organización FIRE, la consideran inconstitucional; partes de esa ley fueron anuladas por un juez en 1973."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Memorando recogido por dos redacciones.",
+     "medios": [
+      [
+       "Axios",
+       "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare"
+      ],
+      [
+       "Fox en Yahoo",
+       "https://www.yahoo.com/news/politics/articles/trump-turns-sights-cubas-communist-002850108.html"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Balance del mundo: críticas en la ONU, apoyo de Colombia y llamado del papa",
+    "estado": "confirmado",
+    "texto": [
+     "En la reunión urgente del Consejo de Seguridad del 29, António Guterres calificó el ataque de violación del derecho internacional. China, Rusia y Francia lo criticaron, Reino Unido dijo no ver pruebas que lo justifiquen, Panamá pidió diálogo y Colombia lo apoyó.",
+     "El papa León XIV pidió el 30 un diálogo sincero y constructivo y el fin de toda violencia, como antes los obispos cubanos. Claudia Sheinbaum rechazó el ataque y dijo que México seguirá enviando ayuda."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 3,
+     "motivo": "Posturas públicas de gobiernos y del Vaticano. Son hechos del 28 al 30 de diciembre.",
+     "medios": [
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+      ],
+      [
+       "Vatican News",
+       "https://www.vaticannews.va/es/papa/news/2026-12/llamado-del-papa-cuba-y-estados-unidos-deben-dialogar.html"
+      ],
+      [
+       "Bloomberg Línea",
+       "https://www.bloomberglinea.com/latinoamerica/mexico/ataque-de-estados-unidos-a-cuba-sheinbaum-confirma-que-mexico-seguira-enviando-ayuda-humanitaria-a-la-isla/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "La embajada de EE. UU. pide perfil bajo y considerar salir de la isla",
+    "estado": "confirmado",
+    "texto": [
+     "Su alerta del 31 ya no pide refugiarse, pero recomienda pasar inadvertido y valorar la salida del país. Este 1 de enero no hay servicios consulares de rutina, aunque sí atención de emergencias.",
+     "La organización Project DYNAMO calcula entre 5.000 y 12.000 estadounidenses varados; el Departamento de Estado no ha confirmado esa cifra."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Alerta oficial recogida por dos medios; no pudimos abrir el texto original.",
+     "medios": [
+      [
+       "CiberCuba (en inglés)",
+       "https://en.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349860-embajada-eeuu-pide-estadounidenses-cuba-mantener"
+      ],
+      [
+       "AFP en Channels TV",
+       "https://www.channelstv.com/2027/01/01/cubans-celebrate-new-year-against-backdrop-of-trump-warning/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Salvas en La Cabaña por el 68.º aniversario, entre fiesta y zozobra",
+    "estado": "confirmado",
+    "texto": [
+     "La AFP informó de los 21 cañonazos de medianoche en la fortaleza de La Cabaña, por el aniversario 68 del triunfo de 1959.",
+     "Hubo cerdo asado, cerveza y dulces pese a la escasez, y videollamadas con familiares fuera del país. Yamirys Valle, de 54 años, contó a la agencia que estaba alerta y con una zozobra que nunca había vivido."
+    ],
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Relato de una agencia internacional presente en la isla.",
+     "medios": [
+      [
+       "AFP en Channels TV",
+       "https://www.channelstv.com/2027/01/01/cubans-celebrate-new-year-against-backdrop-of-trump-warning/"
+      ],
+      [
+       "AFP en Swissinfo",
+       "https://www.swissinfo.ch/spa/los-cubanos-despiden-el-a%c3%b1o-con-el-temor-de-nuevos-ataques-de-eeuu/92604415"
+      ],
+      [
+       "Prensa Latina (oficial)",
+       "https://www.prensa-latina.cu/2027/01/01/cuba-celebra-aniversario-68-del-triunfo-de-la-revolucion/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Raúl Castro reaparece por escrito: «un mejor 2027 es posible»",
+    "estado": "confirmado",
+    "texto": [
+     "A sus 95 años, envió un saludo de Año Nuevo que se leyó en la televisión estatal, su primer mensaje desde el ataque. Dijo también que «venceremos todos los obstáculos».",
+     "No mencionó el ataque ni a Trump, y no apareció ante las cámaras."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Mensaje difundido por medios oficiales y recogido por varios. Todos parten de la misma fuente.",
+     "medios": [
+      [
+       "Prensa Latina (oficial)",
+       "https://www.prensa-latina.cu/2027/01/01/cuba-celebra-aniversario-68-del-triunfo-de-la-revolucion/"
+      ],
+      [
+       "Infobae",
+       "https://www.infobae.com/cuba/2027/01/01/el-exdictador-cubano-raul-castro-se-pronuncio-por-primera-vez-tras-el-ataque-de-estados-unidos-venceremos-todos-los-obstaculos/"
+      ],
+      [
+       "CiberCuba",
+       "https://www.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349859-raul-castro-rompe-silencio-tras-ataque-eeuu-mensaje"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Díaz-Canel despide un 2026 «duro, doloroso, amargo»",
+    "estado": "confirmado",
+    "texto": [
+     "En su mensaje de fin de año describió 2026 como «duro, doloroso, amargo y tremendamente desafiante» y advirtió que las amenazas y los peligros no han terminado. Rindió homenaje a los 32 militares cubanos muertos en Venezuela el 3 de enero de 2026 y citó los paneles solares y 176 reformas.",
+     "Su saludo en X recibió muchas respuestas críticas, según Periódico Cubano."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Discurso oficial; las respuestas en redes las reporta un medio.",
+     "medios": [
+      [
+       "Xinhua en China Daily",
+       "https://www.chinadaily.com.cn/a/202701/01/WS6b36ffdfe4b03ebf851a5872.html"
+      ],
+      [
+       "Periódico Cubano",
+       "https://www.periodicocubano.com/la-felicitacion-de-diaz-canel-por-el-ano-nuevo-que-desata-criticas-entre-los-cubanos/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Cubalex eleva a 112 los hechos represivos desde el ataque",
+    "estado": "confirmado",
+    "texto": [
+     "La ONG contó hasta el 31 de diciembre 112 hechos en 11 provincias, entre ellos vigilancias, reclusiones en casa, restricciones de movimiento, amenazas, traslados, cortes de comunicación y detenciones, algunas quizá ya terminadas.",
+     "La Habana encabeza la lista con 50, seguida de Camagüey con 13 y Villa Clara con 10. Hay 61 personas identificadas: 49 hombres y 12 mujeres. No hallamos respuesta oficial."
+    ],
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Registro de una sola organización independiente.",
+     "medios": [
+      [
+       "Infobae",
+       "https://www.infobae.com/cuba/2027/01/01/cubalex-elevo-a-112-la-cifra-de-eventos-represivos-tras-el-operativo-de-estados-unidos-en-la-habana/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Cuesta Morúa sale de la celda, pero sigue en arresto domiciliario",
+    "estado": "confirmado",
+    "texto": [
+     "El líder del Consejo para la Transición Democrática, detenido el 28 a las 05:00, fue liberado tras 57 horas. Queda en arresto domiciliario, con una multa de 7.000 pesos y acusado de «instigación a delinquir».",
+     "Siguen detenidos Fernando Vázquez Guerra, de Unpacu, con paradero desconocido, e Ienelis Delgado Cué, en Camagüey."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Dos redacciones independientes coinciden.",
+     "medios": [
+      [
+       "14ymedio",
+       "https://14ymedio.com/cuba/liberado-despues-detencion-57-horas-cuesta-morua-arresto-domiciliario_1_1135172.html"
+      ],
+      [
+       "AFP en Swissinfo",
+       "https://www.swissinfo.ch/spa/los-cubanos-despiden-el-a%c3%b1o-con-el-temor-de-nuevos-ataques-de-eeuu/92604415"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Amnistía Internacional alerta de detenciones y cortes de datos",
+    "estado": "confirmado",
+    "texto": [
+     "La organización denuncia detenciones arbitrarias, amenazas, vigilancia, cercos y cortes de datos móviles a activistas y periodistas. Con datos de Justicia 11J y Documenta Prisiones nombra, entre otros, a Egberto Escobedo Morales y Mario Alberto Hernández Leyva, y reporta desaparecido al rapero Andrés Matos (K-Libre).",
+     "Menciona un traslado de reclusos de la prisión del Cotorro que no hemos podido confirmar. No hallamos señales de un apagón general de internet."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Informe de Amnistía apoyado en organizaciones cubanas.",
+     "medios": [
+      [
+       "El Financiero",
+       "https://www.elfinanciero.com.mx/mundo/2026/12/31/amnistia-internacional-alerta-por-detenciones-y-hostigamiento-en-cuba-tras-ataque-de-eu/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Apagones: la noche del 31 se preveía con menos cortes",
+    "estado": "confirmado",
+    "texto": [
+     "La Unión Eléctrica pronosticó 850 MW de afectación en el pico, con 1.830 MW disponibles y 2.650 MW de demanda. El día 30 la afectación real llegó a 1.512 MW.",
+     "Diario de Cuba interpreta el alivio como una maniobra de contención por la fecha y señala que no está claro de dónde salió el combustible. No tenemos el dato real de la noche del 31."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Parte de la empresa estatal. Es un pronóstico, no lo medido.",
+     "medios": [
+      [
+       "Directorio Cubano",
+       "https://www.directoriocubano.info/noticias/apagones-cuba-fin-de-ano-2026-actualizacion-20261231/"
+      ],
+      [
+       "Diario de Cuba",
+       "https://diariodecuba.com/cuba/1798726233_70531.html"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "El bolsillo: dólar a 970 pesos y cerdo hasta 2.600 la libra",
+    "estado": "confirmado",
+    "texto": [
+     "La tasa informal de elTOQUE marcaba en la noche del 31: dólar 970 pesos, euro 1.005, dólar canadiense 611,60 y peso mexicano 54,21. Son medianas de ofertas, no cotizaciones oficiales.",
+     "En una feria del Vedado se vio el cerdo a 2.600 pesos la libra el 26 (dato de un video, sin verificar). El promedio nacional era de 2.296 el día 23, según Food Monitor Program, frente a un salario mínimo de 3.210 pesos."
+    ],
+    "fiab": {
+     "nivel": 3,
+     "origenes": 2,
+     "motivo": "Mercado informal seguido por dos medios; los precios del cerdo tienen menor respaldo.",
+     "medios": [
+      [
+       "elTOQUE",
+       "https://eltoque.com/tasas-de-cambio-cuba"
+      ],
+      [
+       "CiberCuba",
+       "https://www.cibercuba.com/noticias/2026-12-31-u1-e129488-s27061-nid349784-asi-venden-hoy-divisas-cuba-fin-ano-marcado"
+      ],
+      [
+       "CiberCuba",
+       "https://www.cibercuba.com/noticias/2026-12-27-u1-e209363-s27061-nid349257-comer-carne-cerdo-cuba-cuesta-cada-vez-2600-pesos"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Migración: repatriaciones suspendidas y amenaza de enviar a terceros países",
+    "estado": "confirmado",
+    "texto": [
+     "Cuba suspendió el 28 los vuelos de repatriación. El secretario de Seguridad Nacional, Mullin, confirmó que planifican con la Marina ante un posible éxodo, con interceptación en el mar.",
+     "Tom Homan dijo que los cubanos con orden de deportación podrían ser enviados a África o Sudamérica. No se ha nombrado ningún país que los acepte."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Declaraciones oficiales de ambos gobiernos.",
+     "medios": [
+      [
+       "CiberCuba (en inglés)",
+       "https://en.cibercuba.com/noticias/2026-12-31-u1-e129488-s27061-nid349768-pasara-balseros-cubanos-interceptados-eeuu-tras"
+      ],
+      [
+       "Infobae",
+       "https://www.infobae.com/estados-unidos/2026/12/31/eeuu-mantendra-las-deportaciones-de-cubanos-a-terceros-paises-pese-a-la-suspension-de-los-vuelos-de-repatriacion-a-la-isla/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Vuelos: regresan a medias y siguen las cancelaciones",
+    "estado": "confirmado",
+    "texto": [
+     "Southwest no vuelve a La Habana hasta el 4 de enero, American prevé hacerlo el 2 y Delta no tiene fecha. interCaribbean regresó el 31; Copa y Wingo reanudaron el 30. Se cancelaron al menos 104 vuelos entre Miami y Cuba.",
+     "La agencia europea de seguridad aérea recomienda evitar el espacio aéreo cubano hasta el 4. Antes de viajar, confirma tu vuelo con la aerolínea."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Avisos de aerolíneas recogidos por varios medios.",
+     "medios": [
+      [
+       "CiberCuba",
+       "https://www.cibercuba.com/noticias/2026-12-31-u1-e199291-s27061-nid349831-southwest-aplaza-regreso-cuba-cancela-todos-sus"
+      ],
+      [
+       "AFP en Yahoo",
+       "https://es-us.noticias.yahoo.com/cubanos-despiden-a%C3%B1o-temor-ataques-215122360.html"
+      ],
+      [
+       "Around Prague (agregador)",
+       "https://aroundprague.cz/en/news/world/cuba-news-today-december-31-2026-trump-sends-congress-war-powers-notice"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Ojo con los videos: circulan montajes e imágenes recicladas",
+    "estado": "desmentido",
+    "texto": [
+     "Maldita.es desmintió, entre otros: fuerzas Delta entrando en Cuba (montaje), tanques que en realidad están en Beirut, paracaidistas de un ejercicio en Texas de 2022 y un bombardeo grabado en Israel en 2024.",
+     "También son falsos los videos hechos con IA de Rubio ofreciendo exilio en Turquía o de miles de cubanos pidiendo a Trump liberar la isla, y una supuesta convocatoria de la cancillería a los cubanos en el exterior."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Verificación de un medio especializado.",
+     "medios": [
+      [
+       "Maldita.es",
+       "https://maldita.es/desinfo/20261231/bulos-desinformaciones-ataque-eeuu-cuba-2026/"
+      ]
+     ]
+    }
+   }
+  ],
+  "internacional": [
+   {
+    "titulo": "Irán: Trump dice que no hay nada «inminente»",
+    "estado": "confirmado",
+    "texto": [
+     "Desde Mar-a-Lago, Trump afirmó que no hay nada inminente, pero que Irán «se está portando mal». El canciller Araghchi aseguró que sus fuerzas están más preparadas que nunca.",
+     "Qatar y Omán mediaron el jueves, las conversaciones siguen estancadas y el petróleo subió con fuerza. Nuevos ataques son, por ahora, solo una posibilidad."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 3,
+     "motivo": "Varias redacciones coinciden en las declaraciones; no hay decisión anunciada.",
+     "medios": [
+      [
+       "The National",
+       "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/"
+      ],
+      [
+       "Critical Threats",
+       "https://www.criticalthreats.org/analysis/iran-update-december-31-2026-6b36e8c3f09b3"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Rusia y Ucrania: tregua de 48 horas, canje y reproches",
+    "estado": "confirmado",
+    "texto": [
+     "El 31 cada bando recuperó 350 prisioneros, con mediación de EE. UU. y Emiratos. Se prevé otro canje de unos 500 por lado hacia el 7 de enero y una nueva tregua del 6 al 8.",
+     "Ambos se acusan de violar el alto el fuego: Rusia denuncia 420 casos y Ucrania 3.940. En Járkov, un dron ruso mató a un niño, según el alcalde."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 3,
+     "motivo": "Varias agencias; las cifras de violaciones son de cada parte.",
+     "medios": [
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners"
+      ],
+      [
+       "ABC Australia",
+       "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+      ],
+      [
+       "AFP en Arab News",
+       "https://www.arabnews.com/world/russia-ukraine-new-year-truce-appears-to-hold-3018462"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Venezuela: Delcy Rodríguez habla de economía y calla sobre Maduro",
+    "estado": "confirmado",
+    "texto": [
+     "En su primer mensaje de fin de año como presidenta encargada, a tres días del aniversario de la captura de Maduro, no lo mencionó. Tampoco habló de la oposición, de elecciones ni del ataque a Cuba.",
+     "Según cifras del gobierno, la producción de petróleo supera 1,3 millones de barriles diarios y la economía creció 6,5 %."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Mensaje público; las cifras económicas son oficiales y no las verificamos.",
+     "medios": [
+      [
+       "EFE en Digital58",
+       "https://digital58.com.ve/site/2026/12/31/delcy-rodriguez-centra-su-primer-mensaje-de-fin-de-ano-en-lo-economico-y-omite-a-maduro/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Venezuela cierra el año con presos políticos",
+    "estado": "confirmado",
+    "texto": [
+     "Foro Penal contaba 92 presos políticos al 23 de diciembre. La organización Clippve da cifras mayores, que los medios citan de forma distinta: «al menos 100» o más de 150.",
+     "Hay huelga de hambre de presos en Yare II, a la que se sumó Yare III. Familiares colgaron en Caracas pancartas que piden liberarlos. El juicio a Maduro en Nueva York está fijado para el 14 de junio."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 3,
+     "motivo": "Organizaciones de derechos humanos; los conteos difieren.",
+     "medios": [
+      [
+       "Radio América VE",
+       "https://www.radioamericave.com/2026/12/venezuela-cierra-2026-sin-nuevo-tsj-y.html"
+      ],
+      [
+       "El Diario",
+       "https://eldiario.com/2026/12/31/resumen-noticias-venezuela-jueves-31-de-diciembre/"
+      ],
+      [
+       "La Patilla",
+       "https://lapatilla.com/2026/12/29/el-nuevo-cartucho-judicial-que-prepararon-los-abogados-de-maduro-para-intentar-tumbar-su-juicio-en-eeuu"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Nicaragua: 32 desaparecidos y un mensaje de un año «muy difícil»",
+    "estado": "confirmado",
+    "texto": [
+     "Un mecanismo de registro cuenta al menos 32 presos políticos en desaparición forzada; el caso más largo suma 1.049 días. Los copresidentes Ortega y Murillo admiten un 2026 muy difícil. Los rumores sobre la salud de Ortega siguen sin confirmar.",
+     "Además, el sitio oficialista El 19 Digital fue atacado en la noche del 30 y seguía caído el 31. Se desconoce quién lo hizo."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Registro de organizaciones y mensajes oficiales.",
+     "medios": [
+      [
+       "La Prensa",
+       "https://www.laprensani.com/2026/12/31/politica/3828597-presos-politicos-nicaragua-desaparecidos-2027"
+      ],
+      [
+       "La Prensa",
+       "https://www.laprensani.com/2027/01/01/politica/3828969-mensaje-daniel-ortega-rosario-murillo-2026"
+      ],
+      [
+       "La Prensa",
+       "https://www.laprensani.com/2026/12/31/nacionales/3828748-ciberataque-sitio-web-el-19-digital"
+      ],
+      [
+       "Prensa Latina",
+       "https://www.prensa-latina.cu/2026/12/31/copresidentes-de-nicaragua-llaman-a-fortalecer-la-paz/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Xi insiste en la «reunificación» y Taiwán responde",
+    "estado": "confirmado",
+    "texto": [
+     "En su mensaje de Año Nuevo, Xi Jinping pidió que más taiwaneses se sumen a la causa de la «reunificación», sin dar plazos.",
+     "El presidente taiwanés, Lai Ching-te, defendió la paz y el statu quo, pidió más defensa y subrayó que «Hecho en Taiwán» no es «Hecho en China»."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Discursos públicos de ambos recogidos por AP.",
+     "medios": [
+      [
+       "AP en PBS",
+       "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message"
+      ],
+      [
+       "AP en KSAT",
+       "https://www.ksat.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "La ONU arranca con Catherine Pollard al frente, de forma interina",
+    "estado": "confirmado",
+    "texto": [
+     "La guyanesa es la primera mujer que encabeza la organización. Estará desde el 1 de enero hasta el 28 de febrero.",
+     "La Asamblea General la nombró el 23 de diciembre porque el Consejo de Seguridad no logró acordar un sucesor de Guterres."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Nombramiento oficial recogido por dos agencias.",
+     "medios": [
+      [
+       "TASS",
+       "https://tass.com/world/2244003"
+      ],
+      [
+       "EFE en Infobae",
+       "https://www.infobae.com/america/agencias/2027/01/01/viernes-1-de-enero-de-2027-0200-gmt/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Brasil: Lula no asume hoy, sino el martes 5",
+    "estado": "confirmado",
+    "texto": [
+     "La toma de posesión ya no se hace el 1 de enero: una reforma constitucional de 2021 la trasladó. La ceremonia será el 5 en el Congreso."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Norma constitucional explicada por la prensa brasileña.",
+     "medios": [
+      [
+       "Portal 6",
+       "https://portal6.com.br/2027/01/01/quando-sera-a-posse-de-lula-em-2027-entenda-por-que-a-cerimonia-nao-acontece-em-1o-de-janeiro/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Cachemira: al menos 65 muertos por un alud",
+    "estado": "confirmado",
+    "texto": [
+     "El desastre golpeó la aldea de Gund Gul Sheikh, en el distrito de Bandipora, en la Cachemira administrada por India, en medio de la peor nevada en décadas.",
+     "Ocurrió dos o tres días antes de conocerse, el jueves. El balance es provisional."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Balance oficial provisional recogido por una agencia.",
+     "medios": [
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Lituania asume la presidencia del Consejo de la UE",
+    "estado": "confirmado",
+    "texto": [
+     "La ejercerá del 1 de enero al 30 de junio, con la seguridad, la ampliación a países como Ucrania y Moldavia y la economía como prioridades."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Calendario oficial de la UE recogido por dos medios.",
+     "medios": [
+      [
+       "Observador",
+       "https://observador.pt/2026/12/29/lituania-assume-presidencia-do-conselho-quando-ue-enfrenta-desafios-sem-precedentes/"
+      ],
+      [
+       "EFE en Infobae",
+       "https://www.infobae.com/america/agencias/2027/01/01/viernes-1-de-enero-de-2027-0200-gmt/"
+      ]
+     ]
+    }
+   }
+  ],
+  "economia": [
+   {
+    "titulo": "El petróleo se dispara en la última sesión del año",
+    "estado": "confirmado",
+    "texto": [
+     "A media sesión del 31, el Brent subía 6,5 % hasta 89,83 dólares, mientras el S&P 500 caía 1,4 % y el Nasdaq 1,7 %. Son datos intradía, no de cierre.",
+     "El mercado espera que la Reserva Federal suba los tipos en 2027. Para un país importador de combustible como Cuba, el crudo caro pesa."
+    ],
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Cifras de una agencia tomadas durante la sesión.",
+     "medios": [
+      [
+       "AP en BNN Bloomberg",
+       "https://www.bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "EE. UU. sube al 35 % el arancel a los autos canadienses",
+    "estado": "confirmado",
+    "texto": [
+     "La proclama se firmó el 31 y regirá una semana después de publicarse el aviso oficial, así que todavía no está vigente. El primer ministro Mark Carney la calificó de totalmente injustificada.",
+     "Además, desde hoy hay un arancel del 15 % al cobre refinado, que subirá al 30 % en 2028."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Medida oficial recogida por varios medios.",
+     "medios": [
+      [
+       "ABC News",
+       "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Suben hoy varios salarios mínimos",
+    "estado": "confirmado",
+    "texto": [
+     "En Alemania pasa a 14,60 euros por hora; en Portugal sube 50 euros, hasta 970; en Uruguay queda en 26.300 pesos uruguayos, un 3,6 % más, y llegará a 27.150 en julio."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 3,
+     "motivo": "Decisiones oficiales de cada país.",
+     "medios": [
+      [
+       "The Local",
+       "https://thelocal.de/20261221/the-big-money-and-tax-changes-in-germany-you-need-to-know-in-2027"
+      ],
+      [
+       "EFE en Infobae",
+       "https://www.infobae.com/america/agencias/2027/01/01/viernes-1-de-enero-de-2027-0200-gmt/"
+      ],
+      [
+       "Subrayado",
+       "https://www.subrayado.com.uy/poder-ejecutivo-fijo-26300-pesos-el-salario-minimo-nacional-partir-del-1-enero-2027-n1026200"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "China calcula que creció 4,6 % en 2026",
+    "estado": "confirmado",
+    "texto": [
+     "Xi Jinping situó la economía en unos 148 billones de yuanes, cerca de 22 billones de dólares. Es una estimación oficial, sin auditoría independiente."
+    ],
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Cifra dada por el propio gobierno chino.",
+     "medios": [
+      [
+       "AP en PBS",
+       "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message"
+      ]
+     ]
+    }
+   }
+  ],
+  "tecnologia": [
+   {
+    "titulo": "Entra en vigor el bloqueo de chips avanzados de IA a China",
+    "estado": "confirmado",
+    "texto": [
+     "Una ley de EE. UU. que rige desde hoy impide conceder licencias para exportar a China chips avanzados de inteligencia artificial, con multas de hasta 1,2 millones de dólares por infracción.",
+     "Las acciones de fabricantes de chips cayeron antes de su entrada en vigor."
+    ],
+    "fiab": {
+     "nivel": 3,
+     "origenes": 2,
+     "motivo": "La agencia confirma que hay una ley; los detalles vienen de un agregador.",
+     "medios": [
+      [
+       "Rio Rundown (agregador)",
+       "https://riorundown.substack.com/p/ai-news-dec-31-2026-ai-chip-geopolitics"
+      ],
+      [
+       "AP en BNN Bloomberg",
+       "https://www.bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Alerta sobre cifrados antiguos por hallazgos hechos con IA",
+    "estado": "sin-confirmar",
+    "texto": [
+     "Según un agregador, funcionarios de EE. UU. piden actuar ya contra el algoritmo de firma DSA, grupos Diffie-Hellman obsoletos y la criptografía de emparejamientos; P-256 y Ed25519 se retirarían más adelante.",
+     "No pudimos leer la fuente original, así que tómalo con cautela."
+    ],
+    "fiab": {
+     "nivel": 2,
+     "origenes": 1,
+     "motivo": "Un solo resumen de segunda mano.",
+     "medios": [
+      [
+       "Rio Rundown (agregador)",
+       "https://riorundown.substack.com/p/ai-news-dec-31-2026-ai-chip-geopolitics"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Jefes de cinco tecnológicas, convocados a hablar de IA",
+    "estado": "confirmado",
+    "texto": [
+     "Los demócratas del comité de Energía y Comercio de la Cámara de EE. UU. programaron una audiencia el 9 de febrero."
+    ],
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Un solo medio consultado.",
+     "medios": [
+      [
+       "ai.info",
+       "https://ai.info/daily/2026-12-31"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "TSMC, en el centro del discurso de Taiwán",
+    "estado": "confirmado",
+    "texto": [
+     "El presidente Lai recordó que el fabricante TSMC cumple 40 años en 2027 y que produce más del 90 % de los chips más avanzados del mundo."
+    ],
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Discurso presidencial recogido por AP.",
+     "medios": [
+      [
+       "AP en KSAT",
+       "https://www.ksat.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/"
+      ]
+     ]
+    }
+   }
+  ],
+  "cultura": [
+   {
+    "titulo": "Frankenstein y Drácula de cine pasan al dominio público en EE. UU.",
+    "estado": "confirmado",
+    "texto": [
+     "Desde hoy quedan libres allí obras de 1931: las películas «Frankenstein», «Drácula» (también la versión en español) y «Luces de la ciudad», la novela «Las olas», de Virginia Woolf, y el cuadro «La persistencia de la memoria», de Dalí.",
+     "Las reglas cambian según el país: no des por hecho que son libres fuera de EE. UU."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Dos fuentes apoyadas en el mismo centro de estudios.",
+     "medios": [
+      [
+       "Smithsonian",
+       "https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/"
+      ],
+      [
+       "Wikipedia (en inglés)",
+       "https://en.wikipedia.org/wiki/2027_in_public_domain"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Brecht y el padre de Winnie-the-Pooh, libres en algunos países",
+    "estado": "confirmado",
+    "texto": [
+     "En los países que protegen las obras hasta 70 años tras la muerte del autor, entran al dominio público las de quienes murieron en 1956, como Bertolt Brecht, A. A. Milne, Jackson Pollock y Giovanni Papini."
+    ],
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Una fuente enciclopédica; la norma depende de cada país.",
+     "medios": [
+      [
+       "Wikipedia (en inglés)",
+       "https://en.wikipedia.org/wiki/2027_in_public_domain"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Évora y Liepāja, capitales europeas de la cultura",
+    "estado": "confirmado",
+    "texto": [
+     "La ciudad portuguesa y la letona comparten el título en 2027. Évora celebrará su inauguración oficial el 6 de febrero; Liepāja prevé abrir del 22 al 24 de enero."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Web oficial de Évora y prensa sobre Liepāja.",
+     "medios": [
+      [
+       "Évora 2027",
+       "https://evora2027.com/"
+      ],
+      [
+       "Newsy Today",
+       "https://www.newsy-today.com/liepaja-opens-2027-european-capital-of-culture-year-january-22/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "La gira de Shakira sigue en 2027",
+    "estado": "confirmado",
+    "texto": [
+     "«Las mujeres ya no lloran» acumula 4,4 millones de entradas en 124 conciertos y 565 millones de dólares, según Billboard. Continúa en Brasil los días 6 y 9 de enero."
+    ],
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Cifras de Billboard citadas por un medio.",
+     "medios": [
+      [
+       "El Diario",
+       "https://eldiario.com/2026/12/31/resumen-noticias-venezuela-jueves-31-de-diciembre/"
+      ]
+     ]
+    }
+   }
+  ],
+  "deportes": [
+   {
+    "titulo": "San Silvestre de La Habana: ganan Rodney Estévez y Arielis González",
+    "estado": "confirmado",
+    "texto": [
+     "La carrera de 10 kilómetros en la Ciudad Deportiva despidió el año. Estévez marcó 31:52 y González, 41:45."
+    ],
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Resultado publicado por la agencia oficial cubana.",
+     "medios": [
+      [
+       "Prensa Latina",
+       "https://www.prensa-latina.cu/2026/12/31/la-habana-despide-2026-con-fiesta-de-corredores/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "San Silvestre de São Paulo: doblete de Kenia",
+    "estado": "confirmado",
+    "texto": [
+     "Samwel Mailu ganó en 44:22 y Sheila Chepkirui en 50:40, en la 101.ª edición. El uruguayo Valentín Soca fue segundo, con 45:05."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Resultado recogido por una agencia internacional.",
+     "medios": [
+      [
+       "AFP en Visión 360",
+       "https://www.vision360.bo/noticias/2026/12/31/84030-frica-domina-de-nuevo-san-silvestre-en-sao-paulo-con-triunfos-de-mailu-y-chepkirui"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Lo mejor del deporte cubano en 2026, en dos listas",
+    "estado": "confirmado",
+    "texto": [
+     "La selección oficial premió a Leyanis Pérez (triple salto) y Luis Orta (lucha), con Raidel Martínez como mejor pelotero y Liván Moinelo como mejor contratado. El voleibol masculino ya está clasificado a Los Ángeles 2028.",
+     "La lista independiente de Diario de Cuba incluye también a emigrados, como Andy Díaz, Yordan Álvarez, Aroldis Chapman, Arozarena, Wilfredo León y Melissa Vargas."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Dos selecciones distintas, publicadas antes del fin de año.",
+     "medios": [
+      [
+       "OnCuba",
+       "https://oncubanews.com/deportes/perez-y-luis-orta-reinan-como-los-mejores-deportistas-de-cuba-en-2026/"
+      ],
+      [
+       "Diario de Cuba",
+       "https://diariodecuba.com/deportes/1798545913_70371.html"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Carlsen suma su décimo mundial de ajedrez relámpago",
+    "estado": "confirmado",
+    "texto": [
+     "El noruego venció en Estambul a Ediz Gurel por 2,5 a 0,5."
+    ],
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Un solo medio consultado.",
+     "medios": [
+      [
+       "myKhel",
+       "https://www.mykhel.com/more-sports/december-31-sports-bulletin-2026-rain-denies-new-zealand-historic-mcg-win-carlsen-creates-history-463507.html"
+      ]
+     ]
+    }
+   }
+  ],
+  "curiosidades": [
+   {
+    "titulo": "Un mundo descubierto un 1 de enero",
+    "estado": "curiosidad",
+    "texto": [
+     "El 1 de enero de 1801, hace 226 años, Giuseppe Piazzi vio desde Palermo lo que al principio creyó un cometa. Era Ceres, hoy clasificado como planeta enano."
+    ],
+    "fuentes": [
+     [
+      "NASA JPL",
+      "https://www.jpl.nasa.gov/news/ceres-keeping-well-guarded-secrets-for-215-years/"
+     ]
+    ]
+   },
+   {
+    "titulo": "En Venus el día dura más que el año",
+    "estado": "curiosidad",
+    "texto": [
+     "Venus tarda 243 días terrestres en girar sobre sí mismo y 225 en dar la vuelta al Sol. Además, gira al revés."
+    ],
+    "fuentes": [
+     [
+      "NASA",
+      "https://science.nasa.gov/venus/venus-facts/?hl=tr-TR"
+     ]
+    ]
+   },
+   {
+    "titulo": "Tres corazones y sangre azul",
+    "estado": "curiosidad",
+    "texto": [
+     "El pulpo tiene tres corazones y sangre azul por el cobre. Cerca de dos tercios de sus unos 500 millones de neuronas están en los brazos."
+    ],
+    "fuentes": [
+     [
+      "Natural History Museum",
+      "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html"
+     ]
+    ]
+   },
+   {
+    "titulo": "Oxford es más antigua que Tenochtitlán",
+    "estado": "curiosidad",
+    "texto": [
+     "En Oxford ya se enseñaba en 1096. La capital mexica se fundó en 1325."
+    ],
+    "fuentes": [
+     [
+      "Smithsonian",
+      "https://www.smithsonianmag.com/smart-news/oxford-university-is-older-than-the-aztecs-1529607/"
+     ]
+    ]
+   },
+   {
+    "titulo": "Por qué la miel aguanta tanto",
+    "estado": "curiosidad",
+    "texto": [
+     "Tiene poca agua, es ácida (pH de 3 a 4,5) y contiene peróxido de hidrógeno. El truco es mantenerla bien tapada."
+    ],
+    "fuentes": [
+     [
+      "Smithsonian",
+      "https://www.smithsonianmag.com/science-nature/the-science-behind-honeys-eternal-shelf-life-1218690/"
+     ]
+    ]
+   },
+   {
+    "titulo": "Cleopatra, más cerca de la Luna que de la pirámide",
+    "estado": "curiosidad",
+    "texto": [
+     "Murió en el año 30 a. C. Desde la construcción de la Gran Pirámide, hacia 2560 a. C., habían pasado unos 2.530 años; hasta el alunizaje de 1969 faltaban unos 2.000."
+    ],
+    "fuentes": [
+     [
+      "WorldAtlas",
+      "https://www.worldatlas.com/articles/so-cleopatra-lived-closer-in-time-to-the-first-lunar-landing-than-the-great-pyramids.html"
+     ]
+    ]
+   }
+  ],
+  "humor": [
+   {
+    "titulo": "Propósitos de Año Nuevo, edición realista",
+    "texto": [
+     "La redacción consultó a un ciudadano imaginario sobre sus metas para 2027. «Bajar de peso ya lo cumplí sin querer», explica. «Este año me propongo algo más difícil: ver una nevera llena sin que sea en una novela»."
+    ],
+    "estado": "satira"
+   },
+   {
+    "titulo": "El refrigerador presenta su renuncia",
+    "texto": [
+     "En carta enviada a la familia, un refrigerador ficticio alega que lo contrataron para enfriar y lleva meses trabajando de armario. Pide que, como mínimo, lo reconozcan como mueble y le paguen antigüedad."
+    ],
+    "estado": "satira"
+   },
+   {
+    "titulo": "Horóscopo para 2027",
+    "texto": [
+     "Aries: llegará la luz justo cuando te acuestes. Tauro: harás una cola sin saber para qué y saldrás satisfecho. Géminis: un primo te preguntará si tienes datos. Los demás signos: vuelvan a intentarlo cuando haya conexión."
+    ],
+    "estado": "satira"
+   },
+   {
+    "titulo": "Instituto de Estadísticas Optimistas informa",
+    "texto": [
+     "El imaginario instituto anuncia que el consumo de velas creció de forma espectacular, señal inequívoca del auge de las cenas románticas. El informe no pudo imprimirse por falta de corriente."
+    ],
+    "estado": "satira"
+   }
+  ]
+ },
+ "lecturas": [
+  {
+   "id": "semana-del-ataque",
+   "titulo": "Del ataque al Año Nuevo: la semana, día por día",
+   "tipo": "Guía",
+   "minutos": 3,
+   "fuentes": [
+    [
+     "eldiario.es: el ataque",
+     "https://www.eldiario.es/internacional/ataque-eeuu-cuba-directo-trump-amenaza-nuevas-agresiones-si-hay-respuesta-habana_133_13761118.html"
+    ],
+    [
+     "AP en WSLS (en inglés)",
+     "https://www.wsls.com/news/world/2026/12/31/cuban-military-increases-havana-presence-days-after-trump-ordered-strikes/"
+    ],
+    [
+     "Infobae: recuento de Cubalex",
+     "https://www.infobae.com/cuba/2027/01/01/cubalex-elevo-a-112-la-cifra-de-eventos-represivos-tras-el-operativo-de-estados-unidos-en-la-habana/"
+    ],
+    [
+     "Maldita.es: bulos sobre el ataque",
+     "https://maldita.es/desinfo/20261231/bulos-desinformaciones-ataque-eeuu-cuba-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "cayo-hueso-cubano",
+   "titulo": "Cayo Hueso: la Cuba que se organizó fuera",
+   "tipo": "Historia",
+   "minutos": 3,
+   "fuentes": [
+    [
+     "Florida Historical Quarterly, 1979 (en inglés)",
+     "https://www.latinamericanstudies.org/1868/FHQ-Jan-1979.pdf"
+    ],
+    [
+     "Library of Congress (en inglés)",
+     "https://www.loc.gov/classroom-materials/immigration/puerto-rican-cuban/crossing-the-straits/"
+    ],
+    [
+     "Wikipedia: Partido Revolucionario Cubano",
+     "https://en.wikipedia.org/wiki/Partido_Revolucionario_Cubano_(1892)"
+    ]
+   ]
+  }
+ ],
+ "crucigrama": {
+  "filas": 10,
+  "columnas": 10,
+  "palabras": [
+   {
+    "r": "PERLA",
+    "f": 0,
+    "c": 0,
+    "d": "h",
+    "pista": "La de las Antillas es Cuba",
+    "n": 1
+   },
+   {
+    "r": "RAUL",
+    "f": 0,
+    "c": 2,
+    "d": "v",
+    "pista": "El menor de los Castro",
+    "n": 2
+   },
+   {
+    "r": "APERTURA",
+    "f": 0,
+    "c": 4,
+    "d": "v",
+    "pista": "Inauguración",
+    "n": 3
+   },
+   {
+    "r": "EVORA",
+    "f": 0,
+    "c": 9,
+    "d": "v",
+    "pista": "Ciudad portuguesa, capital cultural en 2027",
+    "n": 4
+   },
+   {
+    "r": "MIEL",
+    "f": 2,
+    "c": 6,
+    "d": "v",
+    "pista": "Bien tapada, dura muchísimo",
+    "n": 5
+   },
+   {
+    "r": "DOLAR",
+    "f": 3,
+    "c": 0,
+    "d": "h",
+    "pista": "En la calle rondaba los 970 pesos",
+    "n": 6
+   },
+   {
+    "r": "OLAS",
+    "f": 3,
+    "c": 1,
+    "d": "v",
+    "pista": "Novela de Virginia Woolf: «Las ...»",
+    "n": 7
+   },
+   {
+    "r": "TREGUA",
+    "f": 4,
+    "c": 4,
+    "d": "h",
+    "pista": "Pausa pactada en una guerra",
+    "n": 8
+   },
+   {
+    "r": "MAILU",
+    "f": 5,
+    "c": 0,
+    "d": "h",
+    "pista": "Keniano que ganó la San Silvestre de São Paulo",
+    "n": 9
+   },
+   {
+    "r": "DALI",
+    "f": 6,
+    "c": 7,
+    "d": "v",
+    "pista": "Pintó los relojes blandos",
+    "n": 10
+   },
+   {
+    "r": "SOCA",
+    "f": 6,
+    "c": 9,
+    "d": "v",
+    "pista": "Valentín, segundo en São Paulo",
+    "n": 11
+   },
+   {
+    "r": "PALMA",
+    "f": 7,
+    "c": 3,
+    "d": "h",
+    "pista": "La real es un símbolo cubano",
+    "n": 12
+   },
+   {
+    "r": "PAZ",
+    "f": 7,
+    "c": 3,
+    "d": "v",
+    "pista": "Lo que se desea al brindar",
+    "n": 12
+   },
+   {
+    "r": "ORTA",
+    "f": 8,
+    "c": 0,
+    "d": "h",
+    "pista": "Luis, luchador premiado como deportista del año",
+    "n": 13
+   },
+   {
+    "r": "CEIBA",
+    "f": 9,
+    "c": 5,
+    "d": "h",
+    "pista": "Árbol sagrado de muchas tradiciones cubanas",
+    "n": 14
+   }
+  ]
+ },
+ "reflexiones": [
+  {
+   "id": "2027-01-01-1",
+   "titulo": "Tres comienzos: 1899, 1902 y 1959",
+   "bajada": "Una bandera ajena, una cláusula y una promesa: lo que faltó cada vez que Cuba creyó empezar de nuevo.",
+   "palabras": 1153,
+   "minutos": 6,
+   "fuentes": [
+    [
+     "Johnson: History of Cuba, vol. 4 (en inglés)",
+     "https://gutenberg.org/cache/epub/33848/pg33848-images.html"
+    ],
+    [
+     "Estrada Palma, mensaje de 1902 (en inglés)",
+     "https://history.state.gov/historicaldocuments/frus1902/d294"
+    ],
+    [
+     "CubaNet: el 110 aniversario de la República",
+     "https://www.cubanet.org/la-republica-de-cuba-en-su-110-aniversario/"
+    ],
+    [
+     "Discurso de Castro, 1 de enero de 1959 (en inglés)",
+     "https://www.marxists.org/history/cuba/archive/castro/1959/01/01-jan-1959.htm"
+    ]
+   ]
+  },
+  {
+   "id": "2027-01-01-2",
+   "titulo": "Cómo se van los cubanos",
+   "bajada": "De Cayo Hueso al éxodo más grande: quién abre la puerta, quién se va y quién se queda.",
+   "palabras": 1175,
+   "minutos": 6,
+   "fuentes": [
+    [
+     "Migration Policy Institute (en inglés)",
+     "https://www.migrationpolicy.org/article/cuban-migration-postrevolution-exodus-ebbs-and-flows"
+    ],
+    [
+     "Infobae: emigración y demografía",
+     "https://www.infobae.com/cuba/2026/12/21/un-estudio-vincula-la-emigracion-masiva-de-cuba-con-una-crisis-demografica-sin-precedentes/"
+    ],
+    [
+     "Diario Libre: saldo migratorio 2025",
+     "https://www.diariolibre.com/mundo/america-latina/2026/07/21/perdida-de-poblacion-en-cuba-por-migracion-masiva/3606462"
+    ],
+    [
+     "Library of Congress (en inglés)",
+     "https://www.loc.gov/classroom-materials/immigration/puerto-rican-cuban/crossing-the-straits/"
+    ]
+   ]
+  },
+  {
+   "id": "2027-01-01-3",
+   "titulo": "Lo que exigiría el día después",
+   "bajada": "Luz, pensiones, jueces y urnas: tareas y lecciones de otras transiciones, sin vender milagros.",
+   "palabras": 1092,
+   "minutos": 5,
+   "fuentes": [
+    [
+     "FMI: 25 años de transición (en inglés)",
+     "https://www.imf.org/external/region/bal/rr/2014/25_years_of_transition.pdf"
+    ],
+    [
+     "Estonia, presentación FMI-OCDE (en inglés)",
+     "https://www.imf.org/-/media/files/news/seminars/2025/imf-oecd-high-level-conference-reforms-in-latin-america/session-v1-hansson-estonia.pdf"
+    ],
+    [
+     "Becker Friedman Institute: Chile (en inglés)",
+     "https://bfi.uchicago.edu/wp-content/uploads/The-Case-of-Chile.pdf"
+    ],
+    [
+     "Economía Industrial: Pactos de la Moncloa",
+     "https://www.mintur.gob.es/Publicaciones/Publicacionesperiodicas/EconomiaIndustrial/RevistaEconomiaIndustrial/437/05MELLE_EI437.pdf"
+    ],
+    [
+     "FMI: Vietnam (en inglés)",
+     "https://www.imf.org/en/countries/vnm/vietnam-raising-millions-out-of-poverty"
+    ],
+    [
+     "CiberCuba: foro sobre la reconstrucción (en inglés)",
+     "https://en.cibercuba.com/noticias/2026-07-23-u1-e199370-s27061-nid335942-reconstruir-cuba-costaria-375000-millones-dolares"
+    ]
+   ]
+  }
+ ],
+ "marti": {
+  "frase": {
+   "texto": "Crear es la palabra de pase de esta generación.",
+   "fuente": "«Nuestra América», 1891",
+   "relacion": "Un año que empieza no se arregla copiando ni repitiendo: pide inventar maneras de convivir. Es nuestra lectura para este 1 de enero."
+  },
+  "notas": [
+   {
+    "titulo": "Un 1 de enero en La Nación",
+    "texto": [
+     "El 1 de enero de 1888, La Nación de Buenos Aires publicó «Un drama terrible», su crónica sobre los anarquistas de Chicago, fechada en Nueva York el 13 de noviembre de 1887.",
+     "Hoy se cumplen 139 años. Aquella crónica sobre un proceso y sus condenados es un buen motivo para preguntar, en una semana de detenciones, por las garantías de quien es acusado."
+    ],
+    "fuentes": [
+     [
+      "Antología de la Cancillería argentina (PDF)",
+      "https://www.cancilleria.gob.ar/userfiles/ut/marti_nuestra_america_y_otros_escritos.pdf"
+     ]
+    ]
+   },
+   {
+    "titulo": "Enero de 1871: rumbo al destierro",
+    "texto": [
+     "«De aquí a 2 horas embarco desterrado para España», escribió el 15 de enero de 1871 a su maestro Rafael María de Mendive.",
+     "En un país del que se han ido más de un millón de personas en pocos años, la línea suena conocida, aunque las razones y las épocas sean distintas."
+    ],
+    "fuentes": [
+     [
+      "Obras completas, edición crítica, tomo 1 (CLACSO)",
+      "https://biblioteca-repositorio.clacso.edu.ar/bitstream/CLACSO/16484/1/JOSE-MARTI_Tomo-01.pdf"
+     ]
+    ]
+   },
+   {
+    "titulo": "Esta semana, hace 135 años",
+    "texto": [
+     "A comienzos de enero de 1892, en el club San Carlos de Cayo Hueso, Martí expuso la idea del Partido Revolucionario Cubano; enseguida empezaron el estudio y la aprobación de sus bases y estatutos.",
+     "La independencia se preparó entre emigrados que debatían y aportaban. Hoy la diáspora vuelve a ser parte de cualquier conversación sobre el futuro."
+    ],
+    "fuentes": [
+     [
+      "Wikipedia: Partido Revolucionario Cubano (en inglés)",
+      "https://en.wikipedia.org/wiki/Partido_Revolucionario_Cubano_(1892)"
+     ]
+    ]
+   },
+   {
+    "titulo": "Una corrección sobre «Nuestra América»",
+    "texto": [
+     "Ayer dijimos que apareció el 1 de enero de 1891. No es así: La Revista Ilustrada de Nueva York lo publicó el 10 de enero, y El Partido Liberal, de México, el 30.",
+     "Se cumplirán 136 años el día 10."
+    ],
+    "fuentes": [
+     [
+      "CIALC-UNAM (PDF)",
+      "https://rilzea.cialc.unam.mx/jspui/bitstream/CIALC-UNAM/A_CA2045/1/CA27_103.pdf"
+     ]
+    ]
+   }
+  ],
+  "frases": [
+   {
+    "texto": "Libertad es el derecho que todo hombre tiene a ser honrado, y a pensar y a hablar sin hipocresía.",
+    "fuente": "«Tres héroes», La Edad de Oro, 1889",
+    "relacion": "Una definición útil cuando hay personas vigiladas o detenidas por opinar."
+   },
+   {
+    "texto": "En el mundo ha de haber cierta cantidad de decoro, como ha de haber cierta cantidad de luz.",
+    "fuente": "«Tres héroes», La Edad de Oro, 1889",
+    "relacion": "En noches de apagón, el decoro es la otra luz que hace falta cuidar."
+   },
+   {
+    "texto": "La República niega el derecho de conquista.",
+    "fuente": "«La República española ante la revolución cubana», 1873",
+    "relacion": "Se lo reclamó a una república que negaba a Cuba lo que proclamaba para sí. Hoy sirve como vara para cualquier potencia."
+   },
+   {
+    "texto": "La libertad no puede ser fecunda para los pueblos que tienen la frente manchada de sangre.",
+    "fuente": "«La República española ante la revolución cubana», 1873",
+    "relacion": "Conviene recordarlo cuando alguien habla de la violencia como atajo."
+   },
+   {
+    "texto": "Los pueblos que no se conocen han de darse prisa para conocerse, como quienes van a pelear juntos.",
+    "fuente": "«Nuestra América», 1891",
+    "relacion": "Vale también entre cubanos de dentro y de fuera."
+   },
+   {
+    "texto": "Nunca como entonces supe cuánto el alma es libre en las más amargas horas de la esclavitud.",
+    "fuente": "«El presidio político en Cuba», 1871",
+    "relacion": "Para quienes empiezan el año presos o bajo arresto domiciliario."
+   }
+  ]
+ }
+}

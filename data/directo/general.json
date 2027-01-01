@@ -424,5 +424,60 @@
     }
    }
   ]
+ },
+ {
+  "fecha": "2027-01-01",
+  "hora": "05:13",
+  "titulo": "Xi y Taiwán, relevo interino en la ONU y alud en Cachemira",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "Xi Jinping pidió más apoyo taiwanés a la «reunificación»; Lai Ching-te respondió defendiendo la paz y el statu quo.",
+    "fuentes": [
+     [
+      "AP en PBS",
+      "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message"
+     ],
+     [
+      "AP en KSAT",
+      "https://www.ksat.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/"
+     ]
+    ]
+   },
+   {
+    "estado": "confirmado",
+    "texto": "La guyanesa Catherine Pollard asume de forma interina al frente de la ONU hasta el 28 de febrero.",
+    "fuentes": [
+     [
+      "TASS",
+      "https://tass.com/world/2244003"
+     ],
+     [
+      "EFE en Infobae",
+      "https://www.infobae.com/america/agencias/2027/01/01/viernes-1-de-enero-de-2027-0200-gmt/"
+     ]
+    ]
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Al menos 65 muertos por un alud en la Cachemira administrada por India; el balance es provisional.",
+    "fuentes": [
+     [
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
+     ]
+    ]
+   },
+   {
+    "estado": "confirmado",
+    "texto": "EE. UU. firmó la subida al 35 % del arancel a los autos canadienses; aún no está vigente.",
+    "fuentes": [
+     [
+      "ABC News",
+      "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412"
+     ]
+    ]
+   }
+  ]
  }
 ]

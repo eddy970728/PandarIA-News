@@ -494,7 +494,7 @@
    },
    {
     "estado": "confirmado",
-    "texto": "La aviación de EE. UU. (FAA) restringe vuelos sobre Guantánamo, Baracoa y Moa hasta las 14:00 del 1 de enero, hora de Cuba, por actividad militar. No es un anuncio de ataque.",
+    "texto": "La aviación de EE. UU. (FAA) restringe vuelos sobre Guantánamo, Baracoa y Moa hasta las 15:00 del 1 de enero, hora de Cuba, por actividad militar. No es un anuncio de ataque.",
     "fiab": {
      "nivel": 4,
      "origenes": 1,
@@ -603,7 +603,7 @@
    },
    {
     "estado": "confirmado",
-    "texto": "Hasta las 22:43 del 31 de diciembre en Cuba no encontramos reportes de un nuevo ataque estadounidense.",
+    "texto": "Hasta las 23:43 del 31 de diciembre en Cuba no encontramos reportes de un nuevo ataque estadounidense.",
     "fiab": {
      "nivel": 3,
      "origenes": 1,
@@ -619,6 +619,67 @@
       ]
      ]
     }
+   }
+  ]
+ },
+ {
+  "fecha": "2027-01-01",
+  "hora": "05:13",
+  "titulo": "Salvas de medianoche, Trump sobre los Castro y 112 hechos represivos",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "La AFP informó de las 21 salvas de medianoche en La Cabaña, en un ambiente de fiesta y de alerta.",
+    "fuentes": [
+     [
+      "AFP en Channels TV",
+      "https://www.channelstv.com/2027/01/01/cubans-celebrate-new-year-against-backdrop-of-trump-warning/"
+     ]
+    ]
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Trump dijo en la noche del 31 que cree que los Castro se van a ir y, sobre tropas terrestres, que todas las opciones están abiertas.",
+    "fuentes": [
+     [
+      "Yahoo",
+      "https://www.yahoo.com/news/politics/articles/trump-says-expects-castros-leave-052950817.html"
+     ],
+     [
+      "AFP en Channels TV",
+      "https://www.channelstv.com/2027/01/01/cubans-celebrate-new-year-against-backdrop-of-trump-warning/"
+     ]
+    ]
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Cubalex eleva a 112 los hechos represivos desde el 28 de diciembre, en 11 provincias.",
+    "fuentes": [
+     [
+      "Infobae",
+      "https://www.infobae.com/cuba/2027/01/01/cubalex-elevo-a-112-la-cifra-de-eventos-represivos-tras-el-operativo-de-estados-unidos-en-la-habana/"
+     ]
+    ]
+   },
+   {
+    "estado": "confirmado",
+    "texto": "La embajada de EE. UU. pide a sus ciudadanos perfil bajo y considerar salir del país.",
+    "fuentes": [
+     [
+      "CiberCuba (en inglés)",
+      "https://en.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349860-embajada-eeuu-pide-estadounidenses-cuba-mantener"
+     ]
+    ]
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Southwest aplaza su regreso a La Habana hasta el 4 de enero; American prevé volver el 2.",
+    "fuentes": [
+     [
+      "CiberCuba",
+      "https://www.cibercuba.com/noticias/2026-12-31-u1-e199291-s27061-nid349831-southwest-aplaza-regreso-cuba-cancela-todos-sus"
+     ]
+    ]
    }
   ]
  }
