@@ -561,5 +561,65 @@
     }
    }
   ]
+ },
+ {
+  "fecha": "2027-01-01",
+  "hora": "00:43",
+  "titulo": "Habla Raúl Castro; Cubalex cuenta 106 actos de represión desde el ataque",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "Raúl Castro publicó su primer mensaje desde el ataque: saludó el aniversario 68 y escribió que «un mejor 2027 es posible» y que «saldremos adelante y venceremos todos los obstáculos».",
+    "fiab": {
+     "nivel": 5,
+     "origenes": 1,
+     "motivo": "Mensaje público, recogido por dos medios.",
+     "medios": [
+      [
+       "Yahoo Noticias",
+       "https://es-us.noticias.yahoo.com/estados-unidos-atac%C3%B3-cuba-vivo-030000481.html"
+      ],
+      [
+       "La Nación",
+       "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-trump-reactivo-la-ley-de-control-comunista-de-1954-nid01012027/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Cubalex registró 106 actos de represión entre el 28 y el 31 de diciembre en 10 provincias: sobre todo vigilancia, encierros en casa sin orden judicial y amenazas; 7 son detenciones. No está claro cuántos se deben directamente al ataque.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Conteo de una organización de derechos humanos, sin verificación independiente.",
+     "medios": [
+      [
+       "CiberCuba",
+       "https://cibercuba.com/noticias/2026-12-31-u1-e199894-s27061-nid349849-cubalex-eleva-106-actos-represion-cuba-ataque-eeuu"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Hasta las 00:43 de Montevideo no encontramos reportes de un nuevo ataque estadounidense.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Búsqueda propia en prensa internacional y cubana; no es una garantía.",
+     "medios": [
+      [
+       "La Nación",
+       "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-trump-reactivo-la-ley-de-control-comunista-de-1954-nid01012027/"
+      ],
+      [
+       "Yahoo Noticias",
+       "https://es-us.noticias.yahoo.com/estados-unidos-atac%C3%B3-cuba-vivo-030000481.html"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]
