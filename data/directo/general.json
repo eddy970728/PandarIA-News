@@ -479,5 +479,57 @@
     ]
    }
   ]
+ },
+ {
+  "fecha": "2027-01-01",
+  "hora": "05:49",
+  "titulo": "Tregua humanitaria en el Congo, condena a Martinelli y explosión en Francia",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "República Democrática del Congo: el gobierno y una alianza rebelde acordaron el 31 una pausa de un mes, renovable, en zonas de Kivu del Norte y Kivu del Sur, para frenar el ébola. No incluye Ituri, la provincia más golpeada.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Comunicado conjunto, leído en un despacho de agencia.",
+     "medios": [
+      [
+       "AP en ClickOnDetroit",
+       "https://www.clickondetroit.com/news/world/2026/12/31/congo-and-rebel-groups-agree-to-one-month-ceasefire-for-delivery-of-humanitarian-aid/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Panamá: el expresidente Ricardo Martinelli fue condenado esta semana a 10 años de prisión por lavar sobornos de Odebrecht. No irá a la cárcel por ahora: está asilado en Colombia.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Sentencia judicial recogida por una agencia.",
+     "medios": [
+      [
+       "AP en ABC News",
+       "https://abcnews.com/Business/wireStory/panamas-president-martinelli-sentenced-10-years-prison-odebrecht-139273590"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Francia: una explosión al encender una hoguera de fin de año en Montataire, al norte de París, dejó al menos 20 heridos, seis de ellos graves. La causa no estaba clara.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Un medio que cita a otro (n-tv) y a la prefectura.",
+     "medios": [
+      [
+       "Dukagjini",
+       "https://www.dukagjini.com/en/2027/1/blast-bonfire-lit-france-injures-20/"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]
