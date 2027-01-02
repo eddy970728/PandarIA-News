@@ -24,3 +24,6 @@ Pendiente:
 
 ## Actualización 11:09 hora de Cuba
 - CiberCuba y Directorio (2027, fecha comprobada): UNE 1.185 MW.
+
+## Actualización 13:20 hora de Cuba
+- CiberCuba: embajada, Departamento de Estado, vuelos, drones de España.

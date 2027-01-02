@@ -22,3 +22,6 @@ Pendiente:
 
 ## Actualización 11:09 hora de Cuba
 - Cubadebate no se pudo abrir; cifra confirmada por dos medios que citan el parte.
+
+## Actualización 13:20 hora de Cuba
+- Granma (agradecimiento de Díaz-Canel): no se pudo abrir; no se publica.

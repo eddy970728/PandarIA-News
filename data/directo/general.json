@@ -661,5 +661,42 @@
     }
    }
   ]
+ },
+ {
+  "fecha": "2027-01-02",
+  "hora": "13:20",
+  "titulo": "Víctimas en Emiratos y preocupación en Alemania",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "Emiratos informó un muerto, de nacionalidad india, y 13 heridos por ataques iraníes.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Cancillería emiratí citada por un medio.",
+     "medios": [
+      [
+       "IntelliNews",
+       "https://www.intellinews.com/iran-bans-tankers-from-gulf-oil-terminals-as-qatar-clears-ports/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "El canciller alemán, Friedrich Merz, se declaró «profundamente preocupado» por la escalada en Oriente Medio.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Mensaje suyo en X citado por un medio.",
+     "medios": [
+      [
+       "ROIC News",
+       "https://www.roic.ai/news/merz-deeply-concerned-as-middle-east-escalation-threatens-energy-and-shipping-01-02-2027"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]

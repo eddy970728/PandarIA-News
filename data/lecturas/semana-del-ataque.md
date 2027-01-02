@@ -3,7 +3,7 @@ Del lunes 28 de diciembre al viernes 1 de enero pasaron muchas cosas y circularo
 ## Lunes 28: el ataque
 Aviones F-35 de Estados Unidos atacaron en la madrugada el astillero naval e instalaciones militares en la bahía de La Habana. El gobierno cubano informó de un herido. Washington dice que el objetivo eran programas de drones y misiles, una afirmación que no se ha verificado de forma independiente. Trump habló de 32 bombas.
 
-Algunos medios atribuyen al canciller cubano la ruptura de relaciones, pero no localizamos un comunicado oficial. La Habana suspendió la recepción de deportados. El mismo día comenzaron detenciones y cercos a opositores. Manuel Cuesta Morúa fue detenido a las cinco de la mañana.
+El canciller Bruno Rodríguez anunció la ruptura de relaciones. La Habana suspendió la recepción de deportados. El mismo día comenzaron detenciones y cercos a opositores. Manuel Cuesta Morúa fue detenido a las cinco de la mañana.
 
 ## Martes 29 y miércoles 30: el mundo responde
 En el Consejo de Seguridad, el secretario general de la ONU, António Guterres, calificó el ataque de violación del derecho internacional. China, Rusia y Francia lo criticaron; Panamá pidió diálogo y Colombia lo apoyó. El papa León XIV pidió diálogo y el fin de toda violencia.
@@ -23,7 +23,7 @@ Por la noche, Trump dijo que todas las opciones siguen abiertas sobre tropas ter
 ¿Hay evacuaciones en comunidades cercanas a instalaciones militares? Un medio recogió testimonios al respecto y advirtió que no pudo verificarlos. Siguen sin confirmar.
 
 ## La represión, en cifras
-La organización Cubalex registró hechos represivos en varias provincias: vigilancias, reclusiones en casa, amenazas, traslados y detenciones. La cifra total que publicamos antes no la pudimos comprobar y la retiramos. Cuesta Morúa salió del calabozo tras 57 horas, pero quedó en arresto domiciliario, multado y acusado de instigación a delinquir. Amnistía Internacional alertó de detenciones arbitrarias y cortes de datos móviles.
+La organización Cubalex registró hechos represivos en varias provincias: vigilancias, reclusiones en casa, amenazas, traslados y detenciones. Hasta el 31 de diciembre contaba 112 hechos en 11 provincias. Cuesta Morúa salió del calabozo tras 57 horas, pero quedó en arresto domiciliario, multado y acusado de instigación a delinquir. Amnistía Internacional alertó de detenciones arbitrarias y cortes de datos móviles.
 
 ## La vida diaria
 La Unión Eléctrica pronosticó para el 31 una afectación de 850 MW, menor que los cerca de 1.500 de los días 29 y 30. Era un pronóstico, y un día mejor no es una tendencia. El dólar informal cerró el año alrededor de 970 pesos según elTOQUE. En una feria del Vedado se llegó a ver la libra de cerdo a 2.600 pesos, frente a un salario mínimo de 3.210.

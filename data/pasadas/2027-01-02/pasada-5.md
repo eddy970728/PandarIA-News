@@ -25,3 +25,6 @@
 
 ## Actualización 11:09 hora de Cuba
 - Viva Aerobus: previsto, sin confirmar que volara.
+
+## Actualización 13:20 hora de Cuba
+- Contraste: ruptura confirmada por dos orígenes; Jorge Hernández queda sin confirmar.

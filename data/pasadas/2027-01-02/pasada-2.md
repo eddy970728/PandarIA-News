@@ -22,3 +22,6 @@ Pendiente:
 
 ## Actualización 11:09 hora de Cuba
 - NBC vía NPR/WLRN: Trump estudia más ataques.
+
+## Actualización 13:20 hora de Cuba
+- Times of Israel (ruptura), Infobae (Jorge Hernández, Cubalex 112). NPR: no se pudo abrir.

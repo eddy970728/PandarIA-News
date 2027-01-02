@@ -21,3 +21,6 @@ Pendiente (no verificado aquí):
 
 ## Actualización 11:09 hora de Cuba
 - Irán: Vahidi y Araghchi niegan muerte de Jameneí (HNGN).
+
+## Actualización 13:20 hora de Cuba
+- Irán: IntelliNews (Emiratos), ROIC (Merz). PBS/AP sobre ruptura y posible diálogo. AP en US News y WTOP: no se pudo abrir.

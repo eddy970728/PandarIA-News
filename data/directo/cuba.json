@@ -1061,5 +1061,121 @@
     }
    }
   ]
+ },
+ {
+  "fecha": "2027-01-02",
+  "hora": "13:20",
+  "titulo": "Embajada reabre el lunes, más detenciones y ruptura de relaciones verificada",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "La Embajada de EE. UU. en La Habana anunció que reabre sus servicios consulares regulares el lunes 4 de enero. Mantiene la advertencia de limitar la exposición pública y considerar salir del país.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Alerta oficial de la Embajada recogida por un medio.",
+     "medios": [
+      [
+       "CiberCuba",
+       "https://www.cibercuba.com/noticias/2027-01-02-u1-e209395-s27061-nid349958-embajada-eeuu-habana-reabrira-lunes-4-enero"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "El Departamento de Estado dice que volvieron los vuelos directos a EE. UU. con asientos disponibles y activó una línea 24 horas: +1 202 501 4444 desde Cuba.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Declaración oficial recogida por un medio.",
+     "medios": [
+      [
+       "CiberCuba",
+       "https://www.cibercuba.com/noticias/2027-01-02-u1-e199370-s27061-nid349973-departamento-estado-dice-hay-vuelos-directos"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "anunciado",
+    "texto": "Vuelos: Viva Aerobus tenía previsto volver el 2 desde Ciudad de México, Monterrey, Cancún y Mérida; Delta, la ruta Miami-La Habana el mismo día; American, desde el 3. Confirma tu vuelo con la aerolínea.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Programación publicada por un medio. No hay confirmación de aterrizajes.",
+     "medios": [
+      [
+       "CiberCuba",
+       "https://www.cibercuba.com/noticias/2027-01-02-u1-e199370-s27061-nid349979-viva-aerobus-reanuda-vuelos-cuba-cuatro-ciudades"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "sin-confirmar",
+    "texto": "Periodistas denuncian la detención en San José de las Lajas (Mayabeque) de Jorge Hernández, cubanoamericano de visita, tras criticar al Gobierno y colocar una bandera de 10 metros frente a su casa. No se conocen cargos.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Denuncia de periodistas identificados; las autoridades no han respondido.",
+     "medios": [
+      [
+       "Infobae",
+       "https://www.infobae.com/cuba/2027/01/02/la-dictadura-cubana-detuvo-a-un-cubanoamericano-tras-colocar-una-bandera-frente-a-su-casa/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Cubalex contó 112 hechos represivos entre el 28 y el 31 de diciembre en 11 provincias, entre ellos 63 vigilancias y 7 detenciones. Un mismo hecho puede entrar en varias categorías. Ahora sí leímos la cifra en la nota que la publica.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Registro de una organización identificada.",
+     "medios": [
+      [
+       "Infobae",
+       "https://www.infobae.com/cuba/2027/01/01/cubalex-elevo-a-112-la-cifra-de-eventos-represivos-tras-el-operativo-de-estados-unidos-en-la-habana/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Queda verificada la ruptura de relaciones: el canciller Bruno Rodríguez la anunció el 28 de diciembre en La Habana. Antes dijimos que no habíamos localizado confirmación.",
+    "fiab": {
+     "nivel": 5,
+     "origenes": 2,
+     "motivo": "Anuncio oficial recogido por agencia y otros medios.",
+     "medios": [
+      [
+       "PBS (AP)",
+       "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence"
+      ],
+      [
+       "Times of Israel",
+       "https://www.timesofisrael.com/cuba-breaks-off-diplomatic-ties-with-us-following-american-airstrikes/amp/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "contexto",
+    "texto": "Drones: las aduanas de España registran 717 kg para tres drones enviados a Cuba en mayo de 2026, bajo un código para aparatos de hasta 7 kg cada uno. Los datos no identifican comprador ni modelos.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Estadística oficial de comercio según The Objective y CiberCuba; la discrepancia no está explicada.",
+     "medios": [
+      [
+       "CiberCuba",
+       "https://www.cibercuba.com/noticias/2027-01-02-u1-e13-s27061-nid349964-espana-registro-717-kilos-envio-cuba-tres-drones"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]
