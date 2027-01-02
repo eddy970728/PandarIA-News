@@ -5,3 +5,7 @@ Verificado:
 Pendiente:
 - Denuncia de detención de un cubanoamericano en San José de las Lajas (bandera de diez metros): no encontrada en la búsqueda. No publicar hasta confirmar.
 - Cubalex: la cifra de 112 hechos represivos sigue sin comprobar. Fe de erratas ya publicada.
+
+## Actualización 09:05 UTC (05:05 hora de Cuba, 2 ene)
+- Sin novedad verificada de medios independientes locales en esta ventana.
+- Denuncia de San José de las Lajas: sigue sin confirmar; ya publicada en En directo como sin-confirmada (fiab. 2), sin nombre.

@@ -4,3 +4,7 @@ Verificado:
 - El Gobierno admite que la producción de alimentos en 2027 será insuficiente para la demanda: Forbes España y otros medios. Fiab. 4.
 Pendiente:
 - Cifra de PIB +2 % y nombre del ministro de Economía: no verificados en esta pasada. No publicar.
+
+## Actualización 09:05 UTC (05:05 hora de Cuba, 2 ene)
+- Anuncio de ayudas sociales y pagos a trabajadores (Marrero, Asamblea Nacional): del 18 de diciembre de 2026, no es nuevo. Fuente: Directorio Cubano (fiab. 4 para la cifra anunciada). No publicar como novedad.
+- Sin novedad oficial verificada del 2 de enero en esta ventana.

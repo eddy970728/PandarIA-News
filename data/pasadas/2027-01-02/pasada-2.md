@@ -5,3 +5,7 @@ Verificado:
 Pendiente:
 - Informe de WSJ sobre segunda ronda y exilio de altos funcionarios: no encontrado. No publicar.
 - Inflación del Plan 2027: la cifra de 18 % y la de 34 % no se han cotejado con el documento oficial. No publicar.
+
+## Actualización 09:05 UTC (05:05 hora de Cuba, 2 ene)
+- Díaz-Canel, mensaje de fin de año en X (31 dic, 14:02 hora de Cuba según EFE): «que no se rinde, que no se vende». No nombra a EE. UU. ni menciona negociación. Fuente primaria: cuenta oficial; EFE la cita. Fiab. 4.
+- Sin novedad verificada de medios internacionales sobre EE. UU. y Cuba en esta ventana.
