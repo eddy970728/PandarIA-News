@@ -838,5 +838,42 @@
     }
    }
   ]
+ },
+ {
+  "fecha": "2027-01-02",
+  "hora": "01:04",
+  "titulo": "Apagones: 14 horas de cortes el 1 de enero y pronóstico de déficit de 1.400 MW para el 2",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "La UNE pronostica para el pico del 2 de enero una disponibilidad de 1.550 MW frente a una demanda máxima de 2.950 MW, con un déficit de 1.400 MW; en la noche podría llegar a 1.430 MW. El 1 de enero hubo más de 14 horas de cortes en algunas zonas (07:29–13:55 y 14:56–22:30, según el parte). Los cortes del 2 empezaron a las 06:30 con 100 MW de déficit.",
+    "fiab": {
+     "nivel": 5,
+     "origenes": 1,
+     "motivo": "Parte oficial de la UNE, recogido por Directorio Cubano (publicado el 2 de enero a las 08:23 hora de Cuba). Las cifras son de la UNE; el horario de cortes se deduce del parte y no lo dice la nota en un solo párrafo.",
+     "medios": [
+      [
+       "Directorio Cubano",
+       "https://www.directoriocubano.info/?p=129939"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "sin-confirmar",
+    "texto": "Prensa Libre, con información de EFE, atribuye al canciller Bruno Rodríguez el anuncio de ruptura de relaciones diplomáticas de Cuba con EE. UU., el 28 de diciembre. No encontré un comunicado oficial cubano que lo confirme. Sin confirmar.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Un solo medio con EFE como fuente; no se localizó la declaración del canciller.",
+     "medios": [
+      [
+       "Prensa Libre (EFE)",
+       "https://www.prensalibre.com/ahora/internacional/estados-unidos/trump-afirma-que-ee-uu-habla-con-la-habana-y-cuba-anuncia-la-ruptura-de-relaciones/"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]

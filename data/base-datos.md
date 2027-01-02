@@ -54,6 +54,7 @@ de En directo, añadir aquí lo publicado. Hora de Cuba: UTC-4 (America/Havana).
 - 2027-01-01 05:49: General (Congo, Panamá, Francia).
 - 2027-01-01 07:48: Cuba (Díaz-Canel diálogo; Trump tropas y orden de 1954).
 - 2027-01-01 21:21: En directo Cuba: pronóstico de 1.320 MW (UNE, Directorio Cubano); fe de erratas de Cubalex (112 sin confirmar). Las cinco pasadas se guardaron en data/pasadas/2027-01-01/ y se usaron para esta actualización; no hubo número nuevo del periódico.
-- 2027-01-01 21:21: En directo Cuba: Díaz-Canel «sin precondiciones» (X, 31 dic); WSJ sobre segunda ronda y opción de exilio (sin confirmar). Pendiente verificar: «Cuba rompió relaciones diplomáticas el lunes» (CiberCuba, no publicado).
+- 2027-01-01 21:21: En directo Cuba: Díaz-Canel «sin precondiciones» (X, 31 dic); WSJ sobre segunda ronda y opción de exilio (sin confirmar). Pendiente verificar: «Cuba rompió relaciones diplomáticas» (Prensa Libre/EFE, atribuido a Bruno Rodríguez el 28 dic; sin confirmar, no publicado como hecho).
 - 2027-01-01 23:03: En directo Cuba: FAA amplía restricción en el oriente hasta el 3 ene 19:00 UTC (KICZ A0001/27); EASA hasta el 4 ene. Sección Reflexiones, Martí, Lecturas y demás: revisadas, sin novedad verificada esta vez. Descartado: WSJ/CNN sobre tropas sin fuente abierta (CNN en Español no cargó).
+- 2027-01-02 01:04: En directo Cuba: pronóstico UNE 2 ene (déficit 1.400 MW; 14 h de cortes el 1). Ruptura de relaciones: Prensa Libre/EFE, sin confirmar. Revisión del resto de secciones: sin novedad verificada. Nota: Directorio Cubano escribe «2 de enero de 2026» en su página; es 2027.
 - 2027-01-01 (tarde): creación de esta base.
