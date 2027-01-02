@@ -875,5 +875,27 @@
     }
    }
   ]
+ },
+ {
+  "fecha": "2027-01-02",
+  "hora": "03:05",
+  "titulo": "Denuncia de detención de un ciudadano cubanoamericano en Mayabeque",
+  "puntos": [
+   {
+    "estado": "sin-confirmar",
+    "texto": "Periodistas cubanos denunciaron en redes la detención de un ciudadano cubanoamericano que llegó de EE. UU. el 25 de diciembre. Según la denuncia, fue detenido en San José de las Lajas (Mayabeque) tras criticar al Gobierno y colocar una bandera cubana de diez metros frente a su casa. Familiares dicen que seguiría detenido al menos hasta el 2 de enero. Ninguna autoridad cubana ha informado del caso.",
+    "fiab": {
+     "nivel": 2,
+     "origenes": 1,
+     "motivo": "Denuncia de dos periodistas en redes, sin comunicado oficial ni confirmación independiente. Se omite el nombre del detenido hasta tener confirmación.",
+     "medios": [
+      [
+       "Infobae",
+       "https://www.infobae.com/cuba/2027/01/02/la-dictadura-cubana-detuvo-a-un-cubanoamericano-tras-colocar-una-bandera-frente-a-su-casa/"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]
