@@ -723,5 +723,46 @@
     }
    }
   ]
+ },
+ {
+  "fecha": "2027-01-01",
+  "hora": "21:21",
+  "titulo": "Apagones: pronóstico de 1.320 MW para el 1 de enero",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "La UNE prevé hasta 1.320 MW de afectación en el horario pico del 1 de enero: demanda de 2.700 MW frente a 1.410 MW disponibles. La noche del 31 tuvo un pico de 855 MW a las 18:50 y 21 horas y 20 minutos de cortes.",
+    "fiab": {
+     "nivel": 5,
+     "origenes": 1,
+     "motivo": "Parte del Ministerio de Energía y Minas y la UNE, recogido por Directorio Cubano (publicado 09:33 hora de Cuba).",
+     "medios": [
+      [
+       "Directorio Cubano",
+       "https://www.directoriocubano.info/noticias/apagones-cuba-1-enero-2027-2027-01-01/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "sin-confirmar",
+    "texto": "Nota de corrección: el «112 hechos represivos» de Cubalex que publicamos antes no lo pude comprobar en esta revisión; las cifras que encontré de Cubalex son otras (62 eventos, 29 dic, Infobae; 38 incidentes, El Caribe). Se mantiene como sin confirmar hasta revisar el comunicado original.",
+    "fiab": {
+     "nivel": 2,
+     "origenes": 0,
+     "motivo": "Búsqueda de cifras de Cubalex; no se encontró el comunicado con 112.",
+     "medios": [
+      [
+       "Infobae",
+       "https://www.infobae.com/cuba/2026/12/29/cubalex-reporto-62-eventos-represivos-tras-la-operacion-de-estados-unidos-en-la-isla/"
+      ],
+      [
+       "El Caribe",
+       "https://www.elcaribe.com.do/panorama/internacionales/cubalex-denuncio-38-incidentes-represivos-en-cuba-tras-el-ataque-de-ee-uu-incluidas-detenciones-cercos-domiciliarios-y-despliegues-militares/"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]
