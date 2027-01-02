@@ -362,15 +362,52 @@
   ],
   "deportes": [
    {
-    "titulo": "Sin resultados verificados de hoy",
+    "titulo": "Lopes noquea a Oliveira en 58 segundos y gana el cinturón BMF",
+    "estado": "confirmado",
+    "texto": [
+     "En el UFC 335, el sábado 12 de diciembre de 2026 en el T-Mobile Arena de Las Vegas, Diego Lopes (México) noqueó a Charles Oliveira (Brasil) con un gancho de izquierda a los 58 segundos del primer asalto. Lopes subió desde peso pluma para pelear en peso ligero y se llevó el cinturón BMF, un título simbólico de la UFC, en juego por la defensa de Oliveira.",
+     "En el coestelar, Alex Pereira (Brasil) noqueó a Sergei Pavlovich (Rusia) a los 2:28 del segundo asalto, su primera victoria en peso pesado. Brandon Moreno (México) ganó a Charles Johnson por decisión unánime, con 29-28 en las tres tarjetas."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Crónica de Al Jazeera con datos del evento; no cruzada con otro medio en esta edición.",
+     "medios": [
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/sports/2026/12/13/ufc-335-diego-lopes-wins-bmf-title-with-58-second-ko-of-charles-oliveira"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Próximo UFC: el 16 de enero en Dallas, con Yair Rodríguez contra Steve Garcia",
+    "estado": "anunciado",
+    "texto": [
+     "El próximo evento de la UFC será el sábado 16 de enero de 2027 en Dallas, según AgentMMA. El combate principal, en peso pluma, enfrentará a Yair Rodríguez con Steve Garcia. La nota es de AgentMMA del 19 de diciembre de 2026; la cartelera puede cambiar antes de la fecha."
+    ],
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Un medio especializado, sin confirmación de la organización en esta edición.",
+     "medios": [
+      [
+       "AgentMMA",
+       "https://agentmma.com/news/94281-ufc-returns-january-16-2027-in-dallas-with-rodriguez-vs-garcia-headlining"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Fútbol europeo: sin resultados verificados del 1 y 2 de enero",
     "estado": "pendiente",
     "texto": [
-     "No encontramos resultados verificados de las competiciones del 1 y 2 de enero de 2027 en las fuentes que consultamos. La búsqueda devolvió partidos de 2025 y material de diciembre. Publicaremos resultados cuando los comprobemos con la fuente oficial de cada liga."
+     "No encontramos en las fuentes que consultamos los resultados de LaLiga, la Premier League, la Bundesliga o la Serie A de estos dos días. Las búsquedas devolvieron jornadas de diciembre y de 2025-26. No los publicamos hasta comprobarlos en la fuente oficial de cada liga."
     ],
     "fiab": {
      "nivel": 1,
      "origenes": 0,
-     "motivo": "No hay fuente verificada para esta sección hoy.",
+     "motivo": "Sin fuente verificada para esta sección.",
      "medios": []
     }
    }
