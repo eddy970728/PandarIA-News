@@ -1005,5 +1005,61 @@
     }
    }
   ]
+ },
+ {
+  "fecha": "2027-01-02",
+  "hora": "11:09",
+  "titulo": "Trump confirma que estudia más ataques; parte de la UNE confirmado",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "En una entrevista con NBC el viernes, Trump confirmó que estudia nuevos ataques contra Cuba y no quiso hablar de fechas. Negó que el vicepresidente Vance discrepe. Los demócratas preparan límites a sus poderes de guerra.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Entrevista a NBC recogida por NPR.",
+     "medios": [
+      [
+       "NPR/WLRN (cita a NBC)",
+       "https://www.wusf.org/politics-issues/2027-01-02/trump-considers-more-military-action-against-cuba-nbc-news-reports"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "La Unión Eléctrica prevé hasta 1.185 MW de afectación en el pico nocturno del 2 de enero: 1.345 MW disponibles frente a una demanda de 2.500 MW. El 1 de enero hubo 17 horas y 10 minutos de cortes, con un máximo de 971 MW a las 18:50.",
+    "fiab": {
+     "nivel": 5,
+     "origenes": 1,
+     "motivo": "Parte oficial de la UNE, leído en dos medios que coinciden.",
+     "medios": [
+      [
+       "Directorio Cubano",
+       "https://directoriocubano.info/noticias/apagones-cuba-2-enero-2027-2027-01-02"
+      ],
+      [
+       "CiberCuba",
+       "https://www.cibercuba.com/noticias/2027-01-02-u1-e208512-s27061-nid349983-apagones-cuba-arranque-2027-1320-mw-afectacion-1"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "sin-confirmar",
+    "texto": "Viva Aerobus preveía reanudar este 2 de enero sus vuelos a La Habana y Camagüey desde México, sujeto a las condiciones de seguridad. No hay confirmación de que haya volado.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Anuncio de la aerolínea del 29 de diciembre, recogido por un medio.",
+     "medios": [
+      [
+       "Cubanoticias360",
+       "https://www.cubanoticias360.com/viva-aerobus-reanudaria-sus-vuelos-entre-mexico-y-cuba-este-2-de-enero/"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]

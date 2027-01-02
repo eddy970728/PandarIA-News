@@ -19,3 +19,6 @@ Pendiente:
 
 ## Actualización 09:09 hora de Cuba
 - WSJ vía Moncloa (segundo ataque, sin confirmar). Raúl Castro vía Around Prague.
+
+## Actualización 11:09 hora de Cuba
+- NBC vía NPR/WLRN: Trump estudia más ataques.

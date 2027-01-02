@@ -19,3 +19,6 @@ Pendiente:
 
 ## Actualización 09:09 hora de Cuba
 - Cubadebate 2 ene: solo título (1.185 MW); no se pudo abrir.
+
+## Actualización 11:09 hora de Cuba
+- Cubadebate no se pudo abrir; cifra confirmada por dos medios que citan el parte.

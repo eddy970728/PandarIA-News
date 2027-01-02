@@ -624,5 +624,42 @@
     }
    }
   ]
+ },
+ {
+  "fecha": "2027-01-02",
+  "hora": "11:09",
+  "titulo": "Irán asegura que Jameneí está vivo; la guerra alcanza el Golfo",
+  "puntos": [
+   {
+    "estado": "sin-confirmar",
+    "texto": "El jefe de la Guardia Revolucionaria, Ahmad Vahidi, y el canciller Araghchi dicen que Mojtaba Jameneí está vivo. No se ha difundido ninguna imagen ni audio suyo; Israel dice que es pronto para saber el resultado del ataque.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Afirmación de una de las partes sin prueba publicada.",
+     "medios": [
+      [
+       "HNGN",
+       "https://www.hngn.com/articles/274292/20270102/iran-says-mojtaba-khamenei-alive-war-spreads-across-gulf.htm"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "La Guardia Revolucionaria prohibió a los petroleros salir de las terminales del Golfo y QatarEnergy suspendió trabajos en Ras Laffan y Mesaieed.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Recogido por un medio; situación en desarrollo.",
+     "medios": [
+      [
+       "HNGN",
+       "https://www.hngn.com/articles/274292/20270102/iran-says-mojtaba-khamenei-alive-war-spreads-across-gulf.htm"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]

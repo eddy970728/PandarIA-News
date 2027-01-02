@@ -18,3 +18,6 @@ Pendiente (no verificado aquí):
 
 ## Actualización 09:09 hora de Cuba
 - Irán: balances de CBS.
+
+## Actualización 11:09 hora de Cuba
+- Irán: Vahidi y Araghchi niegan muerte de Jameneí (HNGN).

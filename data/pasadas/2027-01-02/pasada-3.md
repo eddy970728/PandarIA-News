@@ -21,3 +21,6 @@ Pendiente:
 
 ## Actualización 09:09 hora de Cuba
 - Directorio ?p=129939 y Cubanet 'apagones 2 de enero' son de 2026: error propio, corregido.
+
+## Actualización 11:09 hora de Cuba
+- CiberCuba y Directorio (2027, fecha comprobada): UNE 1.185 MW.

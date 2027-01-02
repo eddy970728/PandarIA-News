@@ -3,24 +3,24 @@
  "numero": 3,
  "portada": [
   {
-   "titulo": "Apagones: se prevé un déficit de 1.185 MW este 2 de enero",
-   "estado": "sin-confirmar",
+   "titulo": "Apagones: se prevén hasta 1.185 MW de afectación este 2 de enero",
+   "estado": "confirmado",
    "texto": [
-    "Para el pico nocturno del 2 de enero se prevé un déficit de 1.185 MW, según el título de la nota de Cubadebate sobre el parte de la Unión Eléctrica. No pudimos abrir la nota completa.",
-    "Corrección: la cifra de 1.400 MW y el 48 % del territorio que publicamos antes eran del 2 de enero de 2026, no de este año."
+    "La Unión Eléctrica prevé hasta 1.185 MW de afectación en el pico nocturno del 2 de enero: 1.345 MW disponibles frente a una demanda de 2.500 MW. El 1 de enero hubo 17 horas y 10 minutos de cortes, con un máximo de 971 MW a las 18:50.",
+    "Corrección: la cifra de 1.400 MW que publicamos antes era del 2 de enero de 2026."
    ],
    "fiab": {
-    "nivel": 3,
+    "nivel": 5,
     "origenes": 1,
-    "motivo": "Los títulos de Cubadebate y Directorio Cubano dan la cifra, pero no pudimos abrir las notas.",
+    "motivo": "Parte oficial de la UNE, leído en dos medios que coinciden.",
     "medios": [
      [
-      "Cubadebate (solo el título)",
-      "http://www.cubadebate.cu/noticias/2027/01/02/une-tras-otra-madrugada-sin-afectaciones-se-preve-un-deficit-de-1-185-mw-para-el-pico-nocturno/"
+      "Directorio Cubano",
+      "https://directoriocubano.info/noticias/apagones-cuba-2-enero-2027-2027-01-02"
      ],
      [
-      "Directorio Cubano (solo el título)",
-      "https://www.directoriocubano.info/noticias/apagones-cuba-2-enero-2027-2027-01-02/"
+      "CiberCuba",
+      "https://www.cibercuba.com/noticias/2027-01-02-u1-e208512-s27061-nid349983-apagones-cuba-arranque-2027-1320-mw-afectacion-1"
      ]
     ]
    }
@@ -84,24 +84,24 @@
  "secciones": {
   "cuba": [
    {
-    "titulo": "Apagones: se prevé un déficit de 1.185 MW este 2 de enero",
-    "estado": "sin-confirmar",
+    "titulo": "Apagones: se prevén hasta 1.185 MW de afectación este 2 de enero",
+    "estado": "confirmado",
     "texto": [
-     "Para el pico nocturno del 2 de enero se prevé un déficit de 1.185 MW, según el título de la nota de Cubadebate sobre el parte de la Unión Eléctrica. No pudimos abrir la nota completa.",
-     "Corrección: la cifra de 1.400 MW y el 48 % del territorio que publicamos antes eran del 2 de enero de 2026, no de este año."
+     "La Unión Eléctrica prevé hasta 1.185 MW de afectación en el pico nocturno del 2 de enero: 1.345 MW disponibles frente a una demanda de 2.500 MW. El 1 de enero hubo 17 horas y 10 minutos de cortes, con un máximo de 971 MW a las 18:50.",
+     "Corrección: la cifra de 1.400 MW que publicamos antes era del 2 de enero de 2026."
     ],
     "fiab": {
-     "nivel": 3,
+     "nivel": 5,
      "origenes": 1,
-     "motivo": "Los títulos de Cubadebate y Directorio Cubano dan la cifra, pero no pudimos abrir las notas.",
+     "motivo": "Parte oficial de la UNE, leído en dos medios que coinciden.",
      "medios": [
       [
-       "Cubadebate (solo el título)",
-       "http://www.cubadebate.cu/noticias/2027/01/02/une-tras-otra-madrugada-sin-afectaciones-se-preve-un-deficit-de-1-185-mw-para-el-pico-nocturno/"
+       "Directorio Cubano",
+       "https://directoriocubano.info/noticias/apagones-cuba-2-enero-2027-2027-01-02"
       ],
       [
-       "Directorio Cubano (solo el título)",
-       "https://www.directoriocubano.info/noticias/apagones-cuba-2-enero-2027-2027-01-02/"
+       "CiberCuba",
+       "https://www.cibercuba.com/noticias/2027-01-02-u1-e208512-s27061-nid349983-apagones-cuba-arranque-2027-1320-mw-afectacion-1"
       ]
      ]
     }

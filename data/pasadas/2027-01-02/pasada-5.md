@@ -22,3 +22,6 @@
 
 ## Actualización 09:09 hora de Cuba
 - Regla: comprobar el AÑO de cada nota antes de usarla; Directorio y Cubanet repiten titulares 'este 2 de enero' de 2026.
+
+## Actualización 11:09 hora de Cuba
+- Viva Aerobus: previsto, sin confirmar que volara.
