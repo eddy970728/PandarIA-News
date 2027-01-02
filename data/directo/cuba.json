@@ -801,5 +801,42 @@
     }
    }
   ]
+ },
+ {
+  "fecha": "2027-01-01",
+  "hora": "23:03",
+  "titulo": "La FAA amplía la restricción de vuelos sobre el oriente de Cuba hasta el 3 de enero",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "La FAA de EE. UU. emitió un aviso (KICZ A0001/27) que restringe los vuelos de operadores estadounidenses sobre la mitad oriental de Cuba, incluido el aeropuerto de Santiago (Antonio Maceo), a todas las altitudes. No incluye La Habana. Vence el 3 de enero a las 19:00 UTC (14:00 hora de Cuba). Motivo declarado: riesgos de seguridad por la actividad militar.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Aviso oficial de la FAA, recogido por Directorio Cubano. Hay una inconsistencia de horas en la nota que conviene cotejar con el aviso original.",
+     "medios": [
+      [
+       "Directorio Cubano",
+       "https://www.directoriocubano.info/aeropuertos-de-cuba/restriccion-vuelos-oriente-cuba-3-enero/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Nota: la EASA (Unión Europea) mantiene su aviso para todas las altitudes en la región de información de vuelo de La Habana hasta el 4 de enero. Es un aviso aparte del de la FAA.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Misma fuente, sin verificar con el boletín original de la EASA.",
+     "medios": [
+      [
+       "Directorio Cubano",
+       "https://www.directoriocubano.info/aeropuertos-de-cuba/restriccion-vuelos-oriente-cuba-3-enero/"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]
