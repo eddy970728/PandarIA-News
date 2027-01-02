@@ -1,6 +1,7 @@
 # Pasada 2: medios internacionales (2 ene 2027, hora de Cuba)
-- Díaz-Canel, en X: dispuesto a hablar con EE. UU. «sin precondiciones y en igualdad». Infobae. Fiab. 4.
-- Fernández de Cossío: una negociación excluiría la organización política interna. Infobae. Fiab. 3 (un solo medio).
-- WSJ (vía CiberCuba): posible segunda ronda y opción de exilio para altos funcionarios, por fuentes anónimas. Sin confirmar, fiab. 3.
-- Ruptura de relaciones: Prensa Libre/EFE lo atribuye a Bruno Rodríguez el 28 dic. No hay comunicado cubano localizado. Sin confirmar, fiab. 3.
-- Inflación del Plan 2027: discrepancia entre «cercana al 18 %» (Prensa Latina) y «más de 34 %» (Forbes España, 28 dic). Sin publicar hasta cotejar.
+Verificado:
+- Díaz-Canel: Cuba dispuesta a dialogar con EE. UU. pero sin renunciar al socialismo (El Heraldo, 26 dic 2026; Swissinfo; La FM). Fiab. 4 (varios orígenes). La fecha exacta de la frase «sin precondiciones» no quedó confirmada: citar como declaración de finales de diciembre.
+- Ruptura de relaciones diplomáticas: aparece en un titular de Cubanet («tres días después de romper relaciones diplomáticas»), pero no hay comunicado cubano localizado. Sin confirmar, fiab. 3. No publicar como hecho.
+Pendiente:
+- Informe de WSJ sobre segunda ronda y exilio de altos funcionarios: no encontrado. No publicar.
+- Inflación del Plan 2027: la cifra de 18 % y la de 34 % no se han cotejado con el documento oficial. No publicar.
