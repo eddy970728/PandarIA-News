@@ -1,6 +1,10 @@
 {
  "ediciones": [
   {
+   "fecha": "2027-01-02",
+   "numero": 3
+  },
+  {
    "fecha": "2027-01-01",
    "numero": 2
   },

@@ -6,3 +6,9 @@ Pendiente (no verificado aquí):
 
 ## Actualización 09:05 UTC (05:05 hora de Cuba, 2 ene)
 - Sin novedad verificada de agencias internacionales en esta ventana. Búsquedas de «Cuba 2 de enero 2027» devolvieron sobre todo material del 31 de diciembre.
+
+## Pasada completa 06:14 hora de Montevideo (2 ene 2027)
+- Congo: tregua humanitaria de un mes en Kivu Norte y Sur (AP, 31 dic). Fiab. 4 (ya publicada).
+- Apagones del 2 de enero: la UNE prevé déficit de 1.400 MW (pico nocturno), hasta 1.430 MW. Disponibilidad 1.550 MW frente a demanda 2.950 MW. Fuente: parte oficial UNE, citado por Directorio Cubano y Cubanet. Fiab. 5.
+- Afectación: apagones simultáneos en cerca del 48 % del territorio (UNE según Cubanet). Fiab. 5.
+- Sin fuente de agencia internacional sobre una declaración de Trump del 1 de enero: búsqueda sin resultado. No publicar.

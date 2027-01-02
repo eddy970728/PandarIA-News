@@ -8,3 +8,8 @@ Pendiente:
 ## Actualización 09:05 UTC (05:05 hora de Cuba, 2 ene)
 - Anuncio de ayudas sociales y pagos a trabajadores (Marrero, Asamblea Nacional): del 18 de diciembre de 2026, no es nuevo. Fuente: Directorio Cubano (fiab. 4 para la cifra anunciada). No publicar como novedad.
 - Sin novedad oficial verificada del 2 de enero en esta ventana.
+
+## Pasada completa 06:14 hora de Montevideo (2 ene 2027)
+- Gobierno: el Plan 2027 prevé producción de alimentos insuficiente para la demanda (Forbes España; Diario Estrategia). Fiab. 4.
+- Gobierno: aumento de ayudas sociales y pagos a trabajadores de salud y educación desde 2027 (Directorio Cubano, 18 dic 2026; anuncio del primer ministro Marrero en la Asamblea). Fiab. 4. No es noticia del 2 de enero.
+- Medios oficiales: no se encontró comunicado oficial del 2 de enero.

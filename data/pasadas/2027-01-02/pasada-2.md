@@ -9,3 +9,7 @@ Pendiente:
 ## Actualización 09:05 UTC (05:05 hora de Cuba, 2 ene)
 - Díaz-Canel, mensaje de fin de año en X (31 dic, 14:02 hora de Cuba según EFE): «que no se rinde, que no se vende». No nombra a EE. UU. ni menciona negociación. Fuente primaria: cuenta oficial; EFE la cita. Fiab. 4.
 - Sin novedad verificada de medios internacionales sobre EE. UU. y Cuba en esta ventana.
+
+## Pasada completa 06:14 hora de Montevideo (2 ene 2027)
+- Díaz-Canel, X, 31 dic, 14:02 hora de Cuba (EFE): «que no se rinde, que no se vende»; no nombra a EE. UU. Fiab. 4.
+- EE. UU., Casa Blanca: hechos de enero de 2026 (declaración de emergencia sobre Cuba). No es nuevo; se usa solo como contexto con fecha.

@@ -1,0 +1,570 @@
+{
+ "fecha": "2027-01-02",
+ "numero": 3,
+ "portada": [
+  {
+   "titulo": "Déficit de 1.400 MW y apagones en cerca del 48 % del territorio",
+   "estado": "confirmado",
+   "texto": [
+    "La Unión Eléctrica prevé para el pico de la noche del 2 de enero una disponibilidad de 1.550 MW frente a una demanda de 2.950 MW, es decir, un déficit de 1.400 MW. Puede llegar a 1.430 MW si se mantienen las condiciones.",
+    "La jornada anterior dejó cortes de más de catorce horas en algunas zonas y un máximo de 1.506 MW de déficit a las 18:30. El parte oficial atribuye parte del problema a averías y a la falta de combustible: 79 centrales de generación distribuida fuera de servicio por falta de combustible, con 753 MW indisponibles."
+   ],
+   "fiab": {
+    "nivel": 5,
+    "origenes": 2,
+    "motivo": "Parte oficial de la UNE, citado por dos medios de Cuba (Directorio Cubano y Cubanet).",
+    "medios": [
+     [
+      "Directorio Cubano",
+      "https://www.directoriocubano.info/?p=129939"
+     ],
+     [
+      "Cubanet",
+      "https://www.cubanet.org/cuba-vuelve-a-la-oscuridad-apagones-afectaran-a-casi-la-mitad-del-pais-este-2-de-enero/"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Seis exiliados detenidos tras la operación de EE. UU. en La Habana",
+   "estado": "confirmado",
+   "texto": [
+    "Según familiares citados por Infobae, seis exiliados cubanos fueron detenidos, uno con ciudadanía estadounidense. Al menos uno, Amijail Sánchez González, fue sacado de su celda en el Combinado del Este y su paradero es desconocido.",
+    "El gobierno cubano no ha hecho una declaración pública sobre los traslados ni sobre las desapariciones. No respondió a las solicitudes consulares del Departamento de Estado."
+   ],
+   "fiab": {
+    "nivel": 4,
+    "origenes": 1,
+    "motivo": "Denuncia de familiares recogida por un medio identificado; sin respuesta oficial.",
+    "medios": [
+     [
+      "Infobae",
+      "https://infobae.com/cuba/2026/12/29/familiares-de-detenidos-cubanos-denunciaron-traslados-y-desapariciones-tras-el-operativo-de-estados-unidos-en-la-habana"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Díaz-Canel despide 2026 y saluda 2027 sin mencionar a Estados Unidos",
+   "estado": "confirmado",
+   "texto": [
+    "En un mensaje en su cuenta de X, publicado el 31 de diciembre, el presidente escribió del «digno y mil veces heroico pueblo de Cuba, que no se rinde, que no se vende», y felicitó el año 2027. El mensaje no nombra a Estados Unidos ni habla de negociación; alude al «cerco» de forma indirecta."
+   ],
+   "fiab": {
+    "nivel": 4,
+    "origenes": 1,
+    "motivo": "Mensaje de la cuenta oficial, citado por EFE.",
+    "medios": [
+     [
+      "Swissinfo (EFE)",
+      "https://www.swissinfo.ch/spa/d%c3%adaz-canel-felicita-2027-al-%22heroico-pueblo-de-cuba%22-que-%22no-se-rinde%2c-no-se-vende%22/92619376"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Tregua de un mes en el Congo para frenar el ébola",
+   "estado": "confirmado",
+   "texto": [
+    "República Democrática del Congo: el gobierno y una alianza rebelde acordaron el 31 una pausa de un mes, renovable, en zonas de Kivu del Norte y Kivu del Sur, para frenar el ébola. No incluye Ituri, la provincia más golpeada."
+   ],
+   "fiab": {
+    "nivel": 4,
+    "origenes": 1,
+    "motivo": "Comunicado conjunto, leído en un despacho de agencia.",
+    "medios": [
+     [
+      "AP en ClickOnDetroit",
+      "https://www.clickondetroit.com/news/world/2026/12/31/congo-and-rebel-groups-agree-to-one-month-ceasefire-for-delivery-of-humanitarian-aid/"
+     ]
+    ]
+   }
+  }
+ ],
+ "secciones": {
+  "cuba": [
+   {
+    "titulo": "Déficit de 1.400 MW y apagones en cerca del 48 % del territorio",
+    "estado": "confirmado",
+    "texto": [
+     "La Unión Eléctrica prevé para el pico de la noche del 2 de enero una disponibilidad de 1.550 MW frente a una demanda de 2.950 MW, es decir, un déficit de 1.400 MW. Puede llegar a 1.430 MW si se mantienen las condiciones.",
+     "La jornada anterior dejó cortes de más de catorce horas en algunas zonas y un máximo de 1.506 MW de déficit a las 18:30. El parte oficial atribuye parte del problema a averías y a la falta de combustible: 79 centrales de generación distribuida fuera de servicio por falta de combustible, con 753 MW indisponibles."
+    ],
+    "fiab": {
+     "nivel": 5,
+     "origenes": 2,
+     "motivo": "Parte oficial de la UNE, citado por dos medios de Cuba (Directorio Cubano y Cubanet).",
+     "medios": [
+      [
+       "Directorio Cubano",
+       "https://www.directoriocubano.info/?p=129939"
+      ],
+      [
+       "Cubanet",
+       "https://www.cubanet.org/cuba-vuelve-a-la-oscuridad-apagones-afectaran-a-casi-la-mitad-del-pais-este-2-de-enero/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Seis exiliados detenidos tras la operación de EE. UU. en La Habana",
+    "estado": "confirmado",
+    "texto": [
+     "Según familiares citados por Infobae, seis exiliados cubanos fueron detenidos, uno con ciudadanía estadounidense. Al menos uno, Amijail Sánchez González, fue sacado de su celda en el Combinado del Este y su paradero es desconocido.",
+     "El gobierno cubano no ha hecho una declaración pública sobre los traslados ni sobre las desapariciones. No respondió a las solicitudes consulares del Departamento de Estado."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Denuncia de familiares recogida por un medio identificado; sin respuesta oficial.",
+     "medios": [
+      [
+       "Infobae",
+       "https://infobae.com/cuba/2026/12/29/familiares-de-detenidos-cubanos-denunciaron-traslados-y-desapariciones-tras-el-operativo-de-estados-unidos-en-la-habana"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Cuesta Morúa, detenido y luego en arresto domiciliario",
+    "estado": "confirmado",
+    "texto": [
+     "El opositor Manuel Cuesta Morúa fue detenido el 28 de diciembre tras la acción militar de Estados Unidos en La Habana. Según El Nuevo Día, el régimen lo liberó después y lo puso en arresto domiciliario."
+    ],
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "La detención y la liberación vienen de la cobertura de medios identificados; la liberación la recoge un solo medio.",
+     "medios": [
+      [
+       "Infobae (detención)",
+       "https://www.infobae.com/cuba/2026/12/28/la-dictadura-cubana-detuvo-al-opositor-manuel-cuesta-morua-despues-del-operativo-de-eeuu-en-la-habana/"
+      ],
+      [
+       "El Nuevo Día (liberación, arresto domiciliario)",
+       "https://www.elnuevodia.com/noticias/mundo/notas/cuba-libera-a-opositor-que-fue-detenido-tras-ataque-estadounidense-y-lo-pone-en-arresto-domiciliario/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Díaz-Canel despide 2026 y saluda 2027 sin mencionar a Estados Unidos",
+    "estado": "confirmado",
+    "texto": [
+     "En un mensaje en su cuenta de X, publicado el 31 de diciembre, el presidente escribió del «digno y mil veces heroico pueblo de Cuba, que no se rinde, que no se vende», y felicitó el año 2027. El mensaje no nombra a Estados Unidos ni habla de negociación; alude al «cerco» de forma indirecta."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Mensaje de la cuenta oficial, citado por EFE.",
+     "medios": [
+      [
+       "Swissinfo (EFE)",
+       "https://www.swissinfo.ch/spa/d%c3%adaz-canel-felicita-2027-al-%22heroico-pueblo-de-cuba%22-que-%22no-se-rinde%2c-no-se-vende%22/92619376"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Denuncia de detención de un cubanoamericano en Mayabeque",
+    "estado": "sin-confirmado",
+    "texto": [
+     "Periodistas cubanos denunciaron en redes la detención de un ciudadano cubanoamericano en San José de las Lajas, tras colocar una bandera de diez metros frente a su casa. Ninguna autoridad cubana ha informado del caso. No publicamos su nombre."
+    ],
+    "fiab": {
+     "nivel": 2,
+     "origenes": 1,
+     "motivo": "Denuncia en redes, sin confirmación de un medio independiente ni de fuente oficial.",
+     "medios": [
+      [
+       "Infobae",
+       "https://www.infobae.com/cuba/2026/12/28/la-dictadura-cubana-detuvo-al-opositor-manuel-cuesta-morua-despues-del-operativo-de-eeuu-en-la-habana/"
+      ]
+     ]
+    }
+   }
+  ],
+  "internacional": [
+   {
+    "titulo": "Tregua de un mes en el Congo para frenar el ébola",
+    "estado": "confirmado",
+    "texto": [
+     "República Democrática del Congo: el gobierno y una alianza rebelde acordaron el 31 una pausa de un mes, renovable, en zonas de Kivu del Norte y Kivu del Sur, para frenar el ébola. No incluye Ituri, la provincia más golpeada."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Comunicado conjunto, leído en un despacho de agencia.",
+     "medios": [
+      [
+       "AP en ClickOnDetroit",
+       "https://www.clickondetroit.com/news/world/2026/12/31/congo-and-rebel-groups-agree-to-one-month-ceasefire-for-delivery-of-humanitarian-aid/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Martinelli condenado a diez años",
+    "estado": "confirmado",
+    "texto": [
+     "Panamá: el expresidente Ricardo Martinelli fue condenado esta semana a 10 años de prisión por lavar sobornos de Odebrecht. No irá a la cárcel por ahora: está asilado en Colombia."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Sentencia judicial recogida por una agencia.",
+     "medios": [
+      [
+       "AP en ABC News",
+       "https://abcnews.com/Business/wireStory/panamas-president-martinelli-sentenced-10-years-prison-odebrecht-139273590"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Explosión en Montataire, Francia: veinte heridos",
+    "estado": "confirmado",
+    "texto": [
+     "Francia: una explosión al encender una hoguera de fin de año en Montataire, al norte de París, dejó al menos 20 heridos, seis de ellos graves. La causa no estaba clara."
+    ],
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Un medio que cita a otro (n-tv) y a la prefectura.",
+     "medios": [
+      [
+       "Dukagjini",
+       "https://www.dukagjini.com/en/2027/1/blast-bonfire-lit-france-injures-20/"
+      ]
+     ]
+    }
+   }
+  ],
+  "economia": [
+   {
+    "titulo": "Presupuesto 2027 aprobado con déficit y límites al gasto",
+    "estado": "confirmado",
+    "texto": [
+     "La Asamblea Nacional aprobó el presupuesto de 2027 con déficit y límites al gasto estatal, según Infobae (18 de diciembre de 2026)."
+    ],
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Un medio identificado; la cifra de inflación de la misma semana está sin resolver y no se publica aquí.",
+     "medios": [
+      [
+       "Infobae",
+       "https://infobae.com/cuba/2026/12/18/la-dictadura-cubana-aprueba-el-presupuesto-de-2027-con-deficit-y-limites-al-gasto-estatal"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Alimentos en 2027: la producción no cubrirá la demanda interna",
+    "estado": "confirmado",
+    "texto": [
+     "El Gobierno admite que la producción de alimentos en 2027 será insuficiente para colmar la demanda interna, según Forbes España (agencia EP), que cita el plan económico."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Admisión del Gobierno en su plan, recogida por un medio identificado.",
+     "medios": [
+      [
+       "Forbes España",
+       "https://forbes.es/ultima-hora/1097567/cuba-admite-que-la-produccion-de-alimentos-en-2027-sera-insuficiente-para-colmar-la-demanda-interna/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Ayudas sociales y pagos a trabajadores desde 2027",
+    "estado": "confirmado",
+    "texto": [
+     "Anuncio del primer ministro Manuel Marrero ante la Asamblea (recogido el 18 de diciembre de 2026): la prestación mensual por persona sube de 1.543 a 4.000 pesos cubanos; según la composición del núcleo familiar puede llegar a 15.200 pesos, frente al máximo anterior de 5.875. Más de 60.820 trabajadores de salud y educación empezarán a cobrar por años de servicio desde 2027.",
+     "Anuncio de diciembre, no de hoy; el salario mínimo se revisará en el primer semestre."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Intervención pública del primer ministro, recogida por Directorio Cubano.",
+     "medios": [
+      [
+       "Directorio Cubano",
+       "https://www.directoriocubano.info/cuba/cuba-anuncia-aumento-de-las-ayudas-sociales-y-nuevos-pagos-a-trabajadores-en-2027/"
+      ]
+     ]
+    }
+   }
+  ],
+  "tecnologia": [
+   {
+    "titulo": "Contexto: Apple usará Gemini de Google para nuevas funciones de Siri",
+    "estado": "contexto",
+    "texto": [
+     "Apple y Google anunciaron en enero de 2026 un acuerdo para usar el modelo Gemini en las nuevas funciones de Siri. No es una noticia de hoy; la incluimos porque sigue siendo la referencia de la tecnología de consumo de este año."
+    ],
+    "fiab": {
+     "nivel": 5,
+     "origenes": 2,
+     "motivo": "Comunicado conjunto de Google y Apple, y cobertura de CNN en Español.",
+     "medios": [
+      [
+       "Comunicado conjunto Google y Apple",
+       "https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/"
+      ],
+      [
+       "CNN en Español",
+       "https://cnnespanol.cnn.com/2026/01/12/ciencia/apple-usara-google-gemini-siri-ia-trax"
+      ]
+     ]
+    }
+   }
+  ],
+  "cultura": [
+   {
+    "titulo": "Jazz Plaza 2027: del 24 al 31 de enero, con apertura en Santa Clara",
+    "estado": "confirmado",
+    "texto": [
+     "El Festival Internacional Jazz Plaza, edición 42, se celebrará del 24 al 31 de enero de 2027. La apertura será en el parque Vidal de Santa Clara, tercer año consecutivo de esa ciudad como sede; habrá también eventos en La Habana, Matanzas, Camagüey, Holguín y Santiago de Cuba, y una sede en Ciudad de México.",
+     "La dirección artística general es de Roberto Fonseca, y el eje de la edición es la danza, junto con música, artes plásticas y enseñanza artística."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Nota de Directorio Cubano con datos del festival.",
+     "medios": [
+      [
+       "Directorio Cubano",
+       "https://www.directoriocubano.info/noticias/cultura/jazz-plaza-2027-santa-clara/"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Exposición de Mario Fabelo en Santa Clara, homenaje a Martí",
+    "estado": "confirmado",
+    "texto": [
+     "Dentro del festival se presenta en el Museo de Artes Decorativas de Santa Clara «Esto es luz y del sol no se sale», de Mario Fabelo, un homenaje a José Martí por el aniversario 174 de su natalicio."
+    ],
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Misma nota de Directorio Cubano.",
+     "medios": [
+      [
+       "Directorio Cubano",
+       "https://www.directoriocubano.info/noticias/cultura/jazz-plaza-2027-santa-clara/"
+      ]
+     ]
+    }
+   }
+  ],
+  "deportes": [
+   {
+    "titulo": "Sin resultados verificados de hoy",
+    "estado": "pendiente",
+    "texto": [
+     "No encontramos resultados verificados de las competiciones del 1 y 2 de enero de 2027 en las fuentes que consultamos. La búsqueda devolvió partidos de 2025 y material de diciembre. Publicaremos resultados cuando los comprobemos con la fuente oficial de cada liga."
+    ],
+    "fiab": {
+     "nivel": 1,
+     "origenes": 0,
+     "motivo": "No hay fuente verificada para esta sección hoy.",
+     "medios": []
+    }
+   }
+  ],
+  "curiosidades": [
+   {
+    "titulo": "Un 2 de enero: Granada se rinde a los Reyes Católicos",
+    "estado": "curiosidad",
+    "texto": [
+     "El 2 de enero de 1492 el Reino nazarí de Granada se rindió a los Reyes Católicos, con lo que terminó la Reconquista."
+    ],
+    "fuentes": [
+     [
+      "Wikipedia, «2 de enero»",
+      "https://es.wikipedia.org/wiki/2_de_enero"
+     ]
+    ]
+   },
+   {
+    "titulo": "La temperatura más alta de Oceanía, en Australia",
+    "estado": "curiosidad",
+    "texto": [
+     "El 2 de enero de 1960 se registraron en Oodnadatta, Australia, 50,7 °C: la temperatura más alta de ese país y de Oceanía, según el registro de esa fecha."
+    ],
+    "fuentes": [
+     [
+      "Wikipedia, «2 de enero»",
+      "https://es.wikipedia.org/wiki/2_de_enero"
+     ]
+    ]
+   }
+  ],
+  "humor": [
+   {
+    "titulo": "Consejo de ahorro",
+    "estado": "satira",
+    "texto": [
+     "Apague el televisor a las 22:30. Así el apagón no se entera de que usted lo estaba esperando."
+    ]
+   },
+   {
+    "titulo": "Pronóstico oficial",
+    "estado": "satira",
+    "texto": [
+     "La nevera dice que el déficit de la noche «se mantiene». Es la primera vez en el año que está de acuerdo con la UNE."
+    ]
+   },
+   {
+    "titulo": "Propósito de año nuevo",
+    "estado": "satira",
+    "texto": [
+     "Este año me propongo leer un periódico completo antes de que se vaya la luz."
+    ]
+   }
+  ]
+ },
+ "lecturas": [
+  {
+   "id": "semana-del-ataque",
+   "titulo": "Del ataque al Año Nuevo: la semana, día por día",
+   "tipo": "Guía",
+   "minutos": 3,
+   "fuentes": [
+    [
+     "eldiario.es: el ataque",
+     "https://www.eldiario.es/internacional/ataque-eeuu-cuba-directo-trump-amenaza-nuevas-agresiones-si-hay-respuesta-habana_133_13761118.html"
+    ],
+    [
+     "AP en WSLS (en inglés)",
+     "https://www.wsls.com/news/world/2026/12/31/cuban-military-increases-havana-presence-days-after-trump-ordered-strikes/"
+    ],
+    [
+     "Infobae: recuento de Cubalex",
+     "https://www.infobae.com/cuba/2027/01/01/cubalex-elevo-a-112-la-cifra-de-eventos-represivos-tras-el-operativo-de-estados-unidos-en-la-habana/"
+    ],
+    [
+     "Maldita.es: bulos sobre el ataque",
+     "https://maldita.es/desinfo/20261231/bulos-desinformaciones-ataque-eeuu-cuba-2026/"
+    ]
+   ]
+  }
+ ],
+ "crucigrama": {
+  "filas": 8,
+  "columnas": 8,
+  "palabras": [
+   {
+    "r": "CUBA",
+    "f": 0,
+    "c": 0,
+    "d": "h",
+    "pista": "Isla más grande de las Antillas",
+    "n": 1
+   },
+   {
+    "r": "CAYO",
+    "f": 0,
+    "c": 0,
+    "d": "v",
+    "pista": "Islote bajo, en el mar",
+    "n": 1
+   },
+   {
+    "r": "BAHIA",
+    "f": 0,
+    "c": 2,
+    "d": "v",
+    "pista": "Entrada de mar que forma un puerto",
+    "n": 2
+   },
+   {
+    "r": "ARENA",
+    "f": 4,
+    "c": 2,
+    "d": "h",
+    "pista": "Lo que hay en la playa",
+    "n": 3
+   }
+  ]
+ },
+ "reflexiones": [
+  {
+   "id": "2027-01-02-1",
+   "titulo": "Apagones: no empezaron con el bloqueo petrolero",
+   "bajada": "Un déficit de 1.400 MW, una dependencia que viene de lejos y una explicación que solo cuenta una parte.",
+   "palabras": 1048,
+   "minutos": 5,
+   "fuentes": [
+    [
+     "Universidad de Navarra",
+     "https://www.unav.edu/web/global-affairs/apagones-en-cuba-una-crisis-cada-vez-mas-oscura"
+    ],
+    [
+     "Directorio Cubano (parte UNE)",
+     "https://www.directoriocubano.info/?p=129939"
+    ],
+    [
+     "Cubanet",
+     "https://www.cubanet.org/cuba-vuelve-a-la-oscuridad-apagones-afectaran-a-casi-la-mitad-del-pais-este-2-de-enero/"
+    ]
+   ]
+  },
+  {
+   "id": "2027-01-02-2",
+   "titulo": "Primavera Negra de 2003: setenta y cinco voces y una sentencia",
+   "bajada": "Los hechos de 2003 en lo que se puede comprobar, el argumento oficial y lo que falta para juzgar con justicia.",
+   "palabras": 1013,
+   "minutos": 5,
+   "fuentes": [
+    [
+     "Cubanet",
+     "https://www.cubanet.org/destacados/cuba-75-disidentes-y-una-primavera-negra/"
+    ]
+   ]
+  },
+  {
+   "id": "2027-01-02-3",
+   "titulo": "Martí y la independencia incompleta",
+   "bajada": "«Nuestra América» (1891): la independencia que no cambia el espíritu, y por qué el texto sigue incómodo.",
+   "palabras": 1025,
+   "minutos": 5,
+   "fuentes": [
+    [
+     "José Martí, «Nuestra América», texto en derechos.org",
+     "https://derechos.org/nizkor/cuba/doc/josemarti.html"
+    ]
+   ]
+  }
+ ],
+ "marti": {
+  "frase": {
+   "texto": "El problema de la independencia no era el cambio de formas, sino el cambio de espíritu.",
+   "fuente": "«Nuestra América», 1891",
+   "relacion": "Cambiar las formas sin cambiar la manera de decidir: la lectura de Martí para esta edición."
+  },
+  "notas": [
+   {
+    "titulo": "El 10 de enero de 1891",
+    "texto": [
+     "La Revista Ilustrada de Nueva York publicó «Nuestra América» el 10 de enero de 1891. Algunas notas dan la fecha del 1 de enero; es un error, y así lo corregimos en la fe de erratas."
+    ]
+   }
+  ],
+  "frases": [
+   {
+    "texto": "la libertad, para ser viable, tiene que ser sincera y plena",
+    "fuente": "«Nuestra América», 1891",
+    "relacion": "Una libertad a medias, que excluya a parte de la sociedad, no se sostiene."
+   },
+   {
+    "texto": "el deber urgente de nuestra América es enseñarse como es, una en alma e intento",
+    "fuente": "«Nuestra América», 1891",
+    "relacion": "Conocer la propia historia sin idealizarla ni negarla."
+   }
+  ]
+ }
+}

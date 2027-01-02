@@ -9,3 +9,9 @@ Pendiente:
 ## Actualización 09:05 UTC (05:05 hora de Cuba, 2 ene)
 - Sin novedad verificada de medios independientes locales en esta ventana.
 - Denuncia de San José de las Lajas: sigue sin confirmar; ya publicada en En directo como sin-confirmada (fiab. 2), sin nombre.
+
+## Pasada completa 06:14 hora de Montevideo (2 ene 2027)
+- Detenciones tras la operación de EE. UU. en La Habana (29 dic, Infobae): seis exiliados cubanos detenidos, uno con ciudadanía estadounidense; paradero desconocido de al menos uno (Amijail Sánchez González). Denuncian familiares. Fiab. 4 (varios orígenes de familia y testimonio anónimo; sin respuesta oficial).
+- Cuesta Morúa: detenido el 28 dic tras la acción de EE. UU. (Infobae, El Observador). Luego liberado a arresto domiciliario (El Nuevo Día). Fiab. 4.
+- Denuncia de San José de las Lajas: sigue sin confirmar (ya en En directo, fiab. 2).
+- Festival Jazz Plaza 2027 (Directorio Cubano, 31 dic): del 24 al 31 de enero; inicio en el parque Vidal, Santa Clara; Roberto Fonseca como director artístico. Fiab. 4.
