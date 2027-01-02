@@ -587,5 +587,42 @@
     }
    }
   ]
+ },
+ {
+  "fecha": "2027-01-02",
+  "hora": "09:09",
+  "titulo": "Guerra con Irán: primeros balances de víctimas",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "El Ministerio de Salud de Irán informa de casi 100 muertos y 389 heridos. También hay muertos por restos de misiles interceptados en Arabia Saudí, Kuwait y Dubái; las cifras saudíes se contradicen (12 o 13).",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Balances preliminares, en parte de una parte en guerra.",
+     "medios": [
+      [
+       "CBS News",
+       "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "La televisión estatal iraní confirmó la muerte de Saeed Jalili. La suerte de Mojtaba Jameneí sigue sin aclararse.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Confirmación de la televisión estatal, recogida por CBS.",
+     "medios": [
+      [
+       "CBS News",
+       "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]

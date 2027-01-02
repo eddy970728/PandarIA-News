@@ -16,3 +16,6 @@ Pendiente:
 
 ## Actualización 07:07 hora de Cuba
 - Drones: https://www.jornada.com.mx/noticia/2027/01/01/mundo/cuba-reconoce-que-fabricaba-drones-aereos-y-navales-en-instalacion-bombardeada-por-eu-eran-para-fines-defensivos ; inteligencia EE. UU.: https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report ; WSJ: preparativos de segunda ronda, Reuters no pudo verificar (https://www.democrata.es/internacional/que-esta-pasando-cuba-hoy-trump/). No se publica de nuevo.
+
+## Actualización 09:09 hora de Cuba
+- WSJ vía Moncloa (segundo ataque, sin confirmar). Raúl Castro vía Around Prague.

@@ -18,3 +18,6 @@ Pendiente:
 
 ## Actualización 07:07 hora de Cuba
 - Tasas elTOQUE (dólar 970, euro 1005) vía Directorio Cubano.
+
+## Actualización 09:09 hora de Cuba
+- Directorio ?p=129939 y Cubanet 'apagones 2 de enero' son de 2026: error propio, corregido.

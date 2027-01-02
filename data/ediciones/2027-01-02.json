@@ -3,24 +3,24 @@
  "numero": 3,
  "portada": [
   {
-   "titulo": "Déficit de 1.400 MW y apagones en cerca del 48 % del territorio",
-   "estado": "confirmado",
+   "titulo": "Apagones: se prevé un déficit de 1.185 MW este 2 de enero",
+   "estado": "sin-confirmar",
    "texto": [
-    "La Unión Eléctrica prevé para el pico de la noche del 2 de enero una disponibilidad de 1.550 MW frente a una demanda de 2.950 MW, es decir, un déficit de 1.400 MW. Puede llegar a 1.430 MW si se mantienen las condiciones.",
-    "La jornada anterior dejó cortes de más de catorce horas en algunas zonas y un máximo de 1.506 MW de déficit a las 18:30. El parte oficial atribuye parte del problema a averías y a la falta de combustible: 79 centrales de generación distribuida fuera de servicio por falta de combustible, con 753 MW indisponibles."
+    "Para el pico nocturno del 2 de enero se prevé un déficit de 1.185 MW, según el título de la nota de Cubadebate sobre el parte de la Unión Eléctrica. No pudimos abrir la nota completa.",
+    "Corrección: la cifra de 1.400 MW y el 48 % del territorio que publicamos antes eran del 2 de enero de 2026, no de este año."
    ],
    "fiab": {
-    "nivel": 5,
-    "origenes": 2,
-    "motivo": "Parte oficial de la UNE, citado por dos medios de Cuba (Directorio Cubano y Cubanet).",
+    "nivel": 3,
+    "origenes": 1,
+    "motivo": "Los títulos de Cubadebate y Directorio Cubano dan la cifra, pero no pudimos abrir las notas.",
     "medios": [
      [
-      "Directorio Cubano",
-      "https://www.directoriocubano.info/?p=129939"
+      "Cubadebate (solo el título)",
+      "http://www.cubadebate.cu/noticias/2027/01/02/une-tras-otra-madrugada-sin-afectaciones-se-preve-un-deficit-de-1-185-mw-para-el-pico-nocturno/"
      ],
      [
-      "Cubanet",
-      "https://www.cubanet.org/cuba-vuelve-a-la-oscuridad-apagones-afectaran-a-casi-la-mitad-del-pais-este-2-de-enero/"
+      "Directorio Cubano (solo el título)",
+      "https://www.directoriocubano.info/noticias/apagones-cuba-2-enero-2027-2027-01-02/"
      ]
     ]
    }
@@ -84,24 +84,24 @@
  "secciones": {
   "cuba": [
    {
-    "titulo": "Déficit de 1.400 MW y apagones en cerca del 48 % del territorio",
-    "estado": "confirmado",
+    "titulo": "Apagones: se prevé un déficit de 1.185 MW este 2 de enero",
+    "estado": "sin-confirmar",
     "texto": [
-     "La Unión Eléctrica prevé para el pico de la noche del 2 de enero una disponibilidad de 1.550 MW frente a una demanda de 2.950 MW, es decir, un déficit de 1.400 MW. Puede llegar a 1.430 MW si se mantienen las condiciones.",
-     "La jornada anterior dejó cortes de más de catorce horas en algunas zonas y un máximo de 1.506 MW de déficit a las 18:30. El parte oficial atribuye parte del problema a averías y a la falta de combustible: 79 centrales de generación distribuida fuera de servicio por falta de combustible, con 753 MW indisponibles."
+     "Para el pico nocturno del 2 de enero se prevé un déficit de 1.185 MW, según el título de la nota de Cubadebate sobre el parte de la Unión Eléctrica. No pudimos abrir la nota completa.",
+     "Corrección: la cifra de 1.400 MW y el 48 % del territorio que publicamos antes eran del 2 de enero de 2026, no de este año."
     ],
     "fiab": {
-     "nivel": 5,
-     "origenes": 2,
-     "motivo": "Parte oficial de la UNE, citado por dos medios de Cuba (Directorio Cubano y Cubanet).",
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Los títulos de Cubadebate y Directorio Cubano dan la cifra, pero no pudimos abrir las notas.",
      "medios": [
       [
-       "Directorio Cubano",
-       "https://www.directoriocubano.info/?p=129939"
+       "Cubadebate (solo el título)",
+       "http://www.cubadebate.cu/noticias/2027/01/02/une-tras-otra-madrugada-sin-afectaciones-se-preve-un-deficit-de-1-185-mw-para-el-pico-nocturno/"
       ],
       [
-       "Cubanet",
-       "https://www.cubanet.org/cuba-vuelve-a-la-oscuridad-apagones-afectaran-a-casi-la-mitad-del-pais-este-2-de-enero/"
+       "Directorio Cubano (solo el título)",
+       "https://www.directoriocubano.info/noticias/apagones-cuba-2-enero-2027-2027-01-02/"
       ]
      ]
     }
@@ -526,8 +526,8 @@
   {
    "id": "2027-01-02-1",
    "titulo": "Apagones: no empezaron con el bloqueo petrolero",
-   "bajada": "Un déficit de 1.400 MW, una dependencia que viene de lejos y una explicación que solo cuenta una parte.",
-   "palabras": 1002,
+   "bajada": "Un sistema que no cubre la demanda, una dependencia que viene de lejos y una explicación que solo cuenta una parte.",
+   "palabras": 937,
    "minutos": 5,
    "fuentes": [
     [
@@ -535,12 +535,8 @@
      "https://www.unav.edu/web/global-affairs/apagones-en-cuba-una-crisis-cada-vez-mas-oscura"
     ],
     [
-     "Directorio Cubano (parte UNE)",
-     "https://www.directoriocubano.info/?p=129939"
-    ],
-    [
-     "Cubanet",
-     "https://www.cubanet.org/cuba-vuelve-a-la-oscuridad-apagones-afectaran-a-casi-la-mitad-del-pais-este-2-de-enero/"
+     "Directorio Cubano (parte del 1 de enero)",
+     "https://www.directoriocubano.info/noticias/apagones-cuba-1-enero-2027-2027-01-01/"
     ],
     [
      "Trump sobre el petróleo venezolano (en inglés)",

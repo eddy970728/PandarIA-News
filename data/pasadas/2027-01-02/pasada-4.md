@@ -16,3 +16,6 @@ Pendiente:
 
 ## Actualización 07:07 hora de Cuba
 - Sin novedad oficial abierta del 2 de enero aparte de la declaración sobre drones del día 1, recogida por agencias. Granma/Cubadebate: sin nota nueva localizada.
+
+## Actualización 09:09 hora de Cuba
+- Cubadebate 2 ene: solo título (1.185 MW); no se pudo abrir.

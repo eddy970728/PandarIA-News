@@ -842,19 +842,19 @@
  {
   "fecha": "2027-01-02",
   "hora": "01:04",
-  "titulo": "Apagones: 14 horas de cortes el 1 de enero y pronóstico de déficit de 1.400 MW para el 2",
+  "titulo": "Corrección: las cifras de apagones publicadas eran de 2026",
   "puntos": [
    {
-    "estado": "confirmado",
-    "texto": "La UNE pronostica para el pico del 2 de enero una disponibilidad de 1.550 MW frente a una demanda máxima de 2.950 MW, con un déficit de 1.400 MW; en la noche podría llegar a 1.430 MW. El 1 de enero hubo más de 14 horas de cortes en algunas zonas (07:29–13:55 y 14:56–22:30, según el parte). Los cortes del 2 empezaron a las 06:30 con 100 MW de déficit.",
+    "estado": "desmentido",
+    "texto": "Corrección: la cifra de 1.400 MW y el 48 % del territorio que publicamos antes eran del 2 de enero de 2026, no de este año. El parte que citamos tenía fecha del 2 de enero de 2026.",
     "fiab": {
-     "nivel": 5,
+     "nivel": 4,
      "origenes": 1,
-     "motivo": "Parte oficial de la UNE, recogido por Directorio Cubano (publicado el 2 de enero a las 08:23 hora de Cuba). Las cifras son de la UNE; el horario de cortes se deduce del parte y no lo dice la nota en un solo párrafo.",
+     "motivo": "La fecha de publicación de las notas citadas es de 2026.",
      "medios": [
       [
-       "Directorio Cubano",
-       "https://www.directoriocubano.info/?p=129939"
+       "Cubanet, 2 de enero de 2026",
+       "https://www.cubanet.org/cuba-vuelve-a-la-oscuridad-apagones-afectaran-a-casi-la-mitad-del-pais-este-2-de-enero/"
       ]
      ]
     }
@@ -944,6 +944,62 @@
       [
        "Directorio Cubano (elTOQUE)",
        "https://www.directoriocubano.info/cuba/vuelve-a-subir-el-euro-en-cuba-asi-amanece-el-dolar-este-sabado/"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "fecha": "2027-01-02",
+  "hora": "09:09",
+  "titulo": "Apagones de hoy; informe sobre un posible segundo ataque; mensaje de Raúl Castro",
+  "puntos": [
+   {
+    "estado": "sin-confirmar",
+    "texto": "Para el pico nocturno del 2 de enero se prevé un déficit de 1.185 MW, según el título de la nota de Cubadebate sobre el parte de la Unión Eléctrica. No pudimos abrir la nota completa.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Los títulos de Cubadebate y Directorio Cubano dan la cifra, pero no pudimos abrir las notas.",
+     "medios": [
+      [
+       "Cubadebate (solo el título)",
+       "http://www.cubadebate.cu/noticias/2027/01/02/une-tras-otra-madrugada-sin-afectaciones-se-preve-un-deficit-de-1-185-mw-para-el-pico-nocturno/"
+      ],
+      [
+       "Directorio Cubano (solo el título)",
+       "https://www.directoriocubano.info/noticias/apagones-cuba-2-enero-2027-2027-01-02/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "sin-confirmar",
+    "texto": "Según el Wall Street Journal, con funcionarios anónimos, la Casa Blanca prepara un segundo ataque contra Cuba y ha empezado a desplegar armamento, sin cerrar la vía diplomática. No hay confirmación oficial.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Un solo origen con fuentes anónimas; leído a través de otro medio.",
+     "medios": [
+      [
+       "Moncloa (cita al WSJ)",
+       "https://www.moncloa.com/2027/01/02/casa-blanca-segundo-ataque-cuba-3498263"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Raúl Castro, de 95 años, hizo en un mensaje de Año Nuevo leído en la televisión estatal sus primeros comentarios desde el ataque: Cuba «superará todos los obstáculos». No mencionó directamente el bombardeo.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Un medio leído que cita a la BBC.",
+     "medios": [
+      [
+       "Around Prague (cita a la BBC)",
+       "https://aroundprague.cz/en/news/us/cuba-signals-room-for-talks-with-u-s-as-raul-castro-breaks-silence-on-strike"
       ]
      ]
     }

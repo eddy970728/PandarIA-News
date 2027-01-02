@@ -19,3 +19,6 @@
 
 ## Actualización 07:07 hora de Cuba
 - Manila Times no se pudo leer (límite del servicio). Resumen de Reuters en Devdiscourse mezcla fechas: descartado. Colombia: 29 (EFE) frente a 31 (De la Espriella).
+
+## Actualización 09:09 hora de Cuba
+- Regla: comprobar el AÑO de cada nota antes de usarla; Directorio y Cubanet repiten titulares 'este 2 de enero' de 2026.

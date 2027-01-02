@@ -1,6 +1,11 @@
 [
  {
   "fecha": "2027-01-02",
+  "hora": "09:09",
+  "texto": "Corrección: la cifra de 1.400 MW y el 48 % del territorio que publicamos antes eran del 2 de enero de 2026, no de este año. Afectó a En directo, la portada y la sección Cuba de la edición n.º 3 y la reflexión sobre apagones. El aviso de esa edición también llevaba la cifra errónea."
+ },
+ {
+  "fecha": "2027-01-02",
   "hora": "05:28",
   "texto": "Edición n.º 3: la denuncia de Mayabeque enlazaba a una noticia sobre otra detención. Ya enlaza a la nota correcta."
  },

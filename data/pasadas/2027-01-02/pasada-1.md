@@ -15,3 +15,6 @@ Pendiente (no verificado aquí):
 
 ## Actualización 07:07 hora de Cuba
 - Irán: ataques EE. UU.-Israel y respuesta (https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far). EFE: Cuba admite drones; Colombia 29 muertos.
+
+## Actualización 09:09 hora de Cuba
+- Irán: balances de CBS.
