@@ -66,7 +66,7 @@
    "titulo": "Tregua de un mes en el Congo para frenar el ébola",
    "estado": "confirmado",
    "texto": [
-    "República Democrática del Congo: el gobierno y una alianza rebelde acordaron el 31 una pausa de un mes, renovable, en zonas de Kivu del Norte y Kivu del Sur, para frenar el ébola. No incluye Ituri, la provincia más golpeada."
+    "República Democrática del Congo: el gobierno y una alianza rebelde acordaron el 31 de diciembre una pausa de un mes, renovable, en zonas de Kivu del Norte y Kivu del Sur, para frenar el ébola. No incluye Ituri, la provincia más golpeada."
    ],
    "fiab": {
     "nivel": 4,
@@ -129,19 +129,19 @@
     "titulo": "Cuesta Morúa, detenido y luego en arresto domiciliario",
     "estado": "confirmado",
     "texto": [
-     "El opositor Manuel Cuesta Morúa fue detenido el 28 de diciembre tras la acción militar de Estados Unidos en La Habana. Según El Nuevo Día, el régimen lo liberó después y lo puso en arresto domiciliario."
+     "El opositor Manuel Cuesta Morúa, presidente del Consejo para la Transición Democrática en Cuba, fue detenido el 28 de diciembre, horas después del ataque. Salió del calabozo el miércoles 30 tras 57 horas, pero quedó en arresto domiciliario, sin poder recibir visitas y acusado de incitación a delinquir."
     ],
     "fiab": {
-     "nivel": 3,
-     "origenes": 1,
-     "motivo": "La detención y la liberación vienen de la cobertura de medios identificados; la liberación la recoge un solo medio.",
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Infobae informó la detención y la agencia AP las condiciones de la liberación.",
      "medios": [
       [
        "Infobae (detención)",
        "https://www.infobae.com/cuba/2026/12/28/la-dictadura-cubana-detuvo-al-opositor-manuel-cuesta-morua-despues-del-operativo-de-eeuu-en-la-habana/"
       ],
       [
-       "El Nuevo Día (liberación, arresto domiciliario)",
+       "AP en El Nuevo Día",
        "https://www.elnuevodia.com/noticias/mundo/notas/cuba-libera-a-opositor-que-fue-detenido-tras-ataque-estadounidense-y-lo-pone-en-arresto-domiciliario/"
       ]
      ]
@@ -167,18 +167,19 @@
    },
    {
     "titulo": "Denuncia de detención de un cubanoamericano en Mayabeque",
-    "estado": "sin-confirmado",
+    "estado": "sin-confirmar",
     "texto": [
-     "Periodistas cubanos denunciaron en redes la detención de un ciudadano cubanoamericano en San José de las Lajas, tras colocar una bandera de diez metros frente a su casa. Ninguna autoridad cubana ha informado del caso. No publicamos su nombre."
+     "Periodistas cubanos denunciaron en redes la detención de un ciudadano cubanoamericano que llegó de EE. UU. el 25 de diciembre. Según la denuncia, fue detenido en San José de las Lajas (Mayabeque) tras criticar al Gobierno y colocar una bandera cubana de diez metros frente a su casa. Familiares dicen que seguiría detenido al menos hasta el 2 de enero. Ninguna autoridad cubana ha informado del caso.",
+     "No publicamos su nombre mientras no haya confirmación."
     ],
     "fiab": {
      "nivel": 2,
      "origenes": 1,
-     "motivo": "Denuncia en redes, sin confirmación de un medio independiente ni de fuente oficial.",
+     "motivo": "Denuncia de dos periodistas en redes, sin comunicado oficial ni confirmación independiente. Se omite el nombre del detenido hasta tener confirmación.",
      "medios": [
       [
        "Infobae",
-       "https://www.infobae.com/cuba/2026/12/28/la-dictadura-cubana-detuvo-al-opositor-manuel-cuesta-morua-despues-del-operativo-de-eeuu-en-la-habana/"
+       "https://www.infobae.com/cuba/2027/01/02/la-dictadura-cubana-detuvo-a-un-cubanoamericano-tras-colocar-una-bandera-frente-a-su-casa/"
       ]
      ]
     }
@@ -189,7 +190,7 @@
     "titulo": "Tregua de un mes en el Congo para frenar el ébola",
     "estado": "confirmado",
     "texto": [
-     "República Democrática del Congo: el gobierno y una alianza rebelde acordaron el 31 una pausa de un mes, renovable, en zonas de Kivu del Norte y Kivu del Sur, para frenar el ébola. No incluye Ituri, la provincia más golpeada."
+     "República Democrática del Congo: el gobierno y una alianza rebelde acordaron el 31 de diciembre una pausa de un mes, renovable, en zonas de Kivu del Norte y Kivu del Sur, para frenar el ébola. No incluye Ituri, la provincia más golpeada."
     ],
     "fiab": {
      "nivel": 4,
@@ -207,7 +208,7 @@
     "titulo": "Martinelli condenado a diez años",
     "estado": "confirmado",
     "texto": [
-     "Panamá: el expresidente Ricardo Martinelli fue condenado esta semana a 10 años de prisión por lavar sobornos de Odebrecht. No irá a la cárcel por ahora: está asilado en Colombia."
+     "Panamá: el expresidente Ricardo Martinelli fue condenado a finales de diciembre a 10 años de prisión por lavar sobornos de Odebrecht. No irá a la cárcel por ahora: está asilado en Colombia."
     ],
     "fiab": {
      "nivel": 4,
@@ -245,12 +246,12 @@
     "titulo": "Presupuesto 2027 aprobado con déficit y límites al gasto",
     "estado": "confirmado",
     "texto": [
-     "La Asamblea Nacional aprobó el presupuesto de 2027 con déficit y límites al gasto estatal, según Infobae (18 de diciembre de 2026)."
+     "La Asamblea Nacional aprobó el 18 de diciembre el presupuesto de 2027, con déficit fiscal. Según el primer ministro, Manuel Marrero, el impuesto sobre utilidades de las empresas estatales baja del 35 % al 30 % y la inversión crecería un 54 % sobre 2026, con prioridad para energía y alimentos."
     ],
     "fiab": {
      "nivel": 3,
      "origenes": 1,
-     "motivo": "Un medio identificado; la cifra de inflación de la misma semana está sin resolver y no se publica aquí.",
+     "motivo": "Un medio identificado que recoge el anuncio oficial; no publica el monto del déficit.",
      "medios": [
       [
        "Infobae",
@@ -263,7 +264,8 @@
     "titulo": "Alimentos en 2027: la producción no cubrirá la demanda interna",
     "estado": "confirmado",
     "texto": [
-     "El Gobierno admite que la producción de alimentos en 2027 será insuficiente para colmar la demanda interna, según Forbes España (agencia EP), que cita el plan económico."
+     "El Gobierno reconoce en su plan que la producción de alimentos prevista para 2027 será «insuficiente para cubrir la demanda de la economía y la población», aunque proyecta aumentos en varios productos.",
+     "También admite una inflación interanual de más del 34 %, que atribuye al bloqueo de Estados Unidos, y menciona además la evasión fiscal y las indisciplinas internas."
     ],
     "fiab": {
      "nivel": 4,
@@ -302,20 +304,16 @@
     "titulo": "Contexto: Apple usará Gemini de Google para nuevas funciones de Siri",
     "estado": "contexto",
     "texto": [
-     "Apple y Google anunciaron en enero de 2026 un acuerdo para usar el modelo Gemini en las nuevas funciones de Siri. No es una noticia de hoy; la incluimos porque sigue siendo la referencia de la tecnología de consumo de este año."
+     "El 12 de enero de 2026 Google y Apple anunciaron un acuerdo plurianual: la próxima generación de los modelos de Apple se basará en Gemini e impulsará, entre otras funciones, una versión más personalizada de Siri prevista para 2026. No es una noticia de hoy."
     ],
     "fiab": {
-     "nivel": 5,
-     "origenes": 2,
-     "motivo": "Comunicado conjunto de Google y Apple, y cobertura de CNN en Español.",
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Comunicado conjunto oficial de las dos empresas.",
      "medios": [
       [
        "Comunicado conjunto Google y Apple",
        "https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/"
-      ],
-      [
-       "CNN en Español",
-       "https://cnnespanol.cnn.com/2026/01/12/ciencia/apple-usara-google-gemini-siri-ia-trax"
       ]
      ]
     }
@@ -427,10 +425,10 @@
     ]
    },
    {
-    "titulo": "La temperatura más alta de Oceanía, en Australia",
+    "titulo": "Un récord de calor de Oceanía",
     "estado": "curiosidad",
     "texto": [
-     "El 2 de enero de 1960 se registraron en Oodnadatta, Australia, 50,7 °C: la temperatura más alta de ese país y de Oceanía, según el registro de esa fecha."
+     "El 2 de enero de 1960 se registraron en Oodnadatta, Australia, 50,7 °C, el récord de ese país y de Oceanía, que la localidad de Onslow igualó en 2022."
     ],
     "fuentes": [
      [
@@ -478,10 +476,6 @@
     [
      "AP en WSLS (en inglés)",
      "https://www.wsls.com/news/world/2026/12/31/cuban-military-increases-havana-presence-days-after-trump-ordered-strikes/"
-    ],
-    [
-     "Infobae: recuento de Cubalex",
-     "https://www.infobae.com/cuba/2027/01/01/cubalex-elevo-a-112-la-cifra-de-eventos-represivos-tras-el-operativo-de-estados-unidos-en-la-habana/"
     ],
     [
      "Maldita.es: bulos sobre el ataque",
@@ -533,7 +527,7 @@
    "id": "2027-01-02-1",
    "titulo": "Apagones: no empezaron con el bloqueo petrolero",
    "bajada": "Un déficit de 1.400 MW, una dependencia que viene de lejos y una explicación que solo cuenta una parte.",
-   "palabras": 1048,
+   "palabras": 1002,
    "minutos": 5,
    "fuentes": [
     [
@@ -547,19 +541,27 @@
     [
      "Cubanet",
      "https://www.cubanet.org/cuba-vuelve-a-la-oscuridad-apagones-afectaran-a-casi-la-mitad-del-pais-este-2-de-enero/"
+    ],
+    [
+     "Trump sobre el petróleo venezolano (en inglés)",
+     "https://www.yahoo.com/news/articles/trump-suggests-cuba-strike-deal-124439696.html"
     ]
    ]
   },
   {
    "id": "2027-01-02-2",
    "titulo": "Primavera Negra de 2003: setenta y cinco voces y una sentencia",
-   "bajada": "Los hechos de 2003 en lo que se puede comprobar, el argumento oficial y lo que falta para juzgar con justicia.",
-   "palabras": 1013,
+   "bajada": "Detenciones, juicios sumarios y tres fusilamientos: qué pasó en 2003, qué alegó el Gobierno y qué falta por saber.",
+   "palabras": 1028,
    "minutos": 5,
    "fuentes": [
     [
-     "Cubanet",
-     "https://www.cubanet.org/destacados/cuba-75-disidentes-y-una-primavera-negra/"
+     "Amnistía Internacional, diez años después",
+     "https://www.amnesty.org/es/latest/news/2013/03/cuban-activists-talk-about-lack-basic-freedoms-years-mass-crackdown/"
+    ],
+    [
+     "Wikipedia: Black Spring (en inglés)",
+     "https://en.wikipedia.org/wiki/Black_Spring_(Cuba)"
     ]
    ]
   },
@@ -567,7 +569,7 @@
    "id": "2027-01-02-3",
    "titulo": "Martí y la independencia incompleta",
    "bajada": "«Nuestra América» (1891): la independencia que no cambia el espíritu, y por qué el texto sigue incómodo.",
-   "palabras": 1025,
+   "palabras": 1005,
    "minutos": 5,
    "fuentes": [
     [
@@ -585,9 +587,15 @@
   },
   "notas": [
    {
-    "titulo": "El 10 de enero de 1891",
+    "titulo": "«Nuestra América», enero de 1891",
     "texto": [
-     "La Revista Ilustrada de Nueva York publicó «Nuestra América» el 10 de enero de 1891. Algunas notas dan la fecha del 1 de enero; es un error, y así lo corregimos en la fe de erratas."
+     "La Revista Ilustrada de Nueva York publicó «Nuestra América» el 10 de enero de 1891. Nosotros lo habíamos fechado el 1 de enero; la corrección está en la fe de erratas."
+    ],
+    "fuentes": [
+     [
+      "Texto del ensayo",
+      "https://derechos.org/nizkor/cuba/doc/josemarti.html"
+     ]
     ]
    }
   ],
@@ -600,7 +608,27 @@
    {
     "texto": "el deber urgente de nuestra América es enseñarse como es, una en alma e intento",
     "fuente": "«Nuestra América», 1891",
-    "relacion": "Conocer la propia historia sin idealizarla ni negarla."
+    "relacion": "Mostrarse tal como es, sin imitar a otros ni esconderse."
+   },
+   {
+    "texto": "Trincheras de ideas valen más que trincheras de piedra.",
+    "fuente": "«Nuestra América», 1891",
+    "relacion": "Discutir con argumentos protege más que acallar."
+   },
+   {
+    "texto": "Los pueblos que no se conocen han de darse prisa para conocerse, como quienes van a pelear juntos.",
+    "fuente": "«Nuestra América», 1891",
+    "relacion": "Vale también entre los cubanos de dentro y de fuera."
+   },
+   {
+    "texto": "Injértese en nuestras Repúblicas el mundo; pero el tronco ha de ser el de nuestras Repúblicas.",
+    "fuente": "«Nuestra América», 1891",
+    "relacion": "Aprender de fuera sin dejar de decidir desde casa."
+   },
+   {
+    "texto": "Gobernante, en un pueblo nuevo, quiere decir creador.",
+    "fuente": "«Nuestra América», 1891",
+    "relacion": "Gobernar es resolver, no solo mandar."
    }
   ]
  }

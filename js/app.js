@@ -2,7 +2,7 @@ const SECCIONES=[['portada','Portada'],['directo','En directo'],['cuba','Cuba'],
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const get=async u=>{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw new Error(u);return r.json()};
-const TAGS={'confirmado':'Confirmado','sin-confirmar':'Sin confirmar','desmentido':'Desmentido','satira':'Sátira','curiosidad':'Curiosidad'};
+const TAGS={'confirmado':'Confirmado','sin-confirmar':'Sin confirmar','desmentido':'Desmentido','satira':'Sátira','curiosidad':'Curiosidad','anunciado':'Anunciado','contexto':'Contexto','pendiente':'Pendiente'};
 const tag=e=>TAGS[e]?`<span class="tag ${e}">${TAGS[e]}</span>`:'';
 const fuentes=f=>f&&f.length?`<p class="fuentes">Fuentes: ${f.filter(x=>/^https?:/.test(x[1])).map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join(' · ')}</p>`:'';
 const NIVEL=['','Rumor','Poco respaldo','Respaldo medio','Buen respaldo','Muy respaldada'];
