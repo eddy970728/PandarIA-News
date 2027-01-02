@@ -13,3 +13,6 @@ Pendiente:
 ## Pasada completa 06:14 hora de Montevideo (2 ene 2027)
 - Díaz-Canel, X, 31 dic, 14:02 hora de Cuba (EFE): «que no se rinde, que no se vende»; no nombra a EE. UU. Fiab. 4.
 - EE. UU., Casa Blanca: hechos de enero de 2026 (declaración de emergencia sobre Cuba). No es nuevo; se usa solo como contexto con fecha.
+
+## Actualización 07:07 hora de Cuba
+- Drones: https://www.jornada.com.mx/noticia/2027/01/01/mundo/cuba-reconoce-que-fabricaba-drones-aereos-y-navales-en-instalacion-bombardeada-por-eu-eran-para-fines-defensivos ; inteligencia EE. UU.: https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report ; WSJ: preparativos de segunda ronda, Reuters no pudo verificar (https://www.democrata.es/internacional/que-esta-pasando-cuba-hoy-trump/). No se publica de nuevo.

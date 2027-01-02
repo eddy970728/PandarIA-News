@@ -13,3 +13,6 @@ Pendiente:
 - Gobierno: el Plan 2027 prevé producción de alimentos insuficiente para la demanda (Forbes España; Diario Estrategia). Fiab. 4.
 - Gobierno: aumento de ayudas sociales y pagos a trabajadores de salud y educación desde 2027 (Directorio Cubano, 18 dic 2026; anuncio del primer ministro Marrero en la Asamblea). Fiab. 4. No es noticia del 2 de enero.
 - Medios oficiales: no se encontró comunicado oficial del 2 de enero.
+
+## Actualización 07:07 hora de Cuba
+- Sin novedad oficial abierta del 2 de enero aparte de la declaración sobre drones del día 1, recogida por agencias. Granma/Cubadebate: sin nota nueva localizada.

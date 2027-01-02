@@ -16,3 +16,6 @@
 - Ruptura de relaciones: sin comunicado cubano localizado; no se publica como hecho.
 - Descartado: Trump sobre Cuba el 1 de enero (sin fuente); fútbol de hoy (ESPN devolvió partidos de la Copa Africana de 2025).
 - Fuentes de fecha: Directorio Cubano y Cubanet escriben «2 de enero de 2026» en sus artículos del 2027; se toma 2027.
+
+## Actualización 07:07 hora de Cuba
+- Manila Times no se pudo leer (límite del servicio). Resumen de Reuters en Devdiscourse mezcla fechas: descartado. Colombia: 29 (EFE) frente a 31 (De la Espriella).

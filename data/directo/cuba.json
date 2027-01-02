@@ -897,5 +897,57 @@
     }
    }
   ]
+ },
+ {
+  "fecha": "2027-01-02",
+  "hora": "07:07",
+  "titulo": "Cuba reconoce que fabricaba drones en el complejo bombardeado",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "El capitán Lázaro Hernández Gómez, director de la Empresa Militar Industrial Granma, dijo el 1 de enero a periodistas extranjeros que allí se fabricaban drones aéreos y navales con fines defensivos, y confirmó como auténticas las fotos difundidas por EE. UU. Según él, dos naves quedaron destruidas y otras dos muy dañadas; antes de la visita ya se habían retirado escombros.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Declaración de un responsable cubano, recogida por agencias.",
+     "medios": [
+      [
+       "La Jornada (AFP, Sputnik)",
+       "https://www.jornada.com.mx/noticia/2027/01/01/mundo/cuba-reconoce-que-fabricaba-drones-aereos-y-navales-en-instalacion-bombardeada-por-eu-eran-para-fines-defensivos"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Una evaluación de inteligencia de EE. UU., desclasificada y enviada al Congreso, afirma que Cuba depende de China, y posiblemente de Rusia, para sus drones. No cita un ataque cubano planeado; según AP, las agencias no habían identificado una amenaza inminente.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 1,
+     "motivo": "Documento oficial de EE. UU.; lo que afirma no está verificado de forma independiente.",
+     "medios": [
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Dólar informal a 970 pesos y euro a 1.005 este 2 de enero, según elTOQUE.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Tasa de referencia de un solo origen.",
+     "medios": [
+      [
+       "Directorio Cubano (elTOQUE)",
+       "https://www.directoriocubano.info/cuba/vuelve-a-subir-el-euro-en-cuba-asi-amanece-el-dolar-este-sabado/"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]

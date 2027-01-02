@@ -15,3 +15,6 @@ Pendiente:
 - Cuesta Morúa: detenido el 28 dic tras la acción de EE. UU. (Infobae, El Observador). Luego liberado a arresto domiciliario (El Nuevo Día). Fiab. 4.
 - Denuncia de San José de las Lajas: sigue sin confirmar (ya en En directo, fiab. 2).
 - Festival Jazz Plaza 2027 (Directorio Cubano, 31 dic): del 24 al 31 de enero; inicio en el parque Vidal, Santa Clara; Roberto Fonseca como director artístico. Fiab. 4.
+
+## Actualización 07:07 hora de Cuba
+- Tasas elTOQUE (dólar 970, euro 1005) vía Directorio Cubano.

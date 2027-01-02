@@ -12,3 +12,6 @@ Pendiente (no verificado aquí):
 - Apagones del 2 de enero: la UNE prevé déficit de 1.400 MW (pico nocturno), hasta 1.430 MW. Disponibilidad 1.550 MW frente a demanda 2.950 MW. Fuente: parte oficial UNE, citado por Directorio Cubano y Cubanet. Fiab. 5.
 - Afectación: apagones simultáneos en cerca del 48 % del territorio (UNE según Cubanet). Fiab. 5.
 - Sin fuente de agencia internacional sobre una declaración de Trump del 1 de enero: búsqueda sin resultado. No publicar.
+
+## Actualización 07:07 hora de Cuba
+- Irán: ataques EE. UU.-Israel y respuesta (https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far). EFE: Cuba admite drones; Colombia 29 muertos.

@@ -531,5 +531,61 @@
     }
    }
   ]
+ },
+ {
+  "fecha": "2027-01-02",
+  "hora": "07:07",
+  "titulo": "Nuevos ataques de EE. UU. e Israel contra Irán, y respuesta iraní",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "En la noche del viernes al sábado, EE. UU. e Israel lanzaron nuevos ataques con misiles, aviación y drones contra Irán. Irán respondió contra Israel y contra posiciones en países del Golfo. El balance es preliminar.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Anunciado por Trump y reconocido por Irán; lo recogen Al Jazeera y EFE.",
+     "medios": [
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+      ],
+      [
+       "EFE en Infobae",
+       "https://www.infobae.com/america/agencias/2027/01/02/sabado-2-de-enero-de-2027-0200-gmt/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "sin-confirmar",
+    "texto": "Trump dijo que creía que habían muerto el líder supremo, Mojtaba Jameneí, y el jefe de la Guardia Revolucionaria, y él mismo lo puso en duda. No hay confirmación.",
+    "fiab": {
+     "nivel": 2,
+     "origenes": 1,
+     "motivo": "Estimación de una de las partes.",
+     "medios": [
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "confirmado",
+    "texto": "Colombia: el presidente De la Espriella informó de 31 muertos en un bombardeo contra un campamento en La Guajira, tras un coche bomba en Pamplona que mató a dos civiles. EFE daba antes al menos 29.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Cifra oficial recogida por un medio; el balance puede cambiar.",
+     "medios": [
+      [
+       "Rio Times",
+       "https://www.riotimesonline.com/latin-american-pulse-for-saturday-january-2-2027/"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]
