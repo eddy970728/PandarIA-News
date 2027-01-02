@@ -1,0 +1,56 @@
+---
+name: base-datos
+description: Base de datos de trabajo de PandarIA News: qué se publicó, errores corregidos, fuentes usadas y pendientes. Leer antes de cada edición y cada actualización de En directo; actualizar después.
+---
+
+# Base de datos de PandarIA News
+
+Uso: antes de redactar, leer esta base para no repetir titulares, no reutilizar fuentes
+caídas y no contradecir lo ya corregido. Después de cada número o cada actualización
+de En directo, añadir aquí lo publicado. Hora de Cuba: UTC-4 (America/Havana).
+
+## 1. Ediciones publicadas
+- n.º 1 (31 dic 2026): data/ediciones/2026-12-31.json
+- n.º 2 (1 ene 2027): data/ediciones/2027-01-01.json. Portada: ataque de EE. UU. en Casablanca (Regla), diálogo propuesto por Díaz-Canel, Trump no descarta tropas, embajada pide perfil bajo, Cubalex 112 hechos represivos, Cuesta Morúa en arresto domiciliario, dólar 970 CUP, Raúl Castro por escrito, balance mundial.
+- Reflexiones publicadas: 2026-12-31-1/2/3; 2027-01-01-1 «Tres comienzos», -2 «Cómo se van los cubanos», -3 «Lo que exigiría el día después».
+- Lecturas publicadas: bulos, cayo-hueso-cubano, ciencia-2026, cuatro-dias, cuba-2026, cuento, cuento2, dictaduras, finlay, fleming, muro, poderes-de-guerra, semana-del-ataque, semmelweis, snow, son, voyager.
+- José Martí: «Nuestra América» (ver errata 1 y 3); frases de Martí de 31 dic y 1 ene.
+
+## 2. Temas ya cubiertos (no repetir como noticia nueva; solo avanzar)
+- Ataque de EE. UU. a instalación militar y astillero en Casablanca (Regla), 28 dic. Hora: 02:57–03:10 hora de Cuba. Un herido según el Gobierno.
+- Cuba: detenciones de activistas (Justicia 11J, 7+ al 29 dic); Cuesta Morúa libre el 30–31 en arresto domiciliario; Cubalex 112 hechos.
+- Díaz-Canel propone diálogo «en igualdad», sin precondiciones; Cuba dice que no hay negociación (1 ene, AP).
+- Trump no descarta tropas; firmó orden para aplicar la Ley de Control de las Actividades Comunistas de 1954 (31 dic, AP).
+- Consejo de Seguridad de la ONU: sesión 29 dic 11:00 hora de Cuba, sin resolución. Pedida por Rusia y China.
+- Plan 2027 aprobado el 18 dic; Presupuesto 2027 con IVA gradual. CEPAL proyecta −5,1 % del PIB en 2027 (ver informe de investigación; cifras a cotejar).
+- Electricidad: 850 MW de afectación prevista el 31 dic (UNE), frente a 1.512 MW el 30.
+- Congo: pausa humanitaria de un mes por el ébola (31 dic, AP). Panamá: Martinelli condenado a 10 años (AP). Francia: explosión en hoguera de Montataire, 20 heridos (Dukagjini, sin confirmar con prefectura).
+- Cachemira: alud con al menos 65 muertos (balance provisional).
+- Congreso de EE. UU.: demócratas toman control el 3 ene; votación de poderes de guerra sobre Cuba prevista el 5 ene (plan, no aprobado).
+
+## 3. Fuentes (estado)
+- Útiles y verificadas: AP (vía WRAL, ABC News, ClickOnDetroit), La Gaceta, Prensa Latina, Cubadebate, ACN, UNE, Diario de Cuba, CiberCuba, Directorio Cubano, Justicia 11J, Cubalex.
+- Caídas o limitadas: cibercuba.com (home) y acn.cu (home) respondieron vacío el 1 ene; 14ymedio home no leído; diariodecuba etiquetas sin novedades; washingtontimes y lanacion dieron error; WebFetch de manilatimes limitado.
+- Rumores no publicados como hecho: «propuesta de exilio» para la cúpula (fiab. 1); cuatro almacenes destruidos (fiab. 3, sin confirmar); reservas estratégicas de combustible (fiab. 2).
+
+## 4. Erratas y correcciones vigentes
+1. «Nuestra América»: publicado el 10 ene 1891 en La Revista Ilustrada (NY); El Partido Liberal (México) el 30 ene 1891. La fecha «1 de enero de 1891» es falsa. Ver data/erratas.json.
+2. Horas: Cuba está en UTC-4 desde el 1 nov 2026, no UTC-5. Un parte de la FAA decía 14:00 (corregido a 15:00); 22:43 corregido a 23:43.
+3. Consejo de Seguridad: 11:00 hora de Cuba (no 10:00).
+4. Pedro Chávez murió el 25 dic 2026 (no el 27).
+5. Díaz-Canel: mensaje de Año Nuevo difundido el jueves 31 dic.
+6. Casablanca pertenece al municipio de Regla (no al centro de La Habana).
+7. Drones cubanos: la CIA (según CNN, 30 dic) concluyó que no podían alcanzar EE. UU. Atribuir siempre.
+8. Cuesta Morúa: arresto domiciliario, no prisión.
+
+## 5. Pendientes para la próxima edición y En directo
+- Aplicar correcciones del informe de investigación a la portada y al directo (ver informe en el chat).
+- Cultura: no hay agenda verificada para la primera semana de enero; no rellenar con eventos sin confirmar.
+- Seguimiento: 2 ene regreso de American Airlines; 4 ene fin de recomendación de EASA; 5 ene votación de poderes de guerra; parte de la UNE para ver si el déficit supera 1.500 MW.
+- Deportes: Pedro Chávez y la 65.ª Serie Nacional (Industriales, 22 dic) ya están; precisar el récord de Quintero antes de publicarlo.
+
+## 6. Registro de actualizaciones
+- 2027-01-01 05:13 (Havana): En directo Cuba y General (Nuevo Año, Taiwán/ONU/Cachemira).
+- 2027-01-01 05:49: General (Congo, Panamá, Francia).
+- 2027-01-01 07:48: Cuba (Díaz-Canel diálogo; Trump tropas y orden de 1954).
+- 2027-01-01 (tarde): creación de esta base.
