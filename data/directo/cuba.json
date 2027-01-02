@@ -764,5 +764,42 @@
     }
    }
   ]
+ },
+ {
+  "fecha": "2027-01-01",
+  "hora": "21:21",
+  "titulo": "Díaz-Canel: diálogo «sin precondiciones y en igualdad»; WSJ habla de una segunda ronda",
+  "puntos": [
+   {
+    "estado": "confirmado",
+    "texto": "Díaz-Canel escribió en X que Cuba está dispuesta a hablar con EE. UU. «sin precondiciones y en igualdad», sin injerencia en sus asuntos internos. Dijo que transmitió esa posición a líderes internacionales. No nombró interlocutores ni calendario. El viceministro Carlos Fernández de Cossío dijo que una negociación excluiría la organización política y el funcionamiento interno de la isla.",
+    "fiab": {
+     "nivel": 4,
+     "origenes": 2,
+     "motivo": "Publicación del propio presidente en X y cobertura de Infobae de la declaración y del viceministro.",
+     "medios": [
+      [
+       "Infobae",
+       "https://www.infobae.com/america/america-latina/2027/01/01/tras-la-presion-de-estados-unidos-el-dictador-cubano-miguel-diaz-canel-se-mostro-dispuesto-al-dialogo-con-trump/"
+      ]
+     ]
+    }
+   },
+   {
+    "estado": "sin-confirmar",
+    "texto": "El Wall Street Journal informa, según fuentes anónimas, de que el Pentágono mueve equipo ofensivo a posiciones desde las que podría usarse en una segunda operación contra Cuba, si Trump la ordena. Funcionarios citados dicen que Trump no ha tomado una decisión final. La Casa Blanca habría ofrecido a algunos altos funcionarios cubanos la opción del exilio. No se ha confirmado oficialmente.",
+    "fiab": {
+     "nivel": 3,
+     "origenes": 1,
+     "motivo": "Exclusiva del WSJ con fuentes anónimas, recogida y resumida por CiberCuba. Falta leer el original.",
+     "medios": [
+      [
+       "CiberCuba (resumen del WSJ)",
+       "https://www.cibercuba.com/noticias/2027-01-01-u1-e199291-s27061-nid349939-eeuu-prepara-posible-segunda-ronda-ataques-contra"
+      ]
+     ]
+    }
+   }
+  ]
  }
 ]
